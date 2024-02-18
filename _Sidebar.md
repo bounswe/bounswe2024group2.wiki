@@ -3,7 +3,7 @@ Sidebar
 ## Meeting Notes
 
 ## Team
-* Halil İbrahim Kasapoğlu
+* [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu)
 * Rukiye Aslan
 * Kamil Deniz Coşkuner
 * Mahmut Buğra Mert
