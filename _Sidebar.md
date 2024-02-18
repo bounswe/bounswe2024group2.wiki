@@ -1,8 +1,8 @@
 Sidebar
 
-# Meeting Notes
+## Meeting Notes
 
-# Team
+## Team
 * Halil İbrahim Kasapoğlu
 * Rukiye Aslan
 * Kamil Deniz Coşkuner
@@ -14,4 +14,4 @@ Sidebar
 * Okay Demir
 * Sait Hızlı
 
-# Repo Research
+## Repo Research
