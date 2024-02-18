@@ -1,5 +1,7 @@
 Sidebar
 
+## Communication Plan
+
 ## Meeting Notes
 
 ## Team
