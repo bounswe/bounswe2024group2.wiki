@@ -16,4 +16,4 @@
 * ~~Sait Hızlı~~
 
 ## Repo Research
-* GODOT
+* [Godot](https://github.com/bounswe/bounswe2024group2/wiki/Godot-Repository-(Halil-%C4%B0brahim-Kasapo%C4%9Flu))
