@@ -1,10 +1,26 @@
 ## About Me
 Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici University from Computer Engineering department.
+
 ## Skills
 * Python
 * Java
 * C/C++
-## Contact
+
+## Contact Information
 * E-mail mahmut.mert@std.bogazici.edu.tr
 * Linkedin [here](https://www.linkedin.com/in/mahmutbugramert/)
 * GitHub [here](https://github.com/mahmutbugramert)
+
+## Contributions
+<details>
+<summary>Week 1</summary>
+
+| Task                         | Subject | Duration  | Result | Related Issue |
+| -------------------------    | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #1       | assignment1    | 40 mins    | Completed | None       |
+| Introduced Myself         | wiki    | 30 mins    | Completed| [link](https://github.com/bounswe/bounswe2024group2/issues/10)         |
+| Document a Repository | wiki    |     | NotDone |        |
+| Revise the main wiki page | wiki| 10 mins |Completed | [link](https://github.com/bounswe/bounswe2024group2/issues/18)|
+
+
+</details>
