@@ -5,7 +5,7 @@ Welcome to the bounswe2024group2 wiki!
 ## Team Members
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal)
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu)
-* İrem Nur Yıldırım
+* [İrem Nur Yıldırım](https://github.com/bounswe/bounswe2024group2/wiki/İrem-Nur-Yıldırım-,-About)
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert)
 * [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
