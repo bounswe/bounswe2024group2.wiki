@@ -2,18 +2,18 @@
 
 I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 
-## Skills
+# Skills
 
 * Java
 * Python
 * C
 * Javascript
 
-### Contact Information
+# Contact Information
 
 * [LinkedIn](https://www.linkedin.com/in/furkansenkal/)
 * furkan.senkal@std.bogazici.edu.tr
 
-#### Contributions
+# Contributions
 
 * Week 1
