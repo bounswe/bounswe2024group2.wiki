@@ -2,7 +2,7 @@
 Hello 🐤 That's İrem , I am a junior computer engineering student at boun.
 
 ## Skills
-- 
+- Cmpe undergrad skill package + experience with some LLM's and NLP frameworks 
 
 ## Contact Information
 - [Linkedin](https://www.linkedin.com/in/irem-nur-yıldırım-4691a516a/) 
