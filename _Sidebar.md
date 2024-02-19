@@ -1,9 +1,9 @@
-# 352
-## Communication Plan
+# CMPE352 Group 2
+## 💬 Communication Plan
 
-## Meeting Notes
+## 📆 Meeting Notes
 
-## Team
+## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu)
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner)
@@ -15,5 +15,10 @@
 * ~~Okay Demir~~
 * ~~Sait Hızlı~~
 
-## Repo Research
+## 📝  Repo Research
 * [Godot](https://github.com/bounswe/bounswe2024group2/wiki/Godot-Repository-(Halil-%C4%B0brahim-Kasapo%C4%9Flu))
+* [Rukiye Aslan - Pydantic](https://github.com/bounswe/bounswe2024group2/wiki/Research-Rukiye-Aslan-%E2%80%90-Pydantic)
+
+## 📁 Templates
+* [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
+* [Research Template](https://github.com/bounswe/bounswe2024group2/wiki/Research-Template)
