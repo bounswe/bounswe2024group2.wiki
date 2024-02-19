@@ -5,6 +5,6 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 * Java
 * C/C++
 ## Contact
-[E-mail](mahmut.mert@std.bogazici.edu.tr) 
-[Linkedin](https://www.linkedin.com/in/mahmutbugramert/)
-[GitHub](https://github.com/mahmutbugramert)
+* [E-mail](mahmut.mert@std.bogazici.edu.tr)
+* [Linkedin](https://www.linkedin.com/in/mahmutbugramert/)
+* [GitHub](https://github.com/mahmutbugramert)
