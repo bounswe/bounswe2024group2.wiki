@@ -16,4 +16,4 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 
 #### Contributions
 
-Week 1
+* Week 1
