@@ -1,5 +1,5 @@
 # CMPE352 Group 2
-## 💬 Communication Plan
+## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
 
 ## 📆 Meeting Notes
 
