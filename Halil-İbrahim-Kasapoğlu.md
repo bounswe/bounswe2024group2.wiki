@@ -23,13 +23,13 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 <details>
 <summary>Week 1</summary>
 
-| Task                       | Subject | Duration  | Result    | Related Issue |
-| -------------------------- | ------- | --------- | --------- | ------------- | 
-| Attended Meeting #1        | wiki    | 1 hour    | COMPLETED | -----         |
-| Introduced Myself          | wiki    | 1 hour    | COMPLETED | -----         |
-| Implement Wiki Sidebar     | wiki    | edit us   | COMPLETED | -----         |
-| Document Godot Repository  | wiki    | 1 hour    | COMPLETED | -----         |
-| Document Comunication Plan | wiki    | 2 hour    | COMPLETED | -----         |
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #1         | meeting    | 1 hour    | COMPLETED | --        |
+| Document Communication Plan | planning & documentation    | 30 min   | COMPLETED | [#1](https://github.com/bounswe/bounswe2024group2/issues/1)          |
+| Implement Wiki Sidebar      | wiki       | 30 min    | COMPLETED | [#2](https://github.com/bounswe/bounswe2024group2/issues/2)        |
+| Introduced Myself           | wiki       | 1 hour    | COMPLETED | [#3](https://github.com/bounswe/bounswe2024group2/issues/3)      |
+| Document Godot Repository   | research & wiki        | 1 hour    | COMPLETED | [#9](https://github.com/bounswe/bounswe2024group2/issues/9)        |
 
 </details>
 
