@@ -13,4 +13,4 @@ Welcome to the bounswe2024group2 wiki!
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
 
 ## Meeting Notes
-* [Meeting1(19.02.2024)](https://github.com/bounswe/bounswe2024group2.wiki.git)
+* [Meeting1(19.02.2024)](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
