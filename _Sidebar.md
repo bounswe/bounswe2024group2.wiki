@@ -11,7 +11,7 @@
 * İrem Nur Yıldırım
 * Furkan Şenkal
 * [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
-* Osman Yasin Baştuğ
+* [Osman Yasin Baştuğ](https://github.com/bounswe/bounswe2024group2/wiki/Yasin-Ba%C5%9Ftu%C4%9F)
 * ~~Okay Demir~~
 * ~~Sait Hızlı~~
 
