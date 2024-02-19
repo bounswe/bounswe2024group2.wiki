@@ -1,3 +1,7 @@
+<div style="text-align: center;">
+<img src="https://media.licdn.com/dms/image/D4D03AQHYVTqGahA2_Q/profile-displayphoto-shrink_800_800/0/1691054985332?e=1714003200&v=beta&t=na0zoSLd3hPZbeaBTmLEW_q6Qj5i9SxPoNHDFX1GJO8" alt="Profile Picture" style="border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); width: 150px; height: 150px;">
+</div>
+
 ## 👋 About Me
 Hello there! I am Halil İbrahim Kasapoğlu, a passionate computer engineering senior student at Boğaziçi University. Experienced in backend development, particularly with Spring Boot framework.
 *  💻 Experienced in backend development, particularly with Spring Boot framework.
