@@ -1,6 +1,6 @@
 # About Me
 
-I am Muhammed Erkam Gökcepınar and Computer Engineering student at Bogazici University.
+I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering student at Bogazici University.
 
 # Skills
 
