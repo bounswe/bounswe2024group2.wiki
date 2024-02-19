@@ -3,6 +3,7 @@
 **Duration:** 1 hour  
 **Meeting Place/Platform:** Discord  
 **Person who took the notes:** Rukiye Aslan  
+**Creator of wiki page:** İrem Nur Yıldırım
 
 ## Attendance
 
