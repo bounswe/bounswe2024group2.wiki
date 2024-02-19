@@ -1,6 +1,4 @@
-Sidebar
-
-#352
+# 352
 ## Communication Plan
 
 ## Meeting Notes
