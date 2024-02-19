@@ -12,8 +12,8 @@ Python, C
 * [Github](https://github.com/m-erkam)
 
 # Contributions
-
-* Week 1
+<details>
+<summary>Week 1</summary>
 
 I created the wiki page and introduced myself. I worked on the organizing labels and adding new types of the labels. Also, I made a research about React Native repo and documented it in a wiki page. 
 
@@ -23,3 +23,5 @@ I created the wiki page and introduced myself. I worked on the organizing labels
 | Introduced Myself         | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/7)        |
 | Document a Repository | wiki    | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/11)        |
 | Organize the Labels | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/15)        |
+
+</details>
