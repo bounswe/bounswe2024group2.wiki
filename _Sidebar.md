@@ -17,7 +17,7 @@
 
 ## 📝  Repo Research
 * [Godot](https://github.com/bounswe/bounswe2024group2/wiki/Godot-Repository-(Halil-%C4%B0brahim-Kasapo%C4%9Flu))
-* [Pydantic](https://github.com/bounswe/bounswe2024group2/wiki/Research-Rukiye-Aslan-%E2%80%90-Pydantic)
+* [Pydantic](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan-%E2%80%90-Pydantic)
 * [React-Native](https://github.com/bounswe/bounswe2024group2/wiki/React%E2%80%90Native-Repository-Document-(M.Erkam-G%C3%B6kcep%C4%B1nar))
 * [Rust](https://github.com/bounswe/bounswe2024group2/wiki/Rust-Repository-Document-(Furkan-Şenkal))
 
