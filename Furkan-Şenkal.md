@@ -11,7 +11,7 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 
 ### Contact Information
 
-* [LinkedIn](www.linkedin.com/in/furkansenkal)
+* [LinkedIn](https://www.linkedin.com/in/furkansenkal/)
 * furkan.senkal@std.bogazici.edu.tr
 
 #### Contributions
