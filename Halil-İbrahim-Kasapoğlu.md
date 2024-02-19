@@ -1,11 +1,22 @@
 ## About Me
-I am halil ibrahim kasapoglu
+Hello there! I am Halil Ibrahim Kasapoglu, a senior computer engineering student at Bogazici University. 
 
 ## Skills
-I can use a computer
 
 ## Contact Information
+
 * Linkedin
+* Gmail
+* GitHub
 
 ## Contributions
-Week 1
+
+<details>
+<summary>Week 1</summary>
+
+Task | Subject | Duration | Result | Related Issue
+-- | -- | -- | -- | --
+
+</details>
+
+
