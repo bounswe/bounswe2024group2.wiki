@@ -11,7 +11,7 @@ Sidebar
 * Mahmut Buğra Mert
 * İrem Nur Yıldırım
 * Furkan Şenkal
-* Muhammed Erkam Gökçepınar
+* [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
 * Osman Yasin Baştuğ
 * Okay Demir
 * Sait Hızlı
