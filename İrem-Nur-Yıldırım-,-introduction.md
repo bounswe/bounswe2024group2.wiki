@@ -5,8 +5,8 @@ Hello 🐤 That's İrem , I am a junior computer engineering student at boun.
 - 
 
 ## Contact Information
-- [Linkedin](https://www.linkedin.com/in/irem-nur-yıldırım-4691a516a/)
--Mail: irem.yildirim1@std.bogazici.edu.tr
+- [Linkedin](https://www.linkedin.com/in/irem-nur-yıldırım-4691a516a/) 
+- Mail: irem.yildirim1@std.bogazici.edu.tr
 
 ## Contributions
 <details>
