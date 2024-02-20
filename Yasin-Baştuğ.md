@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://media.licdn.com/dms/image/D4D03AQHYVTqGahA2_Q/profile-displayphoto-shrink_400_400/0/1691054985332?e=1714003200&v=beta&t=iXZJb9Z8Tw29B8y_Q5_SQNl6tlLNaxN1hoXRyhBdvfg" width="150" height="150">
-</p>
-
 ## 👋 About Me
 I am Yasin. I like pasta
 
