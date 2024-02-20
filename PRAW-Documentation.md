@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://variety.com/wp-content/uploads/2020/06/reddit-logo.png" width="450" height="300">
 </p>
+
 # PRAW: The Python Reddit API Wrapper
 PRAW is a Python package that allows for simple access to Reddit's API. It can be used to created Reddit bots and automated replies. Access the documentation [here](https://github.com/praw-dev/praw).
 
