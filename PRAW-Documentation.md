@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://variety.com/wp-content/uploads/2020/06/reddit-logo.png" width="500" height="300">
+  <img src="https://variety.com/wp-content/uploads/2020/06/reddit-logo.png" width="947" height="533">
 </p>
 
 # PRAW: The Python Reddit API Wrapper
