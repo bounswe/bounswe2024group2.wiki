@@ -8,4 +8,4 @@ PRAW is a Python package that allows for simple access to Reddit's API. It can b
 * It has a very clear documentation.
 
 ## 👎🏼 What I dislike
-* I 
+* There are outdated issues about the repo in the Internet hence you can use the wrong functions to login etc.
