@@ -3,9 +3,7 @@ I am Yasin. I like pasta
 
 ## 🛠️ Skills
 
-[![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Competitive Programming](https://img.shields.io/badge/Competitive_Programming-FFD700?style=for-the-badge&logo=coderwall&logoColor=black)](https://codeforces.com/profile/Kasapoglu)
+[![.Net](https://img.shields.io/badge/-.NET%206.0-blueviolet)](https://learn.microsoft.com/en-us/dotnet/)
 
 ## 📧 Contact Information
 
