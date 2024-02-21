@@ -30,8 +30,8 @@
 
 ## Action Items
 
-- [ ] Design a template for our wiki page layout and share it for feedback. (İrem)
-- [ ] Assign tasks from assignment 1 to each team member and track progress. (All members)
+- <input type="checkbox" disabled checked>  Design a template for our wiki page layout and share it for feedback. (İrem)
+- <input type="checkbox" disabled >  Assign tasks from assignment 1 to each team member and track progress. (All members)
 - [ ] Set up a Discord server and invite all team members. (Yasin)
 - [ ] Take the meeting notes. (Rukiye)
 - [ ] Initiate the GitHub repo. (Halil)
