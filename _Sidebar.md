@@ -26,3 +26,4 @@
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
 * [Research Template](https://github.com/bounswe/bounswe2024group2/wiki/Research-Template)
+* [Meeting Minutes Template](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-Minutes-Template)
