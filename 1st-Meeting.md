@@ -27,3 +27,11 @@
 3. Shared the tasks from assignment 1 to each member.
 4. Decided to use Discord as our communication channel.
 5. Decided on the weekly meeting place and time.
+
+## Action Items
+
+[]
+[]
+[]
+[]
+[]
