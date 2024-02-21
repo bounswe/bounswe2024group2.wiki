@@ -4,7 +4,9 @@ I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering student at Bo
 
 # Skills
 
-Python, C
+* Python
+* C
+* Java
 
 # Contact Information
 
@@ -19,7 +21,7 @@ I created the wiki page and introduced myself. I worked on the organizing labels
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #1       | wiki    | 1,5 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Attended Meeting #1       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
 | Introduced Myself         | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/7)        |
 | Document a Repository | wiki    | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/11)        |
 | Organize the Labels | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/15)        |
