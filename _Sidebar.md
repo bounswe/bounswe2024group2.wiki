@@ -21,6 +21,7 @@
 * [React-Native](https://github.com/bounswe/bounswe2024group2/wiki/React%E2%80%90Native-Repository-Document-(M.Erkam-G%C3%B6kcep%C4%B1nar))
 * [Rust](https://github.com/bounswe/bounswe2024group2/wiki/Rust-Repository-Document-(Furkan-Şenkal))
 * [Praw](https://github.com/bounswe/bounswe2024group2/wiki/PRAW-Documentation)
+* [LWM](https://github.com/bounswe/bounswe2024group2/wiki/LWM-documentation)
 
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
