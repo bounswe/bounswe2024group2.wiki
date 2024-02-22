@@ -29,8 +29,8 @@
 
 ## Action Items
 
-- [ ] **[Action Item 1 Description]** ([Name of Assigned Member])
-- [ ] **[Action Item 2 Description]** ([Name of Assigned Member])
-- [ ] **[Action Item 3 Description]** ([Name of Assigned Member])
-- [ ] **[Action Item 4 Description]** ([Name of Assigned Member])
-- [ ] **[Action Item 5 Description]** ([Name of Assigned Member])
+- [ ] **[Action Item 1]** ([Name of Assigned Member])
+- [ ] **[Action Item 2]** ([Name of Assigned Member])
+- [ ] **[Action Item 3]** ([Name of Assigned Member])
+- [ ] **[Action Item 4]** ([Name of Assigned Member])
+- [ ] **[Action Item 5]** ([Name of Assigned Member])
