@@ -39,4 +39,4 @@
 
 ## Decisions made 
 
--[] This section is for further clarifying the meeting's overall decisions,key points etc.
+-[] (This section is for further clarifying the meeting's overall decisions,key points etc.)
