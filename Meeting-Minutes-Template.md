@@ -1,37 +1,36 @@
-# Meeting #1 held on 19.02.2024
+# Meeting Minutes: Meeting #X (XX.XX.XXXX)
 
-**Duration:** 1 hour  
-**Meeting Place/Platform:** Discord  
-**Minutes taken by:** Rukiye Aslan  
-**Author of the wiki page:** İrem Nur Yıldırım
+- **Duration:** X hour  
+- **Meeting Place/Platform:** Discord  
+- **Minutes taken by:** [Name of Minute Taker]  
+- **Author of the wiki page:** [Name of Wiki Page Author]
 
 ## Attendees
 
-| Name            |
-|-----------------|
-| Rukiye          |
-| Halil Ibrahim   |
-| Yasin           |
-| Muhammet Erkam  |
-| Furkan          |
-| İrem            |
-| Kamil           |
-| Bugra           |
+- [ ] **[Rukiye Aslan]**
+- [ ] **[İrem Nur Yıldırım]**
+- [ ] **[Halil İbrahim Kasapoğlu]**
+- [ ] **[Buğra Mert]**
+- [ ] **[Yasin Baştuğ]**
+- [ ] **[Muhammed Erkam]**
+- [ ] **[Deniz Coşkuner]**
+- [ ] **[Furkan Şenkal]**
+
 
 ## Pre-Meeting
-- Everyone created their introduce-myself page on wiki and did research on a repository they liked, documenting it on the wiki.
+- [ ] [Description of the preparations before the meeting]
 
 ## Agenda
-1. Decided how to handle the issues.
-2. Discussed this week's assignment and how to design our wiki page.
-3. Shared the tasks from assignment 1 to each member.
-4. Decided to use Discord as our communication channel.
-5. Decided on the weekly meeting place and time.
+1. **Item1:** [Description of agenda item 1]
+2. **Item2:** [Description of agenda item 2]
+3. **Item3:** [Description of agenda item 3]
+4. **Item4:** [Description of agenda item 4]
+5. **Item5:** [Description of agenda item 5]
 
 ## Action Items
 
-- [x] Design a template for our wiki page layout and share it for feedback. (İrem)
-- [ ] Assign tasks from assignment 1 to each team member and track progress. (All members)
-- [ ] Set up a Discord server and invite all team members. (Yasin)
-- [ ] Take the meeting notes. (Rukiye)
-- [ ] Initiate the GitHub repo. (Halil)
+- [ ] **[Action Item 1 Description]** ([Name of Assigned Member])
+- [ ] **[Action Item 2 Description]** ([Name of Assigned Member])
+- [ ] **[Action Item 3 Description]** ([Name of Assigned Member])
+- [ ] **[Action Item 4 Description]** ([Name of Assigned Member])
+- [ ] **[Action Item 5 Description]** ([Name of Assigned Member])
