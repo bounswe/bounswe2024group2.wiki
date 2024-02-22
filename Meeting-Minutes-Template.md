@@ -27,6 +27,8 @@
 4. **Item4:** [Description of agenda item 4]
 5. **Item5:** [Description of agenda item 5]
 
+
+
 ## Action Items
 
 - [ ] **[Action Item 1]** ([Name of Assigned Member])
@@ -34,3 +36,7 @@
 - [ ] **[Action Item 3]** ([Name of Assigned Member])
 - [ ] **[Action Item 4]** ([Name of Assigned Member])
 - [ ] **[Action Item 5]** ([Name of Assigned Member])
+
+## Decisions made 
+
+-[] This section is for further clarifying the meeting's overall decisions,key points etc.
