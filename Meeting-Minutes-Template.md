@@ -18,7 +18,7 @@
 
 
 ## Pre-Meeting
-- [ ] [Description of the preparations before the meeting]
+ Description of the preparations before the meeting
 
 ## Agenda
 1. **Item1:** [Description of agenda item 1]
@@ -35,4 +35,4 @@
 
 ## Decisions made 
 
--This section is for further clarifying the meeting's overall decisions,key points etc.
+This section is for further clarifying the meeting's overall decisions,key points etc.
