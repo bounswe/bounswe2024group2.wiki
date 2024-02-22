@@ -24,18 +24,14 @@
 1. **Item1:** [Description of agenda item 1]
 2. **Item2:** [Description of agenda item 2]
 3. **Item3:** [Description of agenda item 3]
-4. **Item4:** [Description of agenda item 4]
-5. **Item5:** [Description of agenda item 5]
 
 
 
 ## Action Items
 
-- [ ] **[Action Item 1]** ([Name of Assigned Member])
-- [ ] **[Action Item 2]** ([Name of Assigned Member])
-- [ ] **[Action Item 3]** ([Name of Assigned Member])
-- [ ] **[Action Item 4]** ([Name of Assigned Member])
-- [ ] **[Action Item 5]** ([Name of Assigned Member])
+- [ ] **Action Item 1** (Member)
+- [ ] **Action Item 2** (Member)
+- [ ] **Action Item 3** (Member)
 
 ## Decisions made 
 
