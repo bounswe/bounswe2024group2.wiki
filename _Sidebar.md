@@ -22,6 +22,7 @@
 * [Rust](https://github.com/bounswe/bounswe2024group2/wiki/Rust-Repository-Document-(Furkan-Şenkal))
 * [Praw](https://github.com/bounswe/bounswe2024group2/wiki/PRAW-Documentation)
 * [LWM](https://github.com/bounswe/bounswe2024group2/wiki/LWM-documentation)
+* [ColBERT](https://github.com/bounswe/bounswe2024group2/wiki/ColBERT-Repo-Documentation-%E2%80%90İrem-Nur-Yıldırım)
 
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
