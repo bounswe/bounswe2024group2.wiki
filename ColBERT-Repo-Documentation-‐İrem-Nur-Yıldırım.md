@@ -7,6 +7,5 @@
 *Simple and open to use for different tasks from web-engines to custom NLP tasks.
 
 ## 👎🏼 What I dislike
-* List things you dislike
 
 *It's based on BERT model for embedding of documents, thus new user query also must be embedded using this model to retain compatibility, which is a limitation.
