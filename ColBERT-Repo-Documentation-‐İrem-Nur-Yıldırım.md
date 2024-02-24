@@ -1,0 +1,3 @@
+
+
+[ColBERT](https://github.com/stanford-futuredata/ColBERT) is a document-question relevance retrieval model created and maintained by Stanford University.Given numerous (up to millions) text documents and a query(user question) it finds and ranks the documents according to their contextual similarity to the user query, ColBERT's fast and efficient retrieval strategy made the document retrieval process less scary and led to different NLP tuning paradigms such as Retrieval Augmented Generation(RAG).
