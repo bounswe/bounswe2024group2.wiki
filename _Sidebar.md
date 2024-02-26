@@ -29,6 +29,8 @@
 
 </details>
 
+* [Git Tutorial](/https://github.com/bounswe/bounswe2024group2/wiki/Git-Tutorial)
+
 
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
