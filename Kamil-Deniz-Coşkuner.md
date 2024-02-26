@@ -18,3 +18,14 @@ Java-Spring, JavaScript-React, Python
 | Edited the README document  | documentation       | 1 hour    | completed | [#16](https://github.com/bounswe/bounswe2024group2/issues/16)        |
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #2         | meeting    | 1 hour 30 min    | completed | --        |         
+| Create Git Tutorial Page   | research| 1 hour 30 min| completed | [#37](https://github.com/bounswe/bounswe2024group2/issues/37)|
+| Study Git      | research       | 2 hours    | completed | [#35](https://github.com/bounswe/bounswe2024group2/issues/35)        |
+
+</details>
