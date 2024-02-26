@@ -1,13 +1,16 @@
-## About Me
-I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
+## 👋🏼 About Me
+I am Rukiye Aslan, a senior computer engineering student at Bogazici University. I am mostly experienced in backend development and NLP. 
 
-## Skills
-- FastAPI
+## 💻 Skills
+- Python, FastAPI
+- Java
 
 ## Contact Information
-- [Linkedin](https://www.linkedin.com/in/rukiye-aslan/)
+- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:19rasln@gmail.com)
+- [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rukiye-aslan/)
+- [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rukiyeaslan)
 
-## Contributions
+## ✍🏼 Contributions
 <details>
 <summary>Week 1</summary>
 
@@ -17,3 +20,15 @@ I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
 | Introduced Myself         | wiki    | 1 hour    | completed | [#4](https://github.com/bounswe/bounswe2024group2/issues/4) |
 | Document a Repository | wiki    | 1 hour    | completed | [#14](https://github.com/bounswe/bounswe2024group2/issues/14)         |
 | Take meeting #1 notes |documentation    | 1 hour    | completed | -- |
+</details>
+
+<details>
+<summary>Week 2</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #2       | meeting   | 1 hour    | -- | --        |
+| Studied git        | git    | 3 hours    | completed | [#25](https://github.com/bounswe/bounswe2024group2/issues/25) |
+| Research on projects | projects    | 1 hour    | completed | [#30](https://github.com/bounswe/bounswe2024group2/issues/30)         |
+| Created and edited projects board | projects    | 2 hours    | completed | [#30](https://github.com/bounswe/bounswe2024group2/issues/30)   |
+</details>
