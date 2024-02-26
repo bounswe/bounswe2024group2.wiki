@@ -10,7 +10,7 @@ Similar to Python commenting in YAML requires a '#' symbol at the beginning of t
 
 ### Template Root 
 > Our root object (which continues for the entire document) will be a map,
-> which is equivalent to a dictionary, hash, or object in other languages.
+> which is equivalent to a dictionary, hash, or object in other languages. [*](https://learnxinyminutes.com/docs/yaml/)
 
 For configuring our templates we need can set some of the keys of our template. Some of the important elements are 
 
@@ -28,7 +28,7 @@ See [this](https://docs.github.com/en/communities/using-templates-to-encourage-u
 ### Body Elements
 
 The body part of the configuration is a form.
-> A form is a set of elements for requesting user input.
+> A form is a set of elements for requesting user input. [*](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema)
 
 There are several form elements to look up for. 
 
