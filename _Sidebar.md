@@ -31,6 +31,8 @@
 
 * [Git Tutorial](https://github.com/bounswe/bounswe2024group2/wiki/Git-Tutorial)
 
+* [YAML Issue Template Config](https://github.com/bounswe/bounswe2024group2/wiki/YAML-Issue-Template-Configs)
+
 
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
