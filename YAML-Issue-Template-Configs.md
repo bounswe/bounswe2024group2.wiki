@@ -18,20 +18,23 @@ For configuring our templates we need can set some of the keys of our template. 
 - description `description for template`
 - title `a placeholder for issue title`
 - projects: `predefined list of projects that the template is related to`
+> To link a project one should follow the following format "OWNER/PROJECT-ID". Replace the OWNER and PROJECT-ID parts without removing quotations.
 - labels `predefined list of labels attached to the template if exist`
 - assignees `predefined assignee list if exist`
 - body `the content of the issue`
 
-The body part we will discuss later will describe our content. 
-
-
 ### Body Elements
-> TODO
+
+The body part of the configuration is a form.
+> A form is a set of elements for requesting user input.
+
+There are several form elements to look up for. 
+See [this](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-githubs-form-schema)
 
 ### Template Rules 
 
 The repository has several rules for each template.
 
-* Each template should include label 'template issue'. For task related issues etc one should also remember to all constant labels to template like workload and priority labels if they are constant. For example weekly meeting assignment is generally workload 2 and priority medium. 
+* Each template should include the label 'template issue'. For task-related issues, etc one should also remember to all constant labels to the template like workload and priority labels if they are constant. For example, weekly meeting assignments are generally workload 2 and priority medium. 
 
 > TODO
