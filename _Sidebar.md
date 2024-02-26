@@ -29,7 +29,7 @@
 
 </details>
 
-* [Git Tutorial](/https://github.com/bounswe/bounswe2024group2/wiki/Git-Tutorial)
+* [Git Tutorial](https://github.com/bounswe/bounswe2024group2/wiki/Git-Tutorial)
 
 
 ## 📁 Templates
