@@ -46,7 +46,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Attended Meeting #2         | meeting    | 1 hour 30 min    | completed | --        |
 | Take meeting #2 notes |documentation    | 1 hour 30 min   | completed | -- |
 | Update Communication Plan | planning & wiki    | 30 min   | completed | [#1](https://github.com/bounswe/bounswe2024group2/issues/1) |          
-| Create Issue Template For Repo   | planning| XX hour | not completed | [#26](https://github.com/bounswe/bounswe2024group2/issues/26)|
+| Create Issue Template For Repo   | planning| 3 hours | completed | [#26](https://github.com/bounswe/bounswe2024group2/issues/26)|
 | Study Git      | research       | 3 hours    | completed | [#31](https://github.com/bounswe/bounswe2024group2/issues/31)        |
 | Study YAML      | research       | 1 hour    | completed | [#36](https://github.com/bounswe/bounswe2024group2/issues/36)        |
 
