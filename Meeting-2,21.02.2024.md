@@ -27,7 +27,7 @@
 3. **Item3:** Git research assignment
 4. **Item4:** Discuss the issue templates for repo
 5. **Item5:** Discuss the meeting notes template 
-5. **Item5:** Discuss the project page for our repo
+5. **Item6:** Discuss the project page for our repo
 
 
 ## Action Items
