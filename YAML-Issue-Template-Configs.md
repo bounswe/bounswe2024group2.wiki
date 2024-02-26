@@ -56,3 +56,7 @@ The repository has several rules for each template to maintain standards. Make s
 ### Example Issue Template
 
 The repository currently has an example issue template. It almost utilizes all the capabilities of YAML configuration. Check [weekly_meeting_notes.yaml](https://github.com/bounswe/bounswe2024group2/blob/main/.github/ISSUE_TEMPLATE/weekly_meeting_notes.yaml) for source code and you can also test it through issues section.
+
+### Reference
+* https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms
+* https://learnxinyminutes.com/docs/yaml/
