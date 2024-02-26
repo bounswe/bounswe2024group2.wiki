@@ -15,7 +15,10 @@
 * ~~Okay Demir~~
 * ~~Sait Hızlı~~
 
-## 📝  Repo Research
+## 📝 Research
+<details>
+<summary>Repository Documentations</summary>
+
 * [Godot](https://github.com/bounswe/bounswe2024group2/wiki/Godot-Repository-(Halil-%C4%B0brahim-Kasapo%C4%9Flu))
 * [Pydantic](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan-%E2%80%90-Pydantic)
 * [React-Native](https://github.com/bounswe/bounswe2024group2/wiki/React%E2%80%90Native-Repository-Document-(M.Erkam-G%C3%B6kcep%C4%B1nar))
@@ -23,6 +26,9 @@
 * [Praw](https://github.com/bounswe/bounswe2024group2/wiki/PRAW-Documentation)
 * [LWM](https://github.com/bounswe/bounswe2024group2/wiki/LWM-documentation)
 * [ColBERT](https://github.com/bounswe/bounswe2024group2/wiki/ColBERT-Repo-Documentation-%E2%80%90İrem-Nur-Yıldırım)
+
+</details>
+
 
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
