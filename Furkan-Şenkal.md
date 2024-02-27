@@ -35,7 +35,6 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #2         | meeting    | 1 hour 30 min    | completed | --        |
-| Create Issue Template For Repo   | planning| 3 hours | completed | [#26](https://github.com/bounswe/bounswe2024group2/issues/26)|
 | Study Git      | research       | 3 hours    | completed | [#29](https://github.com/bounswe/bounswe2024group2/issues/29)        |
 
 </details>
