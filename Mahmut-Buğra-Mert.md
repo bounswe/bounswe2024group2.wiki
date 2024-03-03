@@ -29,7 +29,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 
 | Task                         | Subject | Duration  | Result | Related Issue |
 | -------------------------    | ------- | --------- | ------ | ------------- | 
-| Attend Meeting #2       | mmeting    | 90 mins   | Completed | None       |
+| Attend Meeting #2       | meeting    | 90 mins   | Completed | None       |
 | Resarch Git       | resarch  | 90 mins    | Completed| [link](https://github.com/bounswe/bounswe2024group2/issues/28)         |
 | Create the first project       | project  | 20 mins    | Completed| [link](https://github.com/bounswe/bounswe2024group2/issues/30)         |
 
@@ -41,7 +41,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 
 | Task                         | Subject | Duration  | Result | Related Issue |
 | -------------------------    | ------- | --------- | ------ | ------------- | 
-| Attend Meeting #3       | meting    | 60 mins   | Completed | None       |
+| Attend Meeting #3       | meeting    | 60 mins   | Completed | None       |
 | Resarch Linked Data      | resarch  | -    | In progres | [link](https://github.com/bounswe/bounswe2024group2/issues/48)         |
 
 
