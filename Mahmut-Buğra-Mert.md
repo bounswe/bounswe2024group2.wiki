@@ -41,7 +41,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 
 | Task                         | Subject | Duration  | Result | Related Issue |
 | -------------------------    | ------- | --------- | ------ | ------------- | 
-| Attend Meeting #3       | mmeting    | 60 mins   | Completed | None       |
+| Attend Meeting #3       | meting    | 60 mins   | Completed | None       |
 | Resarch Linked Data      | resarch  | -    | In progres | [link](https://github.com/bounswe/bounswe2024group2/issues/48)         |
 
 
