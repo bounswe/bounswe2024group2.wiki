@@ -22,6 +22,9 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 | Document a Repository | wiki    |   10 mins  | Completed|  [link](https://github.com/bounswe/bounswe2024group2/wiki)      |
 | Revise the main wiki page | wiki| 10 mins |Completed | [link](https://github.com/bounswe/bounswe2024group2/issues/18)|
 
+<details>
+
+<details>
 <summary>Week 2</summary>
 
 | Task                         | Subject | Duration  | Result | Related Issue |
