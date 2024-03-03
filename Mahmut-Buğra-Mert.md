@@ -24,7 +24,6 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 
 <details>
 
-<details>
 <summary>Week 2</summary>
 
 | Task                         | Subject | Duration  | Result | Related Issue |
