@@ -18,18 +18,18 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 |------------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀  **Group 1**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Task 1        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 L           | 🟦 R                      | 🟨 I                |
-| ☑️ Task 2        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 L           | 🟩 C                      | 🟨 I                |
+| ☑️ Task 1        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
+| ☑️ Task 2        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀  **Group 2**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Task 3        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 L           | 🟦 R                      | 🟨 I                |
-| ☑️ Task 4        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 L           | 🟩 C                      | 🟨 I                |
+| ☑️ Task 3        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
+| ☑️ Task 4        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀   **Group 3**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Task 5        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 L           | 🟦 R                      | 🟨 I                |
+| ☑️ Task 5        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀  **Repository**  |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Add wiki        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 L           | 🟦 R                      | 🟨 I                |
-| ☑️ Add readme        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 L           | 🟩 C                      | 🟨 I                |
-| ☑️ Another task        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 L           | 🟦 R                      | 🟨 I                |
-| ☑️ One more task      | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 L           | 🟩 C                      | 🟨 I                |
+| ☑️ Add wiki        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
+| ☑️ Add readme        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
+| ☑️ Another task        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
+| ☑️ One more task      | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
