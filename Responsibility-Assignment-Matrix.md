@@ -1,5 +1,3 @@
-# Responsibility Assignment Matrix
-
 ## Description
 
 This page contains the Responsibility Assignment Matrix (RAM) for our project. It outlines the roles and responsibilities of team members for various tasks.
