@@ -53,4 +53,18 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 </details>
 
+<details>
+<summary>Week 3</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #3         | meeting    | 1 hour 30 min    | completed | --        |
+| Prepare RAM Page | wiki    | 1 hour   | completed | [#52](https://github.com/bounswe/bounswe2024group2/issues/52) |          
+| Study Git      | research       | 1 hours    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)        |
+| Study YAML      | research       | 1 hour    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)        |
+| Study YAML      | research       | 1 hour    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)        |
+| Study YAML      | research       | 1 hour    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)        |
+
+</details>
+
 
