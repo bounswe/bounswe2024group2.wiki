@@ -60,9 +60,9 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #3         | meeting    | 1 hour    | completed | --        |
 | Prepare RAM Page | wiki    | 45 min   | completed | [#52](https://github.com/bounswe/bounswe2024group2/issues/52) |    
-| Study Wikidata      | research       | XX hours    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)        |
-| Study Linked Data      | research       | XX hour    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)       |
-| Study SPARQL      | research       | XX hour    | not completed | [#53](https://github.com/bounswe/bounswe2024group2/issues/53)        |
+| Study Wikidata      | research       | XX hours    | not completed | [#54](https://github.com/bounswe/bounswe2024group2/issues/54)        |
+| Study Linked Data      | research       | XX hour    | not completed | [#55](https://github.com/bounswe/bounswe2024group2/issues/55)       |
+| Study SPARQL      | research       | XX hour    | not completed | [#56](https://github.com/bounswe/bounswe2024group2/issues/56)        |
 
 
 </details>
