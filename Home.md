@@ -15,4 +15,4 @@ Welcome to the bounswe2024group2 wiki!
 ## Meeting Notes
 * [Meeting1(19.02.2024)](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
 * [Meeting2(21.02.2024)](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-2,21.02.2024)
-* [Meeting3](03.03.2024)(https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
+* [Meeting3(03.03.2024)](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
