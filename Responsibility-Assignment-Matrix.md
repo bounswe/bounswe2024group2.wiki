@@ -13,7 +13,7 @@ This page serves as the central reference point for the Responsibility Assignmen
 
 ### Table Representation:
 
-<div style="height: 200px; overflow-y: auto;">
+<div style="overflow-x: auto;">
 
 |                  | Halil İbrahim Kasapoğlu | Rukiye Aslan | Kamil Deniz Coşkuner | Mahmut Buğra Mert | İrem Nur Yıldırım | Furkan Şenkal | Muhammed Erkam Gökcepınar | Osman Yasin Baştuğ |
 |------------------|--------------------------|--------------|-----------------------|-------------------|-------------------|----------------|---------------------------|---------------------|
