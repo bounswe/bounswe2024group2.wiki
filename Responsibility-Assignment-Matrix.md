@@ -16,6 +16,8 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 
 ## Responsibility Assignment Matrix
 
+<div style="overflow-x: scroll" markdown="block">
+
 |                  | Halil İbrahim Kasapoğlu | Rukiye Aslan | Kamil Deniz Coşkuner | Mahmut Buğra Mert | İrem Nur Yıldırım | Furkan Şenkal | Muhammed Erkam Gökcepınar | Osman Yasin Baştuğ |
 |------------------|--------------------------|--------------|-----------------------|-------------------|-------------------|----------------|---------------------------|---------------------|
 |  **Group 1**    |                          |              |                       |                   |                   |                |                           |                     |
@@ -32,4 +34,5 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | 🚀 Task 8        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 L           | 🟩 C                      | 🟨 I                |
 | 🚀 Task 9        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 L           | 🟦 C                      | 🟨 I                |
 | 🚀 Task 10       | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 L           | 🟩 C                      | 🟨 I                |
-| ...              | ...                      | ...          | ...                   | ...               | ...               | ...            | ...                       | ...                 |
+
+</div>
