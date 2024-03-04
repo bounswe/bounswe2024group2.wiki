@@ -35,6 +35,7 @@
 
 * [YAML Issue Template Config](https://github.com/bounswe/bounswe2024group2/wiki/YAML-Issue-Template-Configs)
 
+## 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 
 ## 📁 Templates
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
