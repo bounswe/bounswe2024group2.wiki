@@ -16,17 +16,6 @@
 - [x] **Deniz Coşkuner**
 - [x] **Furkan Şenkal**
 
--------------
-
-DONE
-Closed down previous weeks open issues
-
-DECISIONS
-Research issues will be created and assigned for each 
-Documentation issues wil be created and assigned individually 
-
-----------
-
 
 ## Pre-Meeting
  Review the course metarial and links shared by assistant through discord.
