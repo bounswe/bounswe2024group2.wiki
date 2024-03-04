@@ -11,7 +11,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | 🟥 Lead           | Leads the task                    |
 | 🟩 Contributor    | Contributes to the task           |
 | 🟨 Individual     | Works individually on the task    |
-| ⬜ Not Contributed| Task not contributed              |
+| ⬜ Not Contributed| Not contributed to task             |
 | 🟦 Reviewer       | Reviews the task                  |
 
 ## Responsibility Assignment Matrix
