@@ -13,6 +13,8 @@ This page serves as the central reference point for the Responsibility Assignmen
 
 ### Table Representation:
 
+<div style="height: 200px; overflow-y: auto;">
+
 |                  | Halil İbrahim Kasapoğlu | Rukiye Aslan | Kamil Deniz Coşkuner | Mahmut Buğra Mert | İrem Nur Yıldırım | Furkan Şenkal | Muhammed Erkam Gökcepınar | Osman Yasin Baştuğ |
 |------------------|--------------------------|--------------|-----------------------|-------------------|-------------------|----------------|---------------------------|---------------------|
 |                  |                          |              |                       |                   |                   |                |                           |                     |
@@ -22,3 +24,5 @@ This page serves as the central reference point for the Responsibility Assignmen
 |                  |                          |              |                       |                   |                   |                |                           |                     |
 | <span style="background-color:yellow;">🌟 Group 2 🌟</span> |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀 Task 3        | 🟩 L                     | 🟦 C          | 🟨 I                  | ⬜️ N              | 🟪 R               | 🟩 L           | 🟦 C                      | 🟨 I                |
+
+</div>
