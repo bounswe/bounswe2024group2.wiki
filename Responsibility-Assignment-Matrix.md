@@ -15,7 +15,7 @@ This page serves as the central reference point for the Responsibility Assignmen
 
 <div style="overflow-x: auto;">
 
-|                  | Halil İbrahim Kasapoğlu | Rukiye Aslan | Kamil Deniz Coşkuner | Mahmut Buğra Mert | İrem Nur Yıldırım | Furkan Şenkal | Muhammed Erkam Gökcepınar | Osman Yasin Baştuğ |
+|                                            | Halil İbrahim Kasapoğlu | Rukiye Aslan | Kamil Deniz Coşkuner | Mahmut Buğra Mert | İrem Nur Yıldırım | Furkan Şenkal | Muhammed Erkam Gökcepınar | Osman Yasin Baştuğ |
 |------------------|--------------------------|--------------|-----------------------|-------------------|-------------------|----------------|---------------------------|---------------------|
 |                  |                          |              |                       |                   |                   |                |                           |                     |
 | <span style="background-color:yellow;">🌟 Group 1 🌟</span> |                          |              |                       |                   |                   |                |                           |                     |
