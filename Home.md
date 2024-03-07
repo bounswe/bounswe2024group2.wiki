@@ -3,14 +3,14 @@ Welcome to the bounswe2024group2 wiki!
 ## About Project
 
 ## Team Members
-* [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal)
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu)
-* [İrem Nur Yıldırım](https://github.com/bounswe/bounswe2024group2/wiki/İrem-Nur-Yıldırım-,-About)
+* [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert)
+* [İrem Nur Yıldırım](https://github.com/bounswe/bounswe2024group2/wiki/İrem-Nur-Yıldırım-,-About)
+* [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal)
 * [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
 * [Osman Yasin Baştuğ](https://github.com/bounswe/bounswe2024group2/wiki/Yasin-Ba%C5%9Ftu%C4%9F)
-* [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
 
 ## Meeting Notes
 * [Meeting1(19.02.2024)](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
