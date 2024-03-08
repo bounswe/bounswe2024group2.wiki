@@ -8,7 +8,7 @@
 * [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
 
 ## 🧾 Requirements
-### [Requirements Draft](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
+* [Requirements Draft](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
