@@ -2,7 +2,7 @@
 This page is a combined research page about Wikidata, Linked Data, SPARQL semantic queries, and Wikidata API. 
 
 # Wikidata
-<details> 
+<details open> 
 <summary></summary>
 
 
@@ -28,7 +28,7 @@ In addition to providing data for Wikimedia projects, Wikidata also offers vario
 
 
 # Linked Data
-<details> 
+<details open> 
 <summary></summary>
 
 ## Overview:
@@ -54,7 +54,7 @@ Sir Tim Berners-Lee established four design principles for Linked Data in 2006 t
 </details>
 
 # SPARQL Semantic Queries
-<details> 
+<details open> 
 <summary></summary>
 ## Overview:
 
@@ -92,7 +92,7 @@ In conclusion, semantic queries in SPARQL present a powerful means of querying R
 
 
 # Wikidata API
-<details> 
+<details open> 
 <summary></summary>
  
 ## Overview:
