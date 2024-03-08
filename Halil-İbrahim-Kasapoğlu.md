@@ -71,7 +71,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #4         | meeting    | 2 hour    | completed | --        |
+| Attended Meeting #4         | meeting    | 2 hours    | completed | --        |
 
 </details>
 
