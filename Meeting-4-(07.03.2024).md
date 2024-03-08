@@ -1,4 +1,4 @@
-# Meeting Minutes: Meeting #4 (08.03.2024)
+# Meeting Minutes: Meeting #4 (07.03.2024)
 
 - **Duration:** 2 hours  
 - **Meeting Place/Platform:** Discord  
