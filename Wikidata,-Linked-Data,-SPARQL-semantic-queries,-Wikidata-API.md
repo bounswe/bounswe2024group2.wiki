@@ -1,9 +1,10 @@
 # Introduction
 This page is a combined research page about Wikidata, Linked Data, SPARQL semantic queries, and Wikidata API. 
 
-
-
 # Wikidata
+<details> 
+<summary></summary>
+
 
 ## Overview:
 
@@ -23,9 +24,12 @@ Items are uniquely identified by a "Q" followed by a number. Statements within W
 ## Access and Tools:
 In addition to providing data for Wikimedia projects, Wikidata also offers various tools and APIs that allow developers to access and use its data in their own projects. This includes tools for querying and exploring the data, as well as APIs for programmatically accessing and updating it. Accessing Wikidata can be done through built-in tools, external tools, or programming interfaces, providing various ways for users to interact with and utilize the data stored within the platform.
 
+</details>
 
 
 # Linked Data
+<details> 
+<summary></summary>
 
 ## Overview:
 
@@ -47,10 +51,11 @@ Sir Tim Berners-Lee established four design principles for Linked Data in 2006 t
 4. **Include links to other URIs for discovery:**
    - Enhance data interconnectedness by incorporating links to other URIs, maximizing reuse, and creating a richly interconnected network of machine-processable meaning, akin to the hypertext web.
 
-
+</details>
 
 # SPARQL Semantic Queries
-
+<details> 
+<summary></summary>
 ## Overview:
 
 SPARQL (SPARQL Protocol and RDF Query Language) serves as both a query language and protocol for manipulating data stored in RDF (Resource Description Framework) format—a directed, labeled graph data structure used for representing information on the Web.
@@ -83,10 +88,12 @@ Executing SPARQL queries involves using SPARQL endpoints provided by RDF stores 
 ## Conclusion:
 
 In conclusion, semantic queries in SPARQL present a powerful means of querying RDF data, focusing on semantics rather than data structure. Leveraging triple patterns, variables, graph patterns, filters, and aggregates enables efficient and effective retrieval of relevant information from RDF datasets.
-
+</details>
 
 
 # Wikidata API
+<details> 
+<summary></summary>
  
 ## Overview:
 
@@ -112,6 +119,6 @@ The Wikidata API is accessible via HTTP requests to its endpoint, supporting var
 
 - Explore all API calls in Wikidata's REST API through their official OpenAPI Swagger documentation: [Wikidata REST API](https://doc.wikimedia.org/Wikibase/master/js/rest-api/)
 
-
+</details>
 
 
