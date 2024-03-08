@@ -6,7 +6,7 @@
 * [2nd Meeting,21.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-2,21.02.2024)
 * [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
 ## 👥 Team
-* [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu)
+* [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert)
