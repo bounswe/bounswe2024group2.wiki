@@ -64,7 +64,14 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Study Linked Data      | research       | XX hour    | not completed | [#55](https://github.com/bounswe/bounswe2024group2/issues/55)       |
 | Study SPARQL      | research       | XX hour    | not completed | [#56](https://github.com/bounswe/bounswe2024group2/issues/56)        |
 
-
 </details>
 
+<details>
+<summary>Week 4</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #4         | meeting    | 2 hour    | completed | --        |
+
+</details>
 
