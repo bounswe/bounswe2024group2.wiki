@@ -72,6 +72,8 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #4         | meeting    | 2 hours    | completed | --        |
+| Revised Meeting Notes #4         | wiki    | 10 min    | completed | [#59](https://github.com/bounswe/bounswe2024group2/issues/59)     |
+
 
 </details>
 
