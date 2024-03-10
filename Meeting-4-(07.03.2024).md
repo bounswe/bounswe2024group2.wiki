@@ -7,14 +7,14 @@
 
 ## Attendees
 
-- [ ] **Rukiye Aslan**
-- [ ] **İrem Nur Yıldırım**
-- [ ] **Halil İbrahim Kasapoğlu**
-- [ ] **Buğra Mert**
-- [ ] **Yasin Baştuğ**
-- [ ] **Muhammed Erkam Gökcepınar**
-- [ ] **Deniz Coşkuner**
-- [ ] **Furkan Şenkal**
+- [x] **Rukiye Aslan**
+- [x] **İrem Nur Yıldırım**
+- [x] **Halil İbrahim Kasapoğlu**
+- [x] **Buğra Mert**
+- [x] **Yasin Baştuğ**
+- [x] **Muhammed Erkam Gökcepınar**
+- [x] **Deniz Coşkuner**
+- [x] **Furkan Şenkal**
 
 
 ## Pre-Meeting
