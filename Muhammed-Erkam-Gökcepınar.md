@@ -1,20 +1,20 @@
-# About Me
+# 👋 About Me
 
 Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering student at Bogazici University. 
 
-# Skills
+# 🔑 Skills
 
 * Python
 * C/C++
 * Java
 
-# Contact Information
+# 📫 Contact Information
 
 * [Email](mailto:muhammed.gokcepinar@std.bogazici.edu.tr)
 * [Linkedin](www.linkedin.com/in/muhammed-erkam-gökcepinar-a34266255)
 * [Github](https://github.com/m-erkam)
 
-# Contributions
+# 🚀 Contributions
 <details>
 <summary>Week 1</summary>
 
