@@ -39,3 +39,13 @@ I created the wiki page and introduced myself. I worked on the organizing labels
 | Study Git | research | 2 hour  | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/27)        |
 
 </details>
+<details>
+<summary>Week 3</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #3       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Made a research about Sparql semantic queries and Wikidata    | research | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/42)        |
+| Took some notes and orginized them  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/47)       |
+
+</details>
