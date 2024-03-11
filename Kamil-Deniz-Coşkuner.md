@@ -29,3 +29,14 @@ Java-Spring, JavaScript-React, Python
 | Study Git      | research       | 2 hours    | completed | [#35](https://github.com/bounswe/bounswe2024group2/issues/35)        |
 
 </details>
+
+
+<details>
+<summary>Week 4</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #4         | meeting    | 2 hours    | completed | --        |
+| Add meeting #5 notes |documentation    | 15 min   | completed | [#60](https://github.com/bounswe/bounswe2024group2/issues/60) |
+
+</details>
