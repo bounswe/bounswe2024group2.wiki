@@ -30,6 +30,17 @@ Java-Spring, JavaScript-React, Python
 
 </details>
 
+<details>
+<summary>Week 3</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #3         | meeting    | 1 hour    | completed | --        |
+| Study Wikidata,Linked Data, SPARQL  | research       | XX hours    | not completed | [#43](https://github.com/bounswe/bounswe2024group2/issues/43)  |
+| Document the research about Wikidata API |research & documentation | 1 hour | completed | [#45](https://github.com/bounswe/bounswe2024group2/issues/45)
+
+</details>
+
 
 <details>
 <summary>Week 4</summary>
