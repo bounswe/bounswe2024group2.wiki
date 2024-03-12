@@ -59,5 +59,8 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 | -------------------------    | ------- | --------- | ------ | ------------- | 
 | Attend Meeting #4       | meeting    | 100 mins   | Completed | None       |
 | Create Project Plan     | project  |-   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/57)         |
+| Attend Meeting #5       | meeting    | 80 mins   | Completed | None       |
+| Review Issue     | review|-   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/64)         |
+
 
 </details>
