@@ -56,6 +56,7 @@ Sir Tim Berners-Lee established four design principles for Linked Data in 2006 t
 # SPARQL Semantic Queries
 <details open> 
 <summary></summary>
+
 ## Overview:
 
 SPARQL (SPARQL Protocol and RDF Query Language) serves as both a query language and protocol for manipulating data stored in RDF (Resource Description Framework) format—a directed, labeled graph data structure used for representing information on the Web.
