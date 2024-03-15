@@ -1,10 +1,13 @@
-Welcome to the bounswe2024group2 wiki!
-
-## 🗂️ About Project
 
 # CMPE352 Group 2
-## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
-## 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
+Welcome to the CmpE352 Group 2 wiki page! You can find our meeting notes, researchs, personal pages, and all other documents related with our project here.
+
+## 🗂️ About Project
+We are developing a platform which you can rate movies and post your thoughts about them. You can find detailed information below
+* 🧾[Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
+* 🔜Project Plan
+* 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
+* 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 
 ## 📆 Meeting Notes
 * [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
@@ -12,9 +15,6 @@ Welcome to the bounswe2024group2 wiki!
 * [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
 * [4th Meeting,07.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-4-(07.03.2024))
 * [5th Meeting,10.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Meeting,10.03.2024)
-
-## 🧾 Requirements
-* [Requirements Draft](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
