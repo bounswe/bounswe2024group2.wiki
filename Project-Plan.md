@@ -9,7 +9,7 @@
 **Objectives:**
 * Set-up necessary files and documents for the upcoming project.
 * Review and update the requirements,project domain and project-related issues.
-* Revise the GitHub repo 
+* Revise the GitHub repo and wiki page 
 * Create an Initial Gant Chart
 
 **Deliverables:**
