@@ -48,7 +48,7 @@
 * 1.2.1.2.2 Films shall be browsed  by their rating.
 
 ##### 1.2.1.3 Filtering 
-* 1.2.1.3.4 The platform shall allow users to filter the search results by films, posts, directors/actors and film lists.
+* 1.2.1.3.1 The platform shall allow users to filter the search results by films, posts, directors/actors and film lists.
 
 #### 1.2.2 Films
 * 1.2.2.1 Films shall be rated by the users.
