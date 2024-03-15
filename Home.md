@@ -1,9 +1,23 @@
 Welcome to the bounswe2024group2 wiki!
 
-## About Project
+## 🗂️ About Project
 
-## Team Members
-* [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu)
+# CMPE352 Group 2
+## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
+## 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
+
+## 📆 Meeting Notes
+* [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
+* [2nd Meeting,21.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-2,21.02.2024)
+* [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
+* [4th Meeting,07.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-4-(07.03.2024))
+* [5th Meeting,10.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Meeting,10.03.2024)
+
+## 🧾 Requirements
+* [Requirements Draft](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
+
+## 👥 Team
+* [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert)
@@ -11,10 +25,30 @@ Welcome to the bounswe2024group2 wiki!
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal)
 * [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
 * [Osman Yasin Baştuğ](https://github.com/bounswe/bounswe2024group2/wiki/Yasin-Ba%C5%9Ftu%C4%9F)
+* ~~Okay Demir~~
+* ~~Sait Hızlı~~
 
-## Meeting Notes
-* [5th Meeting,10.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Meeting,10.03.2024)
-* [4th Meeting,07.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-4-(07.03.2024))
-* [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
-* [2nd Meeting,21.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-2,21.02.2024)
-* [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
+## 📝 Research
+<details>
+<summary>Repository Documentations</summary>
+
+* [Godot](https://github.com/bounswe/bounswe2024group2/wiki/Godot-Repository-(Halil-%C4%B0brahim-Kasapo%C4%9Flu))
+* [Pydantic](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan-%E2%80%90-Pydantic)
+* [React-Native](https://github.com/bounswe/bounswe2024group2/wiki/React%E2%80%90Native-Repository-Document-(M.Erkam-G%C3%B6kcep%C4%B1nar))
+* [Rust](https://github.com/bounswe/bounswe2024group2/wiki/Rust-Repository-Document-(Furkan-Şenkal))
+* [Praw](https://github.com/bounswe/bounswe2024group2/wiki/PRAW-Documentation)
+* [LWM](https://github.com/bounswe/bounswe2024group2/wiki/LWM-documentation)
+* [ColBERT](https://github.com/bounswe/bounswe2024group2/wiki/ColBERT-Repo-Documentation-%E2%80%90İrem-Nur-Yıldırım)
+
+</details>
+
+* [Git Tutorial](https://github.com/bounswe/bounswe2024group2/wiki/Git-Tutorial)
+
+* [YAML Issue Template Config](https://github.com/bounswe/bounswe2024group2/wiki/YAML-Issue-Template-Configs)
+
+* [Wikidata, Linked Data, SPARQL semantic queries, and Wikidata API](https://github.com/bounswe/bounswe2024group2/wiki/Wikidata,-Linked-Data,-SPARQL-semantic-queries,-and-Wikidata-API)
+
+## 📁 Templates
+* [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
+* [Research Template](https://github.com/bounswe/bounswe2024group2/wiki/Research-Template)
+* [Meeting Minutes Template](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-Minutes-Template)
