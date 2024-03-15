@@ -21,9 +21,9 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #1       | meeting   | 1 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Attended Meeting #1       | meeting   | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
 | Introduced Myself         | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/7)        |
-| Document a Repository | wiki    | 1 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/11)        |
+| Document a Repository | wiki    | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/11)        |
 | Organize the Labels | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/15)        |
 
 </details>
@@ -33,8 +33,8 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #2       | meeting   | 1.5 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
-| Made a research about project part      | research | 1 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/30)        |
-| Analyzed projects of different repositories  | research | 1 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/30)        |
+| Made a research about project part      | research | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/30)        |
+| Analyzed projects of different repositories  | research | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/30)        |
 | Study Git | research | 2 hours  | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/27)        |
 
 </details>
@@ -43,8 +43,8 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #3       | meeting   | 1 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
-| Made a research about Sparql semantic queries and Wikidata    | research | 1 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/42)        |
+| Attended Meeting #3       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Made a research about Sparql semantic queries and Wikidata    | research | 1 hour  | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/42)        |
 | Took some notes and orginized them  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/47)       |
 
 </details>
