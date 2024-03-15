@@ -58,9 +58,23 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 | Task                         | Subject | Duration  | Result | Related Issue |
 | -------------------------    | ------- | --------- | ------ | ------------- | 
 | Attend Meeting #4       | meeting    | 100 mins   | Completed | None       |
-| Create Project Plan     | project  |-   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/57)         |
+| Create Project Plan     | project  |30 mins   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/57)         |
 | Attend Meeting #5       | meeting    | 80 mins   | Completed | None       |
 | Review Issue     | review|-   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/64)         |
+
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+| Task                         | Subject | Duration  | Result | Related Issue |
+| -------------------------    | ------- | --------- | ------ | ------------- | 
+| Attend Meeting #6       | meeting    | 120 mins   | Completed | None       |
+| Continue with Create Project Plan    | project  |-   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/57)         |
+| Review Issue     | review|-   | In progress| [link](https://github.com/bounswe/bounswe2024group2/issues/69)         |
+| Attend PS     | PS|70 mins   | Completed | None  |
+| Update Home Wiki Page     | wiki|40 mins   | In Progress| [link](https://github.com/bounswe/bounswe2024group2/issues/70)     |
 
 
 </details>
