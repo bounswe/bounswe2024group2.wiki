@@ -68,7 +68,7 @@
 * 2.1.2 Application shall support Chrome, Opera
 
 ### 2.2 Supported Languages
-* 2.1.2 Application shall be available in English Language
+* 2.1.1 Application shall be available in English Language
 
 ### 2.3 Security
 * 2.3.1 User authorization credentials shall be encrypted.
