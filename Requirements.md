@@ -9,32 +9,55 @@
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
-
 #### 1.1.1 Signup & Login 
 * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
+* 1.1.1.2 User passwords shall meet safety criteria (min length, uppercase-lowercase letters, special symbols)
+* 1.1.1.3 Users shall be able to log in using their registered credentials.
+* 1.1.1.4 Users should have the option to reset their password via e-mail verification.
+
 
 #### 1.1.2 User Types
 ##### 1.1.2.1 Guests
 * 1.1.2.1.1 Guests shall be able to view posts
 * 1.1.2.1.2 Guests shall be able to view films
 * 1.1.2.1.3 Guests shall be able to view lists prepared by the users
+* 1.1.2.1.4 Guests shall be able to view user profiles
+* 1.1.2.1.5 Guests shall be able to search for users by their usernames.
+* 1.1.2.1.6 Guests shall be able to search for films.
+* 1.1.2.1.7 Guests shall be able to search for film lists.
+* 1.1.2.1.8 Guests shall not be able to follow existing users
+* 1.1.2.1.9 Guests shall not be able to share or like posts
+* 1.1.2.1.10 Guests shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.11 Guests shall enter their e-mail, username and a password in order to sign up.
 
 
 ##### 1.1.2.2 User
-* 1.1.2.2.1 A user shall be able to create posts
-* 1.1.2.2.2 A user shall be able to like posts.
-* 1.1.2.2.3 A user shall be able to rate films.
-* 1.1.2.2.4 A user shall be able to write comments to posts.
+* 1.1.2.2.1 Users shall be able to create posts
+* 1.1.2.2.2 Users shall be able to like posts.
+* 1.1.2.2.3 Users shall be able to rate films.
+* 1.1.2.2.4 Users shall be able to write comments to posts.
+* 1.1.2.2.5 Users shall be able to bookmark a post.
+* 1.1.2.2.6 Users shall be able to follow other users on the platform.
+* 1.1.2.2.7 Users shall be able to view her/his followers
+* 1.1.2.2.8 Users shall be able to remove her/his followers
+* 1.1.2.2.9 Users shall be able to create lists.
+* 1.1.2.2.10 Users shall be able to view other users' profiles.
+* 1.1.2.2.11 Users shall be able to perform the same actions as guests from 1.1.2.1.1 to 1.1.2.1.7
 
 
 ##### 1.1.2.3 Admin
 * 1.1.2.3.1 An admin shall be able to delete lists.
 * 1.1.2.3.2 An admin shall be able to ban user accounts.
+* 1.1.2.3.3 An admin shall be able to remove(ban) posts.
+* 1.1.2.3.4 An admin shall be able to remove(hide) comments on posts.
+* 1.1.2.3.5 An admin shall be able to perform the same actions as users.
+
 
 #### 1.1.3 Profile Preferences
-* 1.1.3.1 A user shall be able to view profile information.
-* 1.1.3.2 A user shall be able to update her/his profile information.
-
+* 1.1.3.1 Users shall be able to view profile information.
+* 1.1.3.2 Users shall be able to update her/his profile information.
+* 1.1.3.3 Users shall be able to take notification about the activities of her/his followers.
+* 1.1.3.4 Users shall be able to view films watched by him/her.
 
 
 ### 1.2 System Requirements
