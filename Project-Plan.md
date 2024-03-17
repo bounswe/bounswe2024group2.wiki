@@ -1,5 +1,6 @@
 ## Project Plan for Spring 2024/Group 2
 
+You can observe and check our current progress status via the documents related to our project plan. 
 
 
 ## Milestone #1 
