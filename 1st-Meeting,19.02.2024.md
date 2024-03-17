@@ -17,7 +17,7 @@
 - [x] **Furkan Şenkal**
 
 ## Pre-Meeting
-- Everyone created their introduce-myself page on wiki and did research on a repository they liked, documenting it on the wiki.
+Everyone created their introduce-myself page on wiki and did research on a repository they liked, documenting it on the wiki.
 
 ## Agenda
 1. Decide how to handle the issues.
