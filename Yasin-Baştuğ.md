@@ -32,3 +32,35 @@ Reach me out.
 | Study Git | research | 2 hour  | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/33)        |
 
 </details>
+
+<details>
+<summary>Week 3</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #3       | meeting   | 1 hour    | completed | --        |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #4       | meeting   | 2 hours    |completed | --        |
+| Attended Meeting #5       | meeting   | 1 hour    | completed | --        |
+| Researched SPARQL and WikiData | research | 1 hour | completed | [65](https://github.com/bounswe/bounswe2024group2/issues/65)        | 
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #6       | meeting   | 2 hours    |completed | --        |
+| Updated RAM Page | documentation   | 2 hours    |completed | [67] https://github.com/bounswe/bounswe2024group2/issues/67        |
+| Updated Project Plan | wiki   | 1 hours    |completed | --        |
+
+
+</details>
