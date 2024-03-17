@@ -8,6 +8,7 @@ We are developing a platform which you can rate movies and post your thoughts ab
 * 🔜Project Plan
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
 * 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
+* 👤 [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
 
 ## 📆 Meeting Notes
 * [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
