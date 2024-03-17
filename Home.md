@@ -5,7 +5,7 @@ Welcome to the CmpE352 Group 2 wiki page! You can find our meeting notes, resear
 ## 🗂️ About Project
 We are developing a platform which you can rate movies and post your thoughts about them. You can find detailed information below
 * 🧾[Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
-* 🔜Project Plan
+* 📽️ Project Plan(https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)
 * 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
 * 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 * 👤 [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
