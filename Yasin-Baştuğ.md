@@ -39,6 +39,7 @@ Reach me out.
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #3       | meeting   | 1 hour    | completed | --        |
+| Took Notes of Meeting #3       | meeting   | 1 hour    | completed | --        |
 
 </details>
 
