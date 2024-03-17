@@ -6,20 +6,25 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 
 | Role              | Description                        |
 |-------------------|------------------------------------|
-| 🟥 Lead           | Leads the task                    |
-| 🟩 Contributor    | Contributes to the task           |
-| 🟨 Individual     | Works individually on the task    |
-| ⬜ Not Contributed| Not contributed to task             |
-| 🟦 Reviewer       | Reviews the task                  |
+| L - Lead           | Leads the task                    |
+| C - Contributor    | Contributes to the task           |
+| I - Individual     | Works individually on the task    |
+| NC - Not Contributed| Not contributed to task             |
+| R - Reviewer       | Reviews the task                  |
+| A - Attendee      | Attended the task/meeting         |
+| NT - Note Taker   | Recorded the task/meeting         |
 
 ## Responsibility Assignment Matrix
 
 |                  | Halil İbrahim Kasapoğlu | Rukiye Aslan | Kamil Deniz Coşkuner | Mahmut Buğra Mert | İrem Nur Yıldırım | Furkan Şenkal | Muhammed Erkam Gökcepınar | Osman Yasin Baştuğ |
 |------------------|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |    |                          |              |                       |                   |                   |                |                           |                     |
-| 🚀  **Group 1**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Task 1        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
-| ☑️ Task 2        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
+| 🚀  **Meetings**    |                          |              |                       |                   |                   |                |                           |                     |
+| ☑️ Meeting #1        | A                     | NT         | A                  | A              | A              | A           | A                      | A            |
+| ☑️ Meeting #2        | NT                     | A         | A                  | A              | A              | A           | A                      | A            |
+| ☑️ Meeting #3        | A                     | A         | A                  | A              | A              | A           | A                      | NT            |
+| ☑️ Meeting #4        | A                     | A         | A                  | A              | A              | A           | A                      | A            |
+| ☑️ Meeting #5        | NT                     | A         | NC                  | A              | A              | A           | A                      | A            |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀  **Group 2**    |                          |              |                       |                   |                   |                |                           |                     |
 | ☑️ Task 3        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
