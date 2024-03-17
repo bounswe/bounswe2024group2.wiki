@@ -44,11 +44,8 @@
 </details>
 
 * [Git Tutorial](https://github.com/bounswe/bounswe2024group2/wiki/Git-Tutorial)
-
 * [YAML Issue Template Config](https://github.com/bounswe/bounswe2024group2/wiki/YAML-Issue-Template-Configs)
-
 * [Wikidata, Linked Data, SPARQL semantic queries, and Wikidata API](https://github.com/bounswe/bounswe2024group2/wiki/Wikidata,-Linked-Data,-SPARQL-semantic-queries,-and-Wikidata-API)
-
 * [Domain Analysis](https://github.com/bounswe/bounswe2024group2/wiki/Domain-Analysis)
 
 ## 📁 Templates
