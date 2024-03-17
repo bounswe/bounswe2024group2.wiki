@@ -33,6 +33,7 @@
 - [x] Document the results of researches made on Wikidata (Rukiye)
 - [x] Add meeting Notes to wiki(iremnuy)
 - [x] Take meeting noted (yasin)
+- [x] Document the results of researches made on Sparql (M.Erkam)
 - [x] Document the results of researches made on Linked Data (mahmutbugramert)
 - [x] Document the results of researches made on Wiki Data API (Deniz)
 - [x] Add responsibility assignment matrix  (Halil Kasapoğlu)
