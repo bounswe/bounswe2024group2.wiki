@@ -1,5 +1,5 @@
 # CMPE352 Group 2
-## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)
+## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%93%9E-Communication-Plan)
 ## 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 
 ## 📆 Meeting Notes
