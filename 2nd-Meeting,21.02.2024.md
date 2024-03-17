@@ -22,12 +22,12 @@
 
 ## Agenda
 
-1. **Item1:** Reviewing the past weeks unclosed issues.
-2. **Item2:** Reviewing the current communication plan and changing the weekly meeting to a more suitable date
-3. **Item3:** Git research assignment
-4. **Item4:** Discuss the issue templates for repo
-5. **Item5:** Discuss the meeting notes template 
-5. **Item6:** Discuss the project page for our repo
+1. Reviewing the past weeks unclosed issues.
+2. Reviewing the current communication plan and changing the weekly meeting to a more suitable date
+3. Git research assignment
+4. Discuss the issue templates for repo
+5. Discuss the meeting notes template 
+5. Discuss the project page for our repo
 
 
 ## Action Items
