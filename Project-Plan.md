@@ -4,7 +4,7 @@
 
 ## Milestone #1 
 
-**Timeline: 17.03.20124**
+**Timeline: 18.03.20124**
 
 **Objectives:**
 * Set-up necessary files and documents for the upcoming project.
@@ -13,7 +13,7 @@
 * Create an Initial Gant Chart
 
 **Deliverables:**
-* [Project Gant Chart]()
+* [Project Gant Chart](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pod)
 * [RAM]()
 * [Requirements]()
 * [Communication Plan]()
