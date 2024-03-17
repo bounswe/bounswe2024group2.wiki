@@ -1,5 +1,5 @@
 ## 👋 About Me
-I am Yasin. I like pasta
+I am Yasin. I love researching ML, have experience with backend and data analysis.
 
 ## 🛠️ Skills
 
