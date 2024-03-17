@@ -4,7 +4,7 @@
 
 ## 📆 Meeting Notes
 * [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting,19.02.2024)
-* [2nd Meeting,21.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-2,21.02.2024)
+* [2nd Meeting,21.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Meeting,21.02.2024)
 * [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-3-(03.03.2024))
 * [4th Meeting,07.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-4-(07.03.2024))
 * [5th Meeting,10.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Meeting,10.03.2024)
