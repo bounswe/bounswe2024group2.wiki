@@ -21,18 +21,18 @@
  Review the course metarial and links shared by assistant through discord.
 
 ## Agenda
-1. **Item1:** Review the past weeks unclosed issues.
-2. **Item2:** Discuss this week's newly shared documents by teaching stuff.
-3. **Item3:** Discuss about determining the project domain.
-4. **Item4:** Discuss the requirements of project.
-5. **Item5:** Discuss the project plan and wiki page for it.
+1. Review the past weeks unclosed issues.
+2. Discuss this week's newly shared documents by teaching stuff.
+3. Discuss about determining the project domain.
+4. Discuss the requirements of project.
+5. Discuss the project plan and wiki page for it.
 
 
 ## Action Items
 
-- [ ] **Action Item 1** Create a list about the possible domains  (Rukiye)
-- [ ] **Action Item 2** Create the first draft of the requirements (Rukiye, Erkam, Halil)
-- [ ] **Action Item 3** Add meeting notes (Furkan)
+- [x] Create a list about the possible domains  (Rukiye)
+- [x] Create the first draft of the requirements (Rukiye, Erkam, Halil)
+- [x] Add meeting notes (Furkan)
 
 
 ## Decisions made 
