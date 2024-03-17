@@ -15,7 +15,7 @@ You can observe and check our current progress status via the documents related 
 
 **Deliverables:**
 * [Project Gant Chart](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pod)
-* [RAM]()
-* [Requirements]()
-* [Communication Plan]()
-* [User Scenarios]()
+* [RAM](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
+* [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
+* [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)
+* [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
