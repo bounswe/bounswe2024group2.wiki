@@ -11,8 +11,9 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 
 # Contact Information
 
-* [LinkedIn](https://www.linkedin.com/in/furkansenkal/)
-* furkan.senkal@std.bogazici.edu.tr
+- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:furkansenkal@hotmail.com)
+- [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/furkansenkal/)
+- [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/furkansenkal)
 
 # Contributions
 
@@ -23,8 +24,8 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 | -------------------------- | ------- | --------- | --------- | ------------- | 
 | Attended Meeting #1        | wiki    | 1 hour    | COMPLETED | -----         |
 | Introduced Myself          | wiki    | 1 hour    | COMPLETED | [#12](https://github.com/bounswe/bounswe2024group2/issues/12)|
-| Organize the Labels        | wiki    | 1 hour    | COMPLETED | [#15](https://github.com/bounswe/bounswe2024group2/issues/15)|
-| Document Rust Repository   | wiki    | 1 hour    | COMPLETED | [#13](https://github.com/bounswe/bounswe2024group2/issues/13)|
+| Organized the Labels        | wiki    | 1 hour    | COMPLETED | [#15](https://github.com/bounswe/bounswe2024group2/issues/15)|
+| Documented Rust Repository   | wiki    | 1 hour    | COMPLETED | [#13](https://github.com/bounswe/bounswe2024group2/issues/13)|
 
 
 </details>
@@ -35,7 +36,7 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #2         | meeting    | 1 hour 30 min    | completed | --        |
-| Study Git      | research       | 3 hours    | completed | [#29](https://github.com/bounswe/bounswe2024group2/issues/29)        |
-| Review Issue Template   | planning| 30 minutes | completed | --        |
+| Studied Git      | research       | 3 hours    | completed | [#29](https://github.com/bounswe/bounswe2024group2/issues/29)        |
+| Reviewed Issue Template   | planning| 30 minutes | completed | --        |
 
 </details>
