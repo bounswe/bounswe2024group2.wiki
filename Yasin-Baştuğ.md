@@ -59,7 +59,7 @@ Reach me out.
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #6       | meeting   | 2 hours    |completed | --        |
-| Updated RAM Page | documentation   | 2 hours    |completed | [67] https://github.com/bounswe/bounswe2024group2/issues/67        |
+| Updated RAM Page | documentation   | 2 hours    |completed | [67] (https://github.com/bounswe/bounswe2024group2/issues/67)        |
 | Updated Project Plan | wiki   | 1 hours    |completed | --        |
 
 
