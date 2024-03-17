@@ -14,9 +14,13 @@ Demir, who has graduated 4 years ago with a honors degree, found himself disappo
 Fahri grew up in Germany during his childhood despite the fact that his origin is Samsun.At that time his parents tried to start a new life in there with their new baby-boy,but his mother Özlem, missed Samsun after 12 years of living in Münich and they all moved back to Bafra.Fahri still remembers his childhood days in Münich and especially misses those days which her mother took him to cinema to see some superhero films.Now 28 years old, Fahri still doing his best to stay up-to-date and share his thoughts on cinema platforms, however on most of the sites and especially in one called "eksi sözlük" his comments are often met with harsh insults, other platforms also either do not allow for users to comment or charge them with a subscription fee per month.Hence, Fahri seeks a platform to share his comments, ideas and criticisms for free.
 
 
-##to be
+## Mahmur Röntgenci
+
+Mahmur is a 50 years-old, retired petty officer living in İzmir.After retirement he felt a great gap during the time he spent idle in the house so he started to watch some combat films that reminds him of his former years from the film platforms both free and with charge.He first watched some cult war movies such as Full Metal Jacket,The Commander and Master Samurai and then expanded his watch-list to over 1000 films, also he started to take notes on scenes whenever he catched a mistake or inaccuracy in terms of military techniques.One day his son Erol suggested him to write those notes to a blog or a movie page as they are valuable enough to share, carrying all the experience and domain knowledge his father had all those years.Mahmur found our app tailored for his wishes, he can both keep his wish-list for the films he wants to see in future and also he can share his technical thoughts on war-scenes, he almost still feels as if he is in the office and loves to see his followers increasing day by day.
 
 
-##to be 
+## Billur Arayan
+
+Billur is a senior university student at Mimar Sinan Fine Arts University, she is living in Beşiktaş with her 2 cats.Occasionally she spends her Saturdays going to a movie in Beyoğlu.One of those Saturdays she had an unexpected encounter which led her to download our app.
 
 
