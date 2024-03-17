@@ -16,6 +16,7 @@
 
 * [Project Plan](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
+* [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%BB-Mockups)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
