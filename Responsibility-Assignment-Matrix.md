@@ -26,8 +26,8 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Meeting #4        | A                     | A         | A                  | A              | A              | A           | A                      | A            |
 | ☑️ Meeting #5        | NT                     | A         | NC                  | A              | A              | A           | A                      | A            |
 |    |                          |              |                       |                   |                   |                |                           |                     |
-| 🚀  **Group 2**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Task 3        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
+| 🚀  **Documentation**    |                          |              |                       |                   |                   |                |                           |                     |
+| ☑️ https://github.com/bounswe/bounswe2024group2/issues/16        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
 | ☑️ Task 4        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀   **Group 3**    |                          |              |                       |                   |                   |                |                           |                     |
