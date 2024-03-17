@@ -29,14 +29,14 @@
 
 
 ## Action Items
-- [x] **Action Item 1** Research wiki data api,SPARQL,Linked Data,Wikidata (Rukiye)
-- [x] **Action Item 2** Document the results of researches made on Wikidata (Rukiye)
-- [x] **Action Item 3** Add meeting Notes to wiki(iremnuy)
-- [x] **Action Item 4** Take meeting noted (yasin)
-- [x] **Action Item 5** Document the results of researches made on Linked Data (mahmutbugramert)
-- [x] **Action Item 6** Document the results of researches made on Wiki Data API (Deniz)
-- [x] **Action Item 7** Add responsibility assignment matrix  (Halil Kasapoğlu)
-- [x] **Action Item 8** Add research notes to wiki(Furkan)
+- [x] Research wiki data api,SPARQL,Linked Data,Wikidata (Rukiye)
+- [x] Document the results of researches made on Wikidata (Rukiye)
+- [x] Add meeting Notes to wiki(iremnuy)
+- [x] Take meeting noted (yasin)
+- [x] Document the results of researches made on Linked Data (mahmutbugramert)
+- [x] Document the results of researches made on Wiki Data API (Deniz)
+- [x] Add responsibility assignment matrix  (Halil Kasapoğlu)
+- [x] Add research notes to wiki(Furkan)
 
 
 ## Decisions made 
