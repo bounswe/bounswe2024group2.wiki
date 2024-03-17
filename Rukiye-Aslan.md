@@ -52,5 +52,18 @@ I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
 | Research on domain selection    | 3 hours    | completed | --       |
 | Attended Meeting #5       | meeting   | 1 hour    | completed | --        |
 | Create the first draft of the Requirements        | wiki    | 3 hours    | completed | [58](https://github.com/bounswe/bounswe2024group2/issues/58) |
+| Update Communication Plan     | wiki    | 20 min    | in review | [66](https://github.com/bounswe/bounswe2024group2/issues/66) |
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #6       | meeting   | 2 hours    |completed | --        |
+| Took the Meeting #6 notes  | documentation   | 1 hour    |completed | --        |
+| Review Meeting #6 notes on wiki | review   | --    |in progress | --        |
+| Create mockups for web application      | wiki    | --    | in progress | [71](https://github.com/bounswe/bounswe2024group2/issues/71) |
 
 </details>
