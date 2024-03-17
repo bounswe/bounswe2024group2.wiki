@@ -14,7 +14,7 @@
 
 ## Project Plan 
 
-* [Project Plan]()
+* [Project Plan](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
 
 ## 👥 Team
