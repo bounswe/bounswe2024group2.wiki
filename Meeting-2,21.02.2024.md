@@ -3,7 +3,7 @@
 - **Duration:** 1 hour 30 minutes
 - **Meeting Place/Platform:** Discord  
 - **Minutes taken by:** [Halil Ibrahim Kasapoglu]  
-- **Author of the wiki page:** [İREM NUR YILDIRIM]
+- **Author of the wiki page:** [İrem Nur Yıldırım]
 
 ## Attendees
 
@@ -18,7 +18,7 @@
 
 
 ## Pre-Meeting
- Review the course metarial and links shared by assistant through discord.
+ Review the course material and links shared by assistant through discord.
 
 ## Agenda
 
@@ -32,12 +32,12 @@
 
 ## Action Items
 
-- [ ] **Action Item 1** Study git (All)
-- [ ] **Action Item 2** Add Weekly Notes (iremnuy)
-- [ ] **Action Item 3** Create meeting notes template (iremnuy)
-- [ ] **Action Item 4** Update communication plan (Halil-Ibrahim-Kasapoglu)
-- [ ] **Action Item 5** Create issue templates for repo (Halil-Ibrahim-Kasapoglu, furkansenkal, mahmutbugramert)
-- [ ] **Action Item 6** Configure a project page for repo (m-erkam, rukiye, yasinbastug)
+- [x] Study git (All)
+- [x] Add Weekly Notes (iremnuy)
+- [x] Create meeting notes template (iremnuy)
+- [x] Update communication plan (Halil-Ibrahim-Kasapoglu)
+- [x] Create issue templates for repo (Halil-Ibrahim-Kasapoglu, furkansenkal, mahmutbugramert)
+- [x] Configure a project page for repo (m-erkam, rukiye, yasinbastug)
 
 ## Decisions made 
 
