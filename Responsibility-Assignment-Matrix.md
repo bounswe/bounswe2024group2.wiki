@@ -26,12 +26,11 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Meeting #4        | A                     | A         | A                  | A              | A              | A           | A                      | A            |
 | ☑️ Meeting #5        | NT                     | A         | NC                  | A              | A              | A           | A                      | A            |
 |    |                          |              |                       |                   |                   |                |                           |                     |
-| 🚀  **Documentation**    |                          |              |                       |                   |                   |                |                           |                     |
+| 🚀  **Documentation and Wiki**    |                          |              |                       |                   |                   |                |                           |                     |
 | ☑️ Modify the README document of the repository        | NC                     | C         | C                | NC              | NC              | NC           | NC                      | NC                |
 | ☑️ Document first meeting notes        | NC                     | C         | NC                 | NC              | C              | NC           | NC                      | NC                |
 | ☑️ Create a Meeting Notes Template      | NC                     | C         | NC                 | NC              | C              | C           | NC                      | NC                |
 | ☑️ Create an issue template      | C                     | C         | NC                 | NC              | C              | C           | NC                      | C                |
-| ☑️ Explore a Repo        | NC                     | NC         | NC                 | NC              | NC              | NC           | NC                      | I                |
 | ☑️ Add Meeting Notes 2        | C                     | NC         | NC                 | NC              | C              | NC           | NC                      | NC                |
 | ☑️ Add Meeting Notes 3        | NC                     | NC         | NC                 | NC              | C              | NC           | NC                      | C                |
 | ☑️ Document the research about Wikidata        | NC                     | I         | NC                 | NC              | NC              | NC           | NC                      | NC                |
@@ -46,16 +45,13 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ User Scenarios       | NC                     | NC          | NC                 | NC              | I              | NC           | NC                      | NC                |
 | ☑️ Document YAML Issue Template Config       | I                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
 | ☑️ Document git research page        | NC                     | NC         | C                 | NC              | NC              | NC           | NC                      | NC                |
-| ☑️ Document the meeting notes        | NC                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
-| ☑️ Document the meeting notes        | NC                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
-| ☑️ Document the meeting notes        | NC                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
-| ☑️ Document the meeting notes        | NC                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
+| ☑️ Update Wiki Home Page        | NC                     | NC         | NC                 | I              | NC              | NC           | NC                      | NC                |
+| ☑️ Update Meeting Notes        | NC                     | NC         | NC                 | NC              | NC              | I           | NC                      | NC                |
+| ☑️ Create Wiki for Researches About Wikidata, Linked Data, SPARQL semantic queries, Wikidata API        | NC                     | NC         | NC                 | NC              | NC              | I           | NC                      | NC                |
+| ☑️ Find a repository you like and document it        | C                     | C         | C                 | C              | C              | C           | C                      | C                |
+| ☑️ Introduce yourself        | C                     | C         | C                 | C              | C              | C           | C                      | C                |
+| ☑️ Revise main wiki page        | C                     | C         | C                 | I              | C              | C           | C                      | C                |
 |    |                          |              |                       |                   |                   |                |                           |                     |
-| 🚀   **Group 3**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Task 5        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
-|    |                          |              |                       |                   |                   |                |                           |                     |
-| 🚀  **Repository**  |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Add wiki        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
-| ☑️ Add readme        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
-| ☑️ Another task        | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟦 R              | 🟩 C           | 🟦 R                      | 🟨 I                |
-| ☑️ One more task      | 🟥 L                     | 🟩 C         | 🟨 I                  | ⬜ N              | 🟩 C              | 🟩 C           | 🟩 C                      | 🟨 I                |
+| 🚀   **Planning**    |                          |              |                       |                   |                   |                |                           |                     |
+| ☑️ Develop and Document Communication Plans        | I                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
+
