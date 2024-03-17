@@ -22,10 +22,10 @@ I am Furkan Şenkal, a computer engineering student at Boğaziçi University.
 
 | Task                       | Subject | Duration  | Result    | Related Issue |
 | -------------------------- | ------- | --------- | --------- | ------------- | 
-| Attended Meeting #1        | wiki    | 1 hour    | COMPLETED | -----         |
-| Introduced Myself          | wiki    | 1 hour    | COMPLETED | [#12](https://github.com/bounswe/bounswe2024group2/issues/12)|
-| Organized the Labels        | wiki    | 1 hour    | COMPLETED | [#15](https://github.com/bounswe/bounswe2024group2/issues/15)|
-| Documented Rust Repository   | wiki    | 1 hour    | COMPLETED | [#13](https://github.com/bounswe/bounswe2024group2/issues/13)|
+| Attended Meeting #1        | wiki    | 1 hour    | completed | -----         |
+| Introduced Myself          | wiki    | 1 hour    | completed | [#12](https://github.com/bounswe/bounswe2024group2/issues/12)|
+| Organized the Labels        | wiki    | 1 hour    | completed | [#15](https://github.com/bounswe/bounswe2024group2/issues/15)|
+| Documented Rust Repository   | wiki    | 1 hour    | completed | [#13](https://github.com/bounswe/bounswe2024group2/issues/13)|
 
 
 </details>
