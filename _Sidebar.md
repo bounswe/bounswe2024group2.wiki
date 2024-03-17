@@ -10,7 +10,7 @@
 * [5th Meeting,10.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Meeting,10.03.2024)
 
 ## 🧾 Requirements
-* [Requirements Draft](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
+* [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
 
 ## Project Plan 
 
