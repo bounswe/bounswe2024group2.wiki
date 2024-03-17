@@ -16,7 +16,7 @@ I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #1       | meeting   | 1 hour    | -- | --        |
+| Attended Meeting #1       | meeting   | 1 hour    | completed | --        |
 | Introduced Myself         | wiki    | 1 hour    | completed | [#4](https://github.com/bounswe/bounswe2024group2/issues/4) |
 | Document a Repository | wiki    | 1 hour    | completed | [#14](https://github.com/bounswe/bounswe2024group2/issues/14)         |
 | Take meeting #1 notes |documentation    | 1 hour    | completed | -- |
@@ -27,8 +27,30 @@ I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #2       | meeting   | 1 hour    | -- | --        |
+| Attended Meeting #2       | meeting   | 1 hour    | completed | --        |
 | Studied git        | git    | 3 hours    | completed | [#25](https://github.com/bounswe/bounswe2024group2/issues/25) |
 | Research on projects | projects    | 1 hour    | completed | [#30](https://github.com/bounswe/bounswe2024group2/issues/30)         |
 | Created and edited projects board | projects    | 2 hours    | completed | [#30](https://github.com/bounswe/bounswe2024group2/issues/30)   |
+</details>
+
+<details>
+<summary>Week 3</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #3       | meeting   | 1 hour    | completed | --        |
+| Research Wikidata, Linked Data, SPARQL | research    | 2 hours    | completed | [#41](https://github.com/bounswe/bounswe2024group2/issues/41) |
+| Document Wikidata research | documentation    | 1 hour    | completed | [#44](https://github.com/bounswe/bounswe2024group2/issues/44)         |
+</details>
+
+<details>
+<summary>Week 4</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #4       | meeting   | 2 hours    |completed | --        |
+| Research on domain selection    | 3 hours    | completed | --       |
+| Attended Meeting #5       | meeting   | 1 hour    | completed | --        |
+| Create the first draft of the Requirements        | wiki    | 3 hours    | completed | [58](https://github.com/bounswe/bounswe2024group2/issues/58) |
+
 </details>
