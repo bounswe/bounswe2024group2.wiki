@@ -22,5 +22,6 @@ Mahmur is a 50 years-old, retired petty officer living in İzmir.After retiremen
 ## Billur Arayan
 
 Billur is a senior university student at Mimar Sinan Fine Arts University, she is living in Beşiktaş with her 2 cats.Occasionally she spends her Saturdays going to a movie in Beyoğlu.One of those Saturdays she had an unexpected encounter which led her to download our app.
+She took her ticket for Dune 2 and when the time has arrived went to the cinema saloon few minutes earlier.There she saw a boy at her ages, with a t-shirt on her favorite directors's picture on it.She had an instant crush on him and thought whether to try to talk to him or not during the movie.At the end she couldn't dare to do so.When she arrived at home, she had a great idea.She thought that her crush can possibly have the our app (his t-shirt is a sign of him being a cinephile) and he may write some comments for the Dune 2 page which lets her to find his name and write to him.She soon after downloaded our app and started the follow the Dune 2 page so that she can be notified whenever someone writes a comment on the page.So thanks to our app, guess who and who are going to a movie on this Saturday?
 
 
