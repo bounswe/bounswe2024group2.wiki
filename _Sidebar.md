@@ -12,6 +12,11 @@
 ## 🧾 Requirements
 * [Requirements Draft](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-(Draft))
 
+## Project Plan 
+
+* [Project Plan]()
+* [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
+
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
