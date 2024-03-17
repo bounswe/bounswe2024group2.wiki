@@ -82,3 +82,17 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 </details>
 
+<details>
+<summary>Week 5</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #6         | meeting    | XX    | completed | --        |
+| Written Non functional requirements | requirements   | XX    | not completed | -- |
+| Reviewd System requirements | requirements   | XX    | not completed | -- |
+| Reviewed past issues | meeting    | XX    | not completed | -- |
+| Reviewed mockups | meeting    | XX    | not completed | --    |
+| Organized milestones for repository | meeting    | XX   | not completed | --        |
+
+</details>
+
