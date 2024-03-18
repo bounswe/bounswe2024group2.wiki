@@ -4,31 +4,52 @@
 <summary>Mockup List</summary>
 
 ## Sign Up Page
-![Sign Up Page](https://github.com/bounswe/bounswe2024group2/assets/64103475/f3b32488-74ea-44fb-b945-6388ef6679ee)
+<img width="1004" alt="signup page" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/6147d5d3-e56f-4614-9fef-46444e5a0680">
 
 ## Sign In Page
-![Sign In Page](https://github.com/bounswe/bounswe2024group2/assets/64103475/782d01aa-7fca-4a33-8386-08411079dc0b)
+<img width="1004" alt="signin" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/c205aea2-fff3-4615-a827-606192329246">
 
-## Main Page
-![Film App_page-0005](https://github.com/bounswe/bounswe2024group2/assets/64103475/63ff7942-7c3a-4b49-9052-82bb119d2cd9)
+## Forgot Password Page
+<img width="1004" alt="forgot password" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/aa3af1a3-91a7-4df0-be91-51c2750b5a3a">
 
-## User Profile Page
-![User Profile Page](https://github.com/bounswe/bounswe2024group2/assets/64103475/e252e91b-1707-407d-a52c-4bbf8b540528)
+## Verify Email Page
+<img width="1004" alt="verify" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/6caa9ce0-24bb-436d-92dc-7272b6cb7390">
 
-## Director Page
-![Film App_page-0007](https://github.com/bounswe/bounswe2024group2/assets/64103475/12a59fe3-f312-4709-ab2c-be33ace572ef)
+## Reset Password Page
+<img width="1004" alt="reset page" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/8a96a2ac-3bda-44f3-80f9-ad48e2f1cda5">
 
-#### Sorting Films of Director
-<img width="915" alt="Sorting Films of Director1" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/8f31501e-e20c-45f1-a7c2-75ffe0572f38">
+## Password Reset Success Page
+<img width="1004" alt="reset success" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/13858fde-01f2-46e3-a2d1-9bcda9a38e9e">
 
-## Actor/Actress Page
-![Actor/Actress Page](https://github.com/bounswe/bounswe2024group2/assets/64103475/6ec93130-aca0-455e-a094-616a5acece3e)
+## Password Reset Failed Page
+<img width="1004" alt="reset fail" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/96a53bda-701c-4d38-9027-ba9ce47b6c88">
 
-#### Sorting Films of Actor/Actress
-<img width="915" alt="Sorting Films of Actor/Actress" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/6c13068d-3416-4700-b337-ef8b39645bba">
-</details>
+## Home Page
+<img width="1004" alt="main pagee" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/dc3a5de9-1bb4-4fbf-8ceb-1a0bc6b85521">
 
-Alternatively, click [here](https://www.figma.com/file/pHZErvIoKaopt6F1n2hdTB/Film-App?type=design&node-id=0%3A1&mode=design&t=9bddCnRffVmLsx5l-1) to display mockups on Figma.
+## All Films Page
+<img width="1004" alt="all films" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/5a1f8de3-5b9f-4d33-9d01-b8683b3e63b7">
+
+## Film Details Page
+<img width="1004" alt="film page" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/81d22ba0-6b9f-44dc-86f0-cf83ad726082">
+
+## Create Post Page
+<img width="1004" alt="create post" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/14c6876b-4418-42a8-b720-7a4ea3c7e6ca">
+
+## Lists Page
+<img width="1004" alt="film lists" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/b07026e5-464c-418d-87bb-a6b9773a52fe">
+
+## Profile Page
+<img width="1004" alt="profile pagee" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/8678f5f3-5f37-47cf-b9e1-75074fce3937">
+
+## Director Profile Page
+<img width="1004" alt="Screen Shot 2024-03-18 at 21 26 19" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/07dbe211-a07a-4783-92fa-34af9b18a893">
+
+## Actor/Actress Profile Page
+<img width="1004" alt="Screen Shot 2024-03-18 at 21 26 05" src="https://github.com/bounswe/bounswe2024group2/assets/64103475/64420583-4ba5-43fd-8695-c1bef86d1c41">
+
+
+Alternatively, click [here](https://www.figma.com/file/FDEhgQzCnuzi9KBPnOnw1C/Film-App-v2?type=design&node-id=1%3A35&mode=design&t=nzDxsIT5t0dVVTVs-1) to display mockups on Figma.
 
 # Mobile Mockups
 
