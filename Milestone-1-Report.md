@@ -1,0 +1,81 @@
+# CMPE352 Group 2 Milestone 1 Report
+
+## Contributors
+
+- **Rukiye Aslan**
+- **İrem Nur Yıldırım**
+- **Halil İbrahim Kasapoğlu**
+- **Buğra Mert**
+- **Yasin Baştuğ**
+- **Muhammed Erkam Gökcepınar**
+- **Deniz Coşkuner**
+- **Furkan Şenkal**
+
+## Table of contents
+
+### Executive Summary
+
+   * 1 Introduction
+
+   * 2 Project Status
+   
+   * 3 List and Status of Deliverables
+
+   * 4 Decisions and Choices
+      
+      * 4.1 Meetings & Communication Plan & Issues
+      * 4.2 Domain Selection Process
+      * 4.3 Wikipage Documentation
+
+   * 5 Challenges
+   
+   * 6 Individual Contribution Report
+
+   * 7 Evaluation of tools and processes
+
+      * 7.1 Discord
+
+      * 7.2 WhatsApp
+ 
+      * 7.3 Github
+
+      * 7.4 Figma
+
+
+
+## 1 Introduction
+
+Introducing our film social media app which we do not give a name yet. It is a proposed social media app inspired by platforms like Letterboxd, aimed at film enthusiasts to explore, rate, and discuss their favorite movies. 
+This app aims to offer a comprehensive platform for users to immerse themselves in the world of films. By utilizing the Wikidata API, the application can tap into a vast reservoir of data encompassing details on actors, directors, genres, posters, and IMDb ratings. 
+Users will have the ability to register, login, post reviews, bookmark content, and like others' reviews. Additionally, they can follow other users, engaging in lively discussions about their favorite films. The seamless integration of Wikidata enriches the user experience by providing comprehensive information and facilitating meaningful interactions within the film community.
+
+## 2 Project Status
+
+We have been developing our GitHub repository since the beginning of the project in order to make continuous improvement and advancement. For documentation, we created a number of wikipages. These pages consist of study notes, meeting minutes, and personal pages for team members, among others. Additionally, by monitoring our progress, we have made use of Github's issues, discussions, and projects features to accomplish more efficient and well-organized teamwork.
+
+To guarantee continuous communication among the team members, we devised a communication plan and employed various methods, including Github, Whatsapp, and Discord. We choose [Halil](https://github.com/bounswe/bounswe2024group2/wiki/Halil-İbrahim-Kasapoğlu) as our communicator. We divided up the work, held weekly meetings, and took thorough meeting notes to ensure high-quality documentation.
+
+For understanding the tools that we will use in our project, we did researches on Wikidata, Linked Data, SPARQL semantic queries, and Wikidata API and documented them on wiki. Then, we chose films as our domain for the project. We identified the software requirements for this domain. Next, we created project plan, mockups and user profile scenarios. Also, We fill the responsibility assignment matrix for individual contributions.
+
+## 3 List and Status of Deliverables
+
+| Deliverable                      | Status | Related Link |
+| ------------------------- |-------------- | ------------- | 
+| Project Repository       | Completed & Delivered in Time | [Repository](https://github.com/bounswe/bounswe2024group2)        |
+| Issues      | Completed & Delivered in Time | [Repository](https://github.com/bounswe/bounswe2024group2/issues)        |
+| Communication plan       | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/💬-Communication-Plan)        |
+| Meeting Notes      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting,19.02.2024)(This is the first one, use sidebar to see others)        |
+| Requirements       | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)        |
+| Project Plan       | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)       |
+| RAM (Responsibility Assignment Matrix)      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)        |
+| Mockups      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/💻-Mockups)|
+| User Scenarios      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)|
+| Milestone Report      | Completed & Delivered in Time | You are reading it |
+
+
+## 4 Decisions and Choices
+
+### 4.1 Meetings, Communication Plan and Issues
+
+About the meetings, Initially, we attempted to meet Tuesdays at 9 p.m after class, but we realized that no assignments or deliverables were announced when we meet Tuesday. We aimed to make one each week, usually on Thursdays but occasionally on Fridays. Nevertheless, in order to select the domain and complete the deliverables, we had to hold a few more sessions last week. Our meetings are held over Discord. For convenient group communication, we have a second channel in addition to the lecture channel.
+
