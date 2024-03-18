@@ -103,6 +103,7 @@ We have organized our wiki sidebar to reflect the workflow and hierarchy of our 
 Remote Collaboration: One of the challenges we faced was effective collaboration in a remote setting, which we mitigated by establishing and adhering to a robust communication plan and regularly updating our wiki to keep all team members aligned.
 
 Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when certain tasks could not progress as planned due to dependencies on other unresolved issues. To mitigate this, we introduced more rigorous dependency tracking and proactive issue management like deadlines and reviewers. We used GitHub's issue tracking features to link dependent tasks and applied labels to identify and prioritize issues that were blocking others.
+
 Initial Disorganization of Issues: At the outset, our issues were unorganized and lacked uniformity, which led to some confusion and inefficiency. We addressed this by establishing clear guidelines for issue creation and developed specific templates for common types of issues. This structure brought about a standardized format for new issues, ensuring all necessary details were included right from the start. With the introduction of issue templates and rules, we observed a significant improvement in the clarity and organization of new issues. This facilitated better understanding and tracking of tasks, and improved our overall workflow.
 
 ## 6 Individual Contribution Report
