@@ -6,7 +6,6 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 
 | Role              | Description                        |
 |-------------------|------------------------------------|
-| L - Lead           | Leads the task                    |
 | C - Contributor    | Contributes to the task           |
 | I - Individual     | Works individually on the task    |
 | NC - Not Contributed| Not contributed to task             |
@@ -51,6 +50,8 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Find a repository you like and document it        | C                     | C         | C                 | C              | C              | C           | C                      | C                |
 | ☑️ Introduce yourself        | C                     | C         | C                 | C              | C              | C           | C                      | C                |
 | ☑️ Revise main wiki page        | C                     | C         | C                 | I              | C              | C           | C                      | C                |
+| ☑️ Organize the Labels        | NC                     | NC         | NC                 | NC              | NC              | C           | C                      | NC                |
+
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀   **Planning**    |                          |              |                       |                   |                   |                |                           |                     |
 | ☑️ Develop and Document Communication Plans        | I                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
