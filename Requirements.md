@@ -4,6 +4,8 @@
 * Admin: An admin user who can create/delete/edit posts and comments.
 * Post: A review of users about films on the platform.
 * List: Lists of films created by users/admin.
+* **KVKK**: Personal Data Protection Law with number 6698
+* **MPAA**: Motion Picture Association of America
 
 # Requirements
 ## 1. Functional Requirements
@@ -102,11 +104,15 @@
 
 ### 2.4 Privacy
 * 2.4.1 Users shall have the option to organize their profile as private.
+* 2.4.2 The application shall follow **KVKK**.
+* 2.4.3 The application shall provide a privacy policy to users and get confirmation to operate.
 
 ### 2.5 Restricted Content
-* 2.5.1 Adult content shall have age restrictions and be marked. 
+* 2.5.1 Adult content shall have age restrictions and be marked as adult content.
+* 2.5.2 The application shall provide **MPAA** rating information.
 
 ### 2.6 Performance
-* 2.6.1 The application shall respond to search queries on average XX seconds.
-* 2.6.2 The application shall not be unresponsive at a maximum of XX seconds.
+* 2.6.1 The application shall respond to search queries in an average of 5 seconds.
+* 2.6.2 The application shall not be unresponsive at a maximum of 10 seconds.
+* 2.6.3 The application shall stay responsive for up to 1000 users concurrently.
 
