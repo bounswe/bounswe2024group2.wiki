@@ -27,7 +27,7 @@
       * 4.2 Domain Selection Process
       * 4.3 Wikipage Documentation
 
-   * 5 Challenges
+   * 5 Challenges Encountered
    
    * 6 Individual Contribution Report
 
@@ -99,4 +99,15 @@ Also we list the templates for issues and meeting notes in the home page.
 We have organized our wiki sidebar to reflect the workflow and hierarchy of our project components. This makes navigation intuitive, allowing team members and assistants/professors to find information efficiently.
  
 
+## 5 Challenges Encountered
+Remote Collaboration: One of the challenges we faced was effective collaboration in a remote setting, which we mitigated by establishing and adhering to a robust communication plan and regularly updating our wiki to keep all team members aligned.
 
+Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when certain tasks could not progress as planned due to dependencies on other unresolved issues. To mitigate this, we introduced more rigorous dependency tracking and proactive issue management like deadlines and reviewers. We used GitHub's issue tracking features to link dependent tasks and applied labels to identify and prioritize issues that were blocking others.
+
+## 6 Individual Contribution Report
+| Team Member  | Contributions |
+| ------------- | ------------------------------- | 
+| ------------- | ------------------------------- | 
+
+| Attended Meeting #3       | meeting   | 1 hour    | completed | --        |
+| Researched Wikidata, Linked Data, SPARQL | research    | 2 hours    | completed | [#49](https://github.com/bounswe/bounswe2024group2/issues/49) |
