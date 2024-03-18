@@ -109,7 +109,7 @@
 
 ### 2.5 Restricted Content
 * 2.5.1 Adult content shall have age restrictions and be marked as adult content.
-* 2.5.2 The application shall provide **MPAA** rating information.
+* 2.5.2 The application shall provide **MPAA** rating information of films.
 
 ### 2.6 Performance
 * 2.6.1 The application shall respond to search queries in an average of 5 seconds.
