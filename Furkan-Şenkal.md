@@ -60,7 +60,19 @@ I am Furkan Şenkal, a junior computer engineering student at Boğaziçi Univers
 | Do research on domain analysis (Films & Series)   |  research | 2 hours | completed | -- |
 | Added meeting notes #4 to wiki  | wiki | 30 minutes    | completed | [59](https://github.com/bounswe/bounswe2024group2/issues/59)       |
 | Attended Meeting #5       | meeting   | 1 hour    | completed | --        |
-| Review the Project Plan        | wiki    | 20 minutes    | in progress | [57](https://github.com/bounswe/bounswe2024group2/issues/57) |
-| Create Wiki Page for Domain Analysis     | wiki    | 2 hours    | in progress | [64](https://github.com/bounswe/bounswe2024group2/issues/64) |
+| Reviewed the Project Plan        | wiki    | 20 minutes    | completed | [57](https://github.com/bounswe/bounswe2024group2/issues/57) |
+| Created Wiki Page for Domain Analysis     | wiki    | 2 hours    | completed | [64](https://github.com/bounswe/bounswe2024group2/issues/64) |
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #6       | meeting   | 2 hours    |completed | --        |
+| Updated Meeting Notes  | wiki   | 2 hours    |completed | [73](https://github.com/bounswe/bounswe2024group2/issues/73)       |
+| Prepared Milestone 1 Report for Wiki | wiki   | --    |completed | [83](https://github.com/bounswe/bounswe2024group2/issues/83)        |
+| Reviewed Issue Revisions      | wiki    | 30 minutes    |completed | [79](https://github.com/bounswe/bounswe2024group2/issues/79) |
 
 </details>
