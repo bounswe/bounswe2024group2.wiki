@@ -33,7 +33,7 @@
 * ~~Okay Demir~~
 * ~~Sait Hızlı~~
 
-## 📝 Research
+## 📝 Researches
 <details>
 <summary>Repository Documentations</summary>
 
