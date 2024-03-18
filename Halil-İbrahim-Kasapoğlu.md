@@ -60,9 +60,9 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #3         | meeting    | 1 hour    | completed | --        |
 | Prepare RAM Page | wiki    | 45 min   | completed | [#52](https://github.com/bounswe/bounswe2024group2/issues/52) |    
-| Study Wikidata      | research       | XX hours    | completed | [#54](https://github.com/bounswe/bounswe2024group2/issues/54)        |
-| Study Linked Data      | research       | XX hour    | completed | [#55](https://github.com/bounswe/bounswe2024group2/issues/55)       |
-| Study SPARQL      | research       | XX hour    | completed | [#56](https://github.com/bounswe/bounswe2024group2/issues/56)        |
+| Study Wikidata      | research       | 2 hours    | completed | [#54](https://github.com/bounswe/bounswe2024group2/issues/54)        |
+| Study Linked Data      | research       | 1 hour    | completed | [#55](https://github.com/bounswe/bounswe2024group2/issues/55)       |
+| Study SPARQL      | research       | 3 hours    | completed | [#56](https://github.com/bounswe/bounswe2024group2/issues/56)        |
 
 </details>
 
@@ -76,7 +76,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Attended Meeting #5         | meeting    | 1 hours    | completed | --        |
 | Take meeting #5 notes |documentation    | 1 hour   | completed | -- |
 | Create Issue Template For Wiki Revision   |  wiki | 1 hours | completed | [#62](https://github.com/bounswe/bounswe2024group2/issues/62)|
-| Create Issue Template For Research   |  wiki | 1 hours | not completed | [#61](https://github.com/bounswe/bounswe2024group2/issues/62)|
+| Create Issue Template For Research   |  wiki | 1 hours | completed | [#61](https://github.com/bounswe/bounswe2024group2/issues/62)|
 | Create Requirements Draft   |  wiki | 1 hours | completed | [#58](https://github.com/bounswe/bounswe2024group2/issues/58)|
 | Do research on domain analysis (Foods & Nutritions)   |  planning | 5 hours | completed | -- |
 
