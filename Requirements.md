@@ -66,25 +66,38 @@
 #### 1.2.1 Search
 ##### 1.2.1.1 Searching
 * 1.2.1.1.1 The platform shall allow users to search for users.
+* 1.2.1.1.2 The platform shall allow users to search for films by using the release date, genre, director’s name, rating.
+* 1.2.1.1.3 The platform shall allow users to search for directors and actors.
+* 1.2.1.1.4 The platform shall allow users to search for film lists by using the username who prepares the list.
 
 
 ##### 1.2.1.2 Browsing
 * 1.2.1.2.1 Films shall be browsed by their release year/date.
 * 1.2.1.2.2 Films shall be browsed  by their rating.
+* 1.2.1.2.3 Films shall be browsed by their genre.
 
 ##### 1.2.1.3 Filtering 
 * 1.2.1.3.1 The platform shall allow users to filter the search results by films, posts, directors/actors and film lists.
 
 #### 1.2.2 Films
 * 1.2.2.1 Films shall be rated by the users.
+* 1.2.2.2 The system shall include description, cast, genre, director about the films.
 
 #### 1.2.3 Posts
 * 1.2.3.1 Posts should be created by the users
 * 1.2.3.2 Posts shall be able to be removed by the admins.
+* 1.2.3.3 Posts should contain reviews and comments about the films.
+* 1.2.3.4 Posts should be liked by the users.
+* 1.2.3.5 Each post shall be associated with a single film in a many-to-one relationship.
+* 1.2.3.6 Posts should be commented on by the users.
+
 
 #### 1.2.4 Film Lists
 * 1.2.4.1 Film lists should be created by the users.
 * 1.2.4.2 Film lists should be liked by the users.
+* 1.2.4.3 Film lists should be commented on by the users.
+* 1.2.4.4 Film lists should have a description.
+
 
 
 ## 2. Non Functional Requirements
