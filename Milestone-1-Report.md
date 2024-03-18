@@ -67,7 +67,7 @@ For understanding the tools that we will use in our project, we did researches o
 | Meeting Notes      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting,19.02.2024)(This is the first one, use sidebar to see others)        |
 | Requirements       | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)        |
 | Project Plan       | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)       |
-| Project Gantt Chart       | Completed & Delivered in Time | [Repository](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pod)       |
+| Project Gant Chart       | Completed & Delivered in Time | [Repository](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pod)       |
 | RAM (Responsibility Assignment Matrix)      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)        |
 | Mockups      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/💻-Mockups)|
 | User Scenarios      | Completed & Delivered in Time | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)|
