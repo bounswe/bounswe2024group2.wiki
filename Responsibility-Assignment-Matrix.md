@@ -22,7 +22,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Meeting #1        | A                     | NT         | A                  | A              | A              | A           | A                      | A            |
 | ☑️ Meeting #2        | NT                     | A         | A                  | A              | A              | A           | A                      | A            |
 | ☑️ Meeting #3        | A                     | A         | A                  | A              | A              | A           | A                      | NT            |
-| ☑️ Meeting #4        | A                     | A         | A                  | A              | A              | A           | A                      | A            |
+| ☑️ Meeting #4        | A                     | A         | A                  | A              | A              | A           | NT                      | A            |
 | ☑️ Meeting #5        | NT                     | A         | NC                  | A              | A              | A           | A                      | A            |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀  **Documentation and Wiki**    |                          |              |                       |                   |                   |                |                           |                     |
