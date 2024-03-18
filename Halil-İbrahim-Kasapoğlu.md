@@ -87,12 +87,13 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #6         | meeting    | XX    | completed | --        |
-| Written Non functional requirements | requirements   | XX    | not completed | -- |
-| Reviewd System requirements | requirements   | XX    | not completed | -- |
-| Reviewed past issues | meeting    | XX    | not completed | -- |
-| Reviewed mockups | meeting    | XX    | not completed | --    |
-| Organized milestones for repository | meeting    | XX   | not completed | --        |
+| Attended Meeting #6         | meeting    | 2 hours    | completed | --        |
+| Written Non functional requirements | requirements   | 2 hours    | completed | [#77](https://github.com/bounswe/bounswe2024group2/issues/77) |
+| Reviewed System requirements | requirements & review   | 1 hour    | completed | [#76](https://github.com/bounswe/bounswe2024group2/issues/76) |
+| Reviewed past issues | review   | 3 hours    | completed | [#79](https://github.com/bounswe/bounswe2024group2/issues/79) |
+| Reviewed web mockups | review    | 30 min    | completed | [#71](https://github.com/bounswe/bounswe2024group2/issues/71)    |
+| Created mobile mockups | mobile & design | 8 hours | completed | [#81](https://github.com/bounswe/bounswe2024group2/issues/81)
+| Created app icon & banner | wiki & design | 2 hours | completed | [#82](https://github.com/bounswe/bounswe2024group2/issues/82)
 
 </details>
 
