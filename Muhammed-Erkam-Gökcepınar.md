@@ -21,7 +21,7 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #1       | meeting   | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Attended Meeting #1       | meeting   | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
 | Introduced Myself         | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/7)        |
 | Document a Repository | wiki    | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/11)        |
 | Organize the Labels | wiki    | 30 minutes    | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/15)        |
@@ -32,7 +32,7 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #2       | meeting   | 1.5 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Attended Meeting #2       | meeting   | 1.5 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
 | Made a research about project part      | research | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/30)        |
 | Analyzed projects of different repositories  | research | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/30)        |
 | Study Git | research | 2 hours  | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/27)        |
@@ -43,7 +43,7 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #3       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Attended Meeting #3       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
 | Made a research about Sparql semantic queries and Wikidata    | research | 1 hour  | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/42)        |
 | Took some notes and orginized them  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/47)       |
 
@@ -53,8 +53,19 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
-| Attended Meeting #4       | meeting   | 2 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)         |
+| Attended Meeting #4       | meeting   | 2 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
 | Made a research about domain and analyzed them with respect to Wikidata (travel planning and sharing platform)    | research | 3 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/64)        |
 | Took meeting #4 notes  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-4-(07.03.2024))       |
+| Attended Meeting #5       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
 | Reviewed the newly added issue template  | review | 10 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/62)       |
+</details>
+<details>
+<summary>Week 5</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #6       | meeting   | 2 hours    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
+| Written the system requirements and made discussion about the which features the platform should include     | requirements| 4 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/76)        |
+| Reviewed the user requirements  | requirements & review | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/75)  |
+| Updated the Readme file  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/69)       |
 </details>
