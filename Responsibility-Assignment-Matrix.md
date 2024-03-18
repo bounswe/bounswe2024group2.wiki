@@ -51,9 +51,8 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Introduce yourself        | C                     | C         | C                 | C              | C              | C           | C                      | C                |
 | ☑️ Revise main wiki page        | C                     | C         | C                 | I              | C              | C           | C                      | C                |
 | ☑️ Organize the Labels        | NC                     | NC         | NC                 | NC              | NC              | C           | C                      | NC                |
-
 |    |                          |              |                       |                   |                   |                |                           |                     |
-| 🚀   **Planning**    |                          |              |                       |                   |                   |                |                           |                     |
+| 🚀  **Planning**    |                          |              |                       |                   |                   |                |                           |                     |
 | ☑️ Develop and Document Communication Plans        | I                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
 
 |    |                          |              |                       |                   |                   |                |                           |                     |
