@@ -119,18 +119,14 @@ Initial Disorganization of Issues: At the outset, our issues were unorganized an
 ## 7 Evaluation of tools and processes
 ### 7.1 Discord
 Usage: Discord served as our primary channel for real-time communication.
-
 Evaluation: Its robust voice and text communication features facilitated dynamic discussions and rapid problem-solving sessions. The ability to create topic-specific channels helped in organizing conversations and ensuring that all team members were aware of the latest updates.
 ### 7.2 WhatsApp
 Usage: WhatsApp was used for quick, informal chats and immediate notifications.
-
 Evaluation: Its widespread adoption made it an accessible platform for all team members. However, its limited search functionality and lack of formal thread organization made it less suitable for detailed project discussions.
-
 ### 7.3 Github and Project Automation
 Usage: For version control and project management, we chose GitHub. The GitHub project automation was used extensively to streamline our workflows.
-
 Evaluation: GitHub’s automation tools, such as automated issue assignments and progress tracking, have increased our productivity by reducing manual overhead. Automated Kanban boards allowed for a clear visualization of task statuses, and GitHub Actions helped in managing CI/CD 
 pipelines. The integration of GitHub with other tools has provided a central hub for our code and project tracking.
-
 ### 7.4 Figma
-### 7.1 Discord
+Usage: Figma was our main design tool for creating mockups.
+Evaluation: Its collaborative features allowed multiple team members to work on designs simultaneously. Also it’s design structure allowed us to create mockups faster after creating the first a few ones.
