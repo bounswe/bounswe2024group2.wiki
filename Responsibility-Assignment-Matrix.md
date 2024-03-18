@@ -26,7 +26,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Meeting #5        | NT                     | A         | NC                  | A              | A              | A           | A                      | A            |
 |    |                          |              |                       |                   |                   |                |                           |                     |
 | 🚀  **Documentation and Wiki**    |                          |              |                       |                   |                   |                |                           |                     |
-| ☑️ Modify the README document of the repository        | NC                     | C         | C                | NC              | NC              | NC           | NC                      | NC                |
+| ☑️ Modify the README document of the repository        | NC                     | C         | C                | NC              | NC              | NC           | C                      | NC                |
 | ☑️ Document first meeting notes        | NC                     | C         | NC                 | NC              | C              | NC           | NC                      | NC                |
 | ☑️ Create a Meeting Notes Template      | NC                     | C         | NC                 | NC              | C              | C           | NC                      | NC                |
 | ☑️ Create an issue template      | C                     | C         | NC                 | NC              | C              | C           | NC                      | C                |
