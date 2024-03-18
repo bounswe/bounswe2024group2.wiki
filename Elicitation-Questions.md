@@ -1,3 +1,5 @@
+Prepared by: Osman Yasin Bastug
+
 ### 1.1 User Requirements
 
 #### 1.1.1 Signup & Login
