@@ -93,12 +93,6 @@ Alternatively, click [here](https://www.figma.com/file/pHZErvIoKaopt6F1n2hdTB/Fi
 ### Create Post Form
 ![Create post page](https://github.com/bounswe/bounswe2024group2/assets/36034222/c03ed5ea-9f4f-44cb-94f0-fcad542a975c)
 
-
-
-
-### Actor Page
-![actor page](https://github.com/bounswe/bounswe2024group2/assets/36034222/67acc371-9d5e-4e84-8511-99b9c6276d4e)
-
 </details>
 
 
