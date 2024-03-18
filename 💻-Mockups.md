@@ -50,6 +50,7 @@
 
 
 Alternatively, click [here](https://www.figma.com/file/FDEhgQzCnuzi9KBPnOnw1C/Film-App-v2?type=design&node-id=1%3A35&mode=design&t=nzDxsIT5t0dVVTVs-1) to display mockups on Figma.
+</details>
 
 # Mobile Mockups
 
