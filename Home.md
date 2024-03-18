@@ -1,5 +1,7 @@
 
-# CMPE352 Group 2
+<img width="1440" alt="Icon (1)" src="https://github.com/bounswe/bounswe2024group2/assets/36034222/65273fe2-1746-4751-9cce-e46750b38361">
+
+# SemanticFlix - CMPE352 Group 2
 Welcome to the CmpE352 Group 2 wiki page! You can find our meeting notes, researchs, personal pages, and all other documents related with our project here.
 
 ## 🗂️ About Project
