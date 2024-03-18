@@ -9,5 +9,9 @@ React Native is a JavaScript framework to create cross-platform mobile applicati
 
 
 
-## What I like
-I used this repo when I was an intern in last summer. I exploited the roadmap of the repository and the extra resources in the readme file. 
+## 👍🏼 What I like
+- The roadmap of the repository and the extra resources in the readme file are highly useful for beginners. 
+- React Native is flexible and scalable, cross platform mobile applications can be created with it.
+
+## 👎🏼 What I dislike
+- Initial setup process can be complex to handle since it needs to have softwares like Nodejs.
