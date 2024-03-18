@@ -57,7 +57,7 @@ I am Furkan Şenkal, a junior computer engineering student at Boğaziçi Univers
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #4       | meeting   | 2 hours    |completed | --        |
-| Do research on domain analysis (Films)   |  research | 2 hours | completed | -- |
+| Did research on domain analysis (Films)   |  research | 2 hours | completed | -- |
 | Added meeting notes #4 to wiki  | wiki | 30 minutes    | completed | [59](https://github.com/bounswe/bounswe2024group2/issues/59)       |
 | Attended Meeting #5       | meeting   | 1 hour    | completed | --        |
 | Reviewed the Project Plan        | wiki    | 20 minutes    | completed | [57](https://github.com/bounswe/bounswe2024group2/issues/57) |
