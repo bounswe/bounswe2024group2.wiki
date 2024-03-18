@@ -103,11 +103,26 @@ We have organized our wiki sidebar to reflect the workflow and hierarchy of our 
 Remote Collaboration: One of the challenges we faced was effective collaboration in a remote setting, which we mitigated by establishing and adhering to a robust communication plan and regularly updating our wiki to keep all team members aligned.
 
 Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when certain tasks could not progress as planned due to dependencies on other unresolved issues. To mitigate this, we introduced more rigorous dependency tracking and proactive issue management like deadlines and reviewers. We used GitHub's issue tracking features to link dependent tasks and applied labels to identify and prioritize issues that were blocking others.
+Initial Disorganization of Issues: At the outset, our issues were unorganized and lacked uniformity, which led to some confusion and inefficiency. We addressed this by establishing clear guidelines for issue creation and developed specific templates for common types of issues. This structure brought about a standardized format for new issues, ensuring all necessary details were included right from the start. With the introduction of issue templates and rules, we observed a significant improvement in the clarity and organization of new issues. This facilitated better understanding and tracking of tasks, and improved our overall workflow.
 
 ## 6 Individual Contribution Report
 | Team Member  | Contributions |
 | ------------- | ------------------------------- | 
 | ------------- | ------------------------------- | 
+| ------------- | ------------------------------- | 
+| ------------- | ------------------------------- | 
+| ------------- | ------------------------------- | 
+| ------------- | ------------------------------- | 
+| ------------- | ------------------------------- | 
+| Osman Yasin Baştuğ |  | 
 
-| Attended Meeting #3       | meeting   | 1 hour    | completed | --        |
-| Researched Wikidata, Linked Data, SPARQL | research    | 2 hours    | completed | [#49](https://github.com/bounswe/bounswe2024group2/issues/49) |
+## 7 Evaluation of tools and processes
+### 7.1 Discord
+### 7.2 WhatsApp
+### 7.3 Github
+### 7.4 Figma
+### 7.1 Discord
+
+GitHub and Project Automation
+Usage: For version control and project management, we chose GitHub. The GitHub project automation was used extensively to streamline our workflows.
+Evaluation: GitHub’s automation tools, such as automated issue assignments and progress tracking, have increased our productivity by reducing manual overhead. Automated Kanban boards allowed for a clear visualization of task statuses, and GitHub Actions helped in managing CI/CD pipelines. The integration of GitHub with other tools has provided a central hub for our code and project tracking.
