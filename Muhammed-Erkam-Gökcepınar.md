@@ -68,4 +68,5 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 | Written the system requirements and made discussion about the which features our platform should include     | requirements| 4 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/76)        |
 | Reviewed the user requirements  | requirements & review | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/75)  |
 | Updated the Readme file  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/69)       |
+| Updated the React Native wiki page  | wiki | 10 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/85)       |
 </details>
