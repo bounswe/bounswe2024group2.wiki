@@ -80,3 +80,21 @@ For understanding the tools that we will use in our project, we did researches o
 
 About the meetings, Initially, we attempted to meet Tuesdays at 9 p.m after class, but we realized that no assignments or deliverables were announced when we meet Tuesday. We aimed to make one each week, usually on Thursdays but occasionally on Fridays. Nevertheless, in order to select the domain and complete the deliverables, we had to hold a few more sessions last week. Our meetings are held over Discord. For convenient group communication, we have a second channel in addition to the lecture channel.
 
+### 4.2 Domain Selection Process
+
+After learning the domain should be built around semantic search we played with Wikidata API and find the domain ideas that we would be comfortable finding data during the development process. We had these as options: 
+* Films and Series
+* Food and Nutrition
+* Travel Planning and Sharing Platform
+* Archeological Site
+* Flowers
+* Books
+
+'Films and Series' and 'Archeological Site' topics had 4 votes each. We researched how we can find Archeological Site data semantically besides Wikidata. Also we discussed how these topics can be used in apps with an interactive social media design. After discussions we decided on Films domain with an idea of a social media for Films.
+
+### 4.3 Wikipage Documentation
+We chose to have artifacts like Requirements and Project Plan under 'About Project' part in our wiki home page. Then we thought that having meeting documentations chronologically listed in the home page is a good idea, ensuring easy access to discussions and decisions made in each phase of the project. Also by placing research links in the home page, we highlight the importance of foundational knowledge and the evidence-based approach to our project development. Also we list the templates for issues and meeting notes in the home page.
+We have organized our wiki sidebar to reflect the workflow and hierarchy of our project components. This makes navigation intuitive, allowing team members and assistants/professors to find information efficiently.
+ 
+
+
