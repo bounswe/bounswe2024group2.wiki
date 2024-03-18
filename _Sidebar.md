@@ -14,6 +14,7 @@
 
 ## 🧾 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
+* [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions)
 
 ## Project Plan 
 
