@@ -11,6 +11,7 @@
 * [3rd Meeting,03.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/3rd-Meeting,03.03.2024)
 * [4th Meeting,07.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/4th-Meeting,07.03.2024)
 * [5th Meeting,10.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Meeting,10.03.2024)
+* [6th Meeting,14.03.2024](https://github.com/bounswe/bounswe2024group2/wiki/6th-Meeting,14.03.2024)
 
 ## 🧾 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
