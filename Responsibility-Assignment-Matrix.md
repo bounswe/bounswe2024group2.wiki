@@ -55,4 +55,3 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | 🚀  **Planning**    |                          |              |                       |                   |                   |                |                           |                     |
 | ☑️ Develop and Document Communication Plans        | I                     | NC         | NC                 | NC              | NC              | NC           | NC                      | NC                |
 
-|    |                          |              |                       |                   |                   |                |                           |                     |
