@@ -1,5 +1,5 @@
 ## 👋 About Me
-I am Yasin. I love researching ML, have experience with backend and data analysis.
+I am Yasin. I am a junior Computer Engineering student in Bogazici University. I love researching ML, have experience with backend and data analysis.
 
 ## 🛠️ Skills
 
@@ -60,8 +60,8 @@ Reach me out.
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #6       | meeting   | 2 hours    |completed | --        |
-| Updated RAM Page | documentation   | 3 hours    |completed | [67] (https://github.com/bounswe/bounswe2024group2/issues/67)        |
-| Prepared Milestone Report 1 | documentation   | 6 hours    |completed | [83] (https://github.com/bounswe/bounswe2024group2/issues/83)    |
+| Updated RAM Page | documentation   | 3 hours    |completed | [67](https://github.com/bounswe/bounswe2024group2/issues/67)        |
+| Prepared Milestone Report 1 | documentation   | 6 hours    |completed | [83](https://github.com/bounswe/bounswe2024group2/issues/83)    |
 
 
 </details>
