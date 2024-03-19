@@ -94,6 +94,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Reviewed web mockups | review    | 30 min    | completed | [#71](https://github.com/bounswe/bounswe2024group2/issues/71)    |
 | Created mobile mockups | mobile & design | 8 hours | completed | [#81](https://github.com/bounswe/bounswe2024group2/issues/81)
 | Created app icon & banner | wiki & design | 2 hours | completed | [#82](https://github.com/bounswe/bounswe2024group2/issues/82)
+| Update Milestone Report 1 for Individual Contribution | report | 30 min | completed | [#84](https://github.com/bounswe/bounswe2024group2/issues/84)
 
 </details>
 
