@@ -14,7 +14,7 @@ You can observe and check our current progress status via the documents related 
 * Create an Initial Gant Chart
 
 **Deliverables:**
-* [Project Gant Chart](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pod)
+* [Project Gant Chart](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pdf)
 * [RAM](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)
