@@ -1,4 +1,4 @@
-# Meeting Minutes: Meeting #5 (10.07.2024)
+# Meeting Minutes: Meeting #5 (10.03.2024)
 
 - **Duration:** 1 hour  
 - **Meeting Place/Platform:** Discord  
