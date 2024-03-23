@@ -34,13 +34,13 @@ To understand what a sequence diagram is, you should be familiar with its symbol
 
 | Symbol | Name | Description|
 | -------- | -------- | -------- |
-| ![image](https://hackmd.io/_uploads/BJPmja2Ra.png)| 	Object symbol| Represents a class or object in UML. The object symbol demonstrates how an object will behave in the context of the system. Class attributes should not be listed in this shape. |
-| ![image](https://hackmd.io/_uploads/B1-5sa2Ra.png)| Activation box | Represents the time needed for an object to complete a task. The longer the task will take, the longer the activation box becomes. |
-| ![image](https://hackmd.io/_uploads/HkLsoT2RT.png)| Actor symbol | Shows entities that interact with or are external to the system. |
-| ![image](https://hackmd.io/_uploads/H1Tiiah06.png)| Package symbol |Used in UML 2.0 notation to contain interactive elements of the diagram. Also known as a frame, this rectangular shape has a small inner rectangle for labeling the diagram.  |
-| ![image](https://hackmd.io/_uploads/Sygnjan0T.png)| Lifeline symbol |Represents the passage of time as it extends downward. This dashed vertical line shows the sequential events that occur to an object during the charted process. Lifelines may begin with a labeled rectangle shape or an actor symbol. |
-| ![image](https://hackmd.io/_uploads/Hkd6sphCa.png)| Option loop symbol | Used to model if/then scenarios, i.e., a circumstance that will only occur under certain conditions. |
-| ![image](https://hackmd.io/_uploads/Synaoa30p.png)| 	Alternative symbol | Symbolizes a choice (that is usually mutually exclusive) between two or more message sequences. To represent alternatives, use the labeled rectangle shape with a dashed line inside. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/9144ce3a-79fe-46ad-a65f-822726541d8d)| 	Object symbol| Represents a class or object in UML. The object symbol demonstrates how an object will behave in the context of the system. Class attributes should not be listed in this shape. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/fb84ef78-b8d2-4bf0-ae73-fbd89b570f7c)| Activation box | Represents the time needed for an object to complete a task. The longer the task will take, the longer the activation box becomes. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/01adce2c-cb36-4e67-a01f-0ec042ada097)| Actor symbol | Shows entities that interact with or are external to the system. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/6555f2e8-3800-48e3-82c1-eadceb75bc8f)| Package symbol |Used in UML 2.0 notation to contain interactive elements of the diagram. Also known as a frame, this rectangular shape has a small inner rectangle for labeling the diagram.  |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/01d6450f-3a52-46b2-97b9-300fc2f6deda)| Lifeline symbol |Represents the passage of time as it extends downward. This dashed vertical line shows the sequential events that occur to an object during the charted process. Lifelines may begin with a labeled rectangle shape or an actor symbol. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/d2fc8402-bd54-458c-87db-5288475825ae)| Option loop symbol | Used to model if/then scenarios, i.e., a circumstance that will only occur under certain conditions. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/10d1b6a9-daec-41e8-8aed-cf9018cd6ff3)| 	Alternative symbol | Symbolizes a choice (that is usually mutually exclusive) between two or more message sequences. To represent alternatives, use the labeled rectangle shape with a dashed line inside. |
 
 ## Common message symbols
 Use the following arrows and message symbols to show how information is transmitted between objects. These symbols may reflect the start and execution of an operation or the sending and reception of a signal.
@@ -49,15 +49,15 @@ Use the following arrows and message symbols to show how information is transmit
 
 | Symbol | Name | Description |
 | -------- | -------- | -------- |
-| ![image](https://hackmd.io/_uploads/SkxpnahAp.png)| Synchronous message symbol     | Represented by a solid line with a solid arrowhead. This symbol is used when a sender must wait for a response to a message before it continues. The diagram should show both the call and the reply.     |
-| ![image](https://hackmd.io/_uploads/rktahThAT.png)| Asynchronous message symbol | Represented by a solid line with a lined arrowhead. Asynchronous messages don't require a response before the sender continues. Only the call should be included in the diagram. |
-| ![image](https://hackmd.io/_uploads/rk-Rn6n0a.png)| 	Asynchronous return message symbol | Represented by a dashed line with a lined arrowhead. |
-| ![image](https://hackmd.io/_uploads/SysR3a20p.png)| 	Asynchronous create message symbol | Represented by a dashed line with a lined arrowhead. This message creates a new object. |
-| ![image](https://hackmd.io/_uploads/rkwkTp20T.png)| 	Reply message symbol | Represented by a dashed line with a lined arrowhead, these messages are replies to calls. |
-| ![image](https://hackmd.io/_uploads/BkaJapnA6.png)| 	Delete message symbol | Represented by a solid line with a solid arrowhead, followed by an X. This message destroys an object. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/faf6d69b-dbc2-47b5-8e67-33552ca2a1a6)| Synchronous message symbol     | Represented by a solid line with a solid arrowhead. This symbol is used when a sender must wait for a response to a message before it continues. The diagram should show both the call and the reply.     |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/8627a166-ff16-4b70-ad11-c8a5d5b6209d)| Asynchronous message symbol | Represented by a solid line with a lined arrowhead. Asynchronous messages don't require a response before the sender continues. Only the call should be included in the diagram. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/e9935632-930c-4da9-ad56-0e1c90a1e673)| 	Asynchronous return message symbol | Represented by a dashed line with a lined arrowhead. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/cfb182b1-aa01-46c0-b5d2-5636eca653c1)| 	Asynchronous create message symbol | Represented by a dashed line with a lined arrowhead. This message creates a new object. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/b12d0921-cbe5-4439-8fa0-5070712590e2)| 	Reply message symbol | Represented by a dashed line with a lined arrowhead, these messages are replies to calls. |
+| ![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/218fc6ec-441b-40ce-b1bb-51378c719d44)| 	Delete message symbol | Represented by a solid line with a solid arrowhead, followed by an X. This message destroys an object. |
 
 ## An example Sequence Diagram for ATM systems
 An ATM allows patrons to access their bank accounts through a completely automated process. You can examine the steps of this process in a manageable way by drawing or viewing a sequence diagram. The example below outlines the sequential order of the interactions in the ATM system.
-![image](https://hackmd.io/_uploads/ryvja6306.png)
+![image](https://github.com/bounswe/bounswe2024group2/assets/124915257/270cc53b-ff75-4719-b17c-48088ebe3589)
 
 
