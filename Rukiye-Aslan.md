@@ -63,8 +63,18 @@ I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #6       | meeting   | 2 hours    |completed | --        |
 | Took the Meeting #6 notes  | documentation   | 1 hour    |completed | --        |
-| Review Meeting #6 notes on wiki | review   | --    |in progress | --        |
 | Created mockups for web application      | wiki    | 11 hours    | completed | [71](https://github.com/bounswe/bounswe2024group2/issues/71) |
 | Document user requirements on wiki      | wiki    | 30 minutes    | completed | [75](https://github.com/bounswe/bounswe2024group2/issues/75) |
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #7       | meeting   | 2 hours    |completed | --        |
+| Research on class diagrams      | research    | 2 hours    | completed | [91](https://github.com/bounswe/bounswe2024group2/issues/91) |
+
 
 </details>
