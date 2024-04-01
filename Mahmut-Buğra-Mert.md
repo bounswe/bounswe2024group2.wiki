@@ -97,7 +97,17 @@ Hello there! My name is Mahmut Buğra Mert. I am a junior student at Bogazici Un
 
 | Task                         | Subject | Duration  | Result | Related Links|
 | -------------------------    | ------- | --------- | ------ | ------------- | 
-| Attend Meeting #8       | meeting    | -   | Future Event| None       |
+| Attend Meeting #8       | meeting    | 30 mins   | Completed| None       |
+| Attend PS and share the content of PS with group  | PS|60 mins   | Completed | None  |
+
+
+
+</details>
+<details>
+<summary>Week 8</summary>
+
+| Task                         | Subject | Duration  | Result | Related Links|
+| -------------------------    | ------- | --------- | ------ | ------------- | 
 | Attend PS and share the content of PS with group  | PS|60 mins   | Completed | None  |
 
 
