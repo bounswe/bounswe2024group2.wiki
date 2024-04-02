@@ -1,4 +1,4 @@
-# Meeting Minutes: Meeting #X (XX.XX.XXXX)
+# Meeting Minutes: Meeting #7 (14.03.2024)
 
 - **Duration:** 110 minutes  
 - **Meeting Place/Platform:** Discord  
