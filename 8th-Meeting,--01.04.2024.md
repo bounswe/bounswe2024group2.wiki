@@ -18,7 +18,7 @@
 
 
 ## Pre-Meeting
-Review the course material and links shared by assistant through discord.
+- Review the course material and links shared by assistant through discord.
 
 ## Agenda
 1. **Item1:** Discussion of the old issues that were not closed
