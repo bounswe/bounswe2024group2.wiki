@@ -41,7 +41,7 @@ Demir, who has graduated 4 years ago with an honors degree, found himself disapp
 * 1.2.3.1 Posts should be created by the users
 * 1.2.3.3 Posts should contain reviews and comments about the films.
 * ?? Posts shall be viewed by other users in the platform.
-* ?? Posts must be belong to a film, i.e each film must be in a one to many relationship with posts.
+* ?? Posts must belong to a film, i.e each film must be in a one to many relationship with posts.
 
 
 ## Fahri Gonzolos
