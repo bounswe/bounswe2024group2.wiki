@@ -10,16 +10,19 @@ Sevda is a 17 year-old girl who has just decided to become a genuine cinephile, 
 * She will search for movies by filtering their IMDB ratings to filter cult movies.
 * Among the searched results, she will enter one of the pages that has the movie she watched and liked before.
 * On that page, she would find other profiles who have commented on that movie and enter one of this profiles.
-* She will inspect what this profile's owner is watching, plan to watch .
+* She will inspect what this profile's owner is watching, plan to watch and lists created by him/her.
 
 ### Related requirements 
 
-*
-*
-*
-*
-*
-*
+* 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
+* 1.1.1.3 Users shall be able to log in using their registered credentials.
+* 1.1.2.1.1 Users shall be able to view posts
+* 1.1.2.1.2 Users shall be able to view films
+* 1.1.2.1.3 Users shall be able to view lists prepared by the users
+* 1.1.2.1.4 Users shall be able to view user profiles
+* 1.2.1.1.2 The platform shall allow users to search for films by using the release date, genre, director’s name, rating.
+* 1.2.3.6 Posts should be commented on by the users.
+
 
 
 ## Demir Zekikunduz 
