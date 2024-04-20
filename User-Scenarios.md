@@ -31,22 +31,18 @@ Demir, who has graduated 4 years ago with an honors degree, found himself disapp
 
 ### Following Actions
 
-*
-*
-*
-*
-*
-*
-
+* Fahri will search films by filtering their type as "documentary"
+* He will pick up one of the documentaries listed and see the posts of this film.
+* He will read the reviews of other users.
 
 ### Related requirements 
 
-*
-*
-*
-*
-*
-*
+* ?? Users shall be able to filter films by their types : documentary, horror,action,comedy
+* 1.2.3.1 Posts should be created by the users
+* 1.2.3.3 Posts should contain reviews and comments about the films.
+* ?? Posts shall be viewed by other users in the platform.
+* ?? Posts must be belong to a film, i.e each film must be in a one to many relationship with posts.
+
 
 ## Fahri Gonzolos
 
