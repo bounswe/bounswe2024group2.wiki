@@ -2,7 +2,7 @@
 
 ## Sevda Kuşuçmaz
 
-Sevda is a 17 year-old girl who has just decided to become a genuine cinephile, she finds cinema magazines and long articles full of fuzzy words really exhaustive to read, she is really short-tempered and looking for cinema commentators that writes rather short but quite intellectually without going deep into unrelated issues and over biased comments.She occasionally complains about not being able to find a cinephile among her peers at highchool to discuss on cult films, new directors or 3rd wave cinema, therefore she needs a platform to follow and read what people of similar interests are watching and thinking to be able to foster her intellectual passion.
+Sevda is a 17 year-old girl who has just decided to become a genuine cinephile, she finds cinema magazines and long articles full of fuzzy words really exhaustive to read, she is really short-tempered and looking for cinema commentators that writes rather short but quite intellectually without going deep into unrelated issues and over biased comments.She occasionally complains about not being able to find a cinephile among her peers at highschool to discuss on cult films, new directors or 3rd wave cinema, therefore she needs a platform to follow and read what people of similar interests are watching and thinking to be able to foster her intellectual passion.
 
 ### Following Actions
 
@@ -37,7 +37,7 @@ Demir, who has graduated 4 years ago with an honors degree, found himself disapp
 
 ### Related requirements 
 
-* ?? Users shall be able to filter films by their types : documentary, horror,action,comedy
+* ?? Users shall be able to filter films by their types : documentary, horror, action, comedy
 * 1.2.3.1 Posts should be created by the users
 * 1.2.3.3 Posts should contain reviews and comments about the films.
 * ?? Posts shall be viewed by other users in the platform.
@@ -68,7 +68,7 @@ Fahri grew up in Germany during his childhood despite the fact that his origin i
 
 ## Mahmur Sıfırınaltında
 
-Mahmur is a 50 years-old, retired petty officer living in İzmir.After retirement he felt a great gap during the time he spent idle in the house so he started to watch some combat films that reminds him of his former years from the film platforms both free and with charge.He first watched some cult war movies such as Full Metal Jacket,The Commander and Master Samurai and then expanded his watch-list to over 1000 films, also he started to take notes on scenes whenever he catched a mistake or inaccuracy in terms of military techniques.One day his son Erol suggested him to write those notes to a blog or a movie page as they are valuable enough to share, carrying all the experience and domain knowledge his father had all those years.Mahmur found our app tailored for his wishes, he can both keep his wish-list for the films he wants to see in future and also he can share his technical thoughts on war-scenes, he almost still feels as if he is in the office and loves to see his followers increasing day by day.
+Mahmur is a 50 years-old, retired petty officer living in İzmir.After retirement he felt a great gap during the time he spent idle in the house so he started to watch some combat films that reminds him of his former years from the film platforms both free and with charge.He first watched some cult war movies such as Full Metal Jacket,The Commander and Master Samurai and then expanded his watch-list to over 1000 films, also he started to take notes on scenes whenever he caught a mistake or inaccuracy in terms of military techniques.One day his son Erol suggested him to write those notes to a blog or a movie page as they are valuable enough to share, carrying all the experience and domain knowledge his father had all those years. Mahmur found our app tailored for his wishes, he can both keep his wish-list for the films he wants to see in future and also he can share his technical thoughts on war-scenes, he almost still feels as if he is in the office and loves to see his followers increasing day by day.
 
 ### Following Actions
 1. Mahmur registers to the platform with his personal details.
@@ -91,27 +91,24 @@ Mahmur is a 50 years-old, retired petty officer living in İzmir.After retiremen
 
 ## Billur Arayan
 
-Billur is a senior university student at Mimar Sinan Fine Arts University, she is living in Beşiktaş with her 2 cats.Occasionally she spends her Saturdays going to a movie in Beyoğlu.One of those Saturdays she had an unexpected encounter which led her to download our app.
-She took her ticket for Dune 2 and when the time has arrived went to the cinema saloon few minutes earlier.There she saw a boy at her ages, with a t-shirt on her favorite directors's picture on it.She had an instant crush on him and thought whether to try to talk to him or not during the movie.At the end she couldn't dare to do so.When she arrived at home, she had a great idea.She thought that her crush can possibly have the our app (his t-shirt is a sign of him being a cinephile) and he may write some comments for the Dune 2 page which lets her to find his name and write to him.She soon after downloaded our app and started the follow the Dune 2 page so that she can be notified whenever someone writes a comment on the page.So thanks to our app, guess who and who are going to a movie on this Saturday?
+Billur is a senior university student at Mimar Sinan Fine Arts University, she is living in Beşiktaş with her 2 cats. Occasionally she spends her Saturdays going to a movie in Beyoğlu. One of those Saturdays she had an unexpected encounter which led her to download our app.
+She took her ticket for Dune 2 and when the time has arrived went to the cinema saloon few minutes earlier. There she saw a boy at her ages, with a t-shirt on her favorite directors's picture on it. She had an instant crush on him and thought whether to try to talk to him or not during the movie. At the end she couldn't dare to do so. When she arrived at home, she had a great idea. She thought that her crush can possibly have the our app (his t-shirt is a sign of him being a cinephile) and he may write some comments for the Dune 2 page which lets her to find his name and write to him.She soon after downloaded our app and started the follow the Dune 2 page so that she can be notified whenever someone writes a comment on the page. So thanks to our app, guess who and who are going to a movie on this Saturday?
 
 ### Following Actions
 
-*
-*
-*
-*
-*
-*
-
+* Billur searches for the film Dune 2.
+* Then proceed to the comments about Dune 2.
+* Sees the users on each post.
+* Sees the profile pictures of each user and recognizes her crush.
+* Follows her crush.
+* Then comments on the post of her crush.
 
 ### Related requirements 
 
-*
-*
-*
-*
-*
-*
+* **1.2.1.1.2** The platform shall allow users to search for films by using the release date, genre, director’s name, rating.
+* **1.2.1.3.1** The platform shall allow users to filter the search results by films, posts, directors/actors and film lists.
+* **1.1.2.2.6** Users shall be able to follow other users on the platform.
+* **1.1.2.2.4** Users shall be able to write comments to posts.
 
 
 
