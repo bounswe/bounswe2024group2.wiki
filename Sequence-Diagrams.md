@@ -1,0 +1,47 @@
+# Guest
+<details>
+<summary>Guest Diagrams</summary>
+
+### Register
+![register](https://planttext.com/api/plantuml/png/TP9BReCm48RtFiM8LIgH2qIYYW9LTrqqoW6cU6YjWbrvXhQvVSUOK18fB907_u_F5diMZ38ElS5MGeJdaLWCUN5oXk9uPg6X06J8IsDHy0sPe6ZcrRJR78ofgko6LtftB1751GzLPVBNxUES0RjPGH4sDA3hInYPeiU1IlX2vfyGxKC2SjyeTAasirs3ceE6r1_KVeBh9ZFGhoQomLxWbEQdF8C-Iv1IfbdTspNDQULF-vSUrMJqtVMHEaKcMrxrKgztCWKrWHXUWcI2-uKswRpgQD5PkaNzF_9YhYCbmLIERHj6B_Uew-0x5mU8A_hRelbooLjZzlfEly8V)
+
+</details>
+
+# Registered User
+<details>
+<summary>Registered User Diagrams</summary>
+
+### Login
+![login](https://www.planttext.com/api/plantuml/png/ZP51JyCm38Nl-HLMJqEYuZwfQ8nU9ksqYTrDOfM8D4MnLxH_FwTBMRaWScdgvo_lnTcmO99p7mnQ6H8SgFCibCYzCIL0Xlmr5CNB1QhZHSM-olNRrZWKV4ScgDgoczHsQqpJJ33iXyv7Q1ep_TNF1OLrKLPdhKViwH6-aFbxIEuXn_4Z2iq-XL6wtIfvmk1Tbgr6pUamy9rHTmm2htVj1XZGfNoz3B7i6d-wPZ_jd6AluSLQOeOkOHHoXe9UUidkulWl3r_w72tp_kcfh2S7DTWFifymp-jf7fU-pw_poipCHklwjbS0)
+
+### Logout
+![logout](https://www.planttext.com/api/plantuml/png/NOzD2W8n38NtEKMOlHSOg0mwxbmf7Y3QE1IcBJIfCBTtsgaYhlBplVT21b5AclqCzD2OyCAJ4-N4zYQSa0HB1GxgTC7kkgpGTsM_jM19wKx2s8sjgtGy01XJpNYEKyoAna0TT_lcnRwXSjkzIFaJslYlyXGivc8N5d4nV3MhgCRsU8pXwPB7UGkr_1yB0mTRVdq3)
+
+### Rate Film
+![rate film](https://www.planttext.com/api/plantuml/png/TP112eCm44NtSuh1lHSGKiHA3s3f0QPrb8299Ha5Rz-9JQbTT9L9_lj_FgcZK935JK0FcGDsFDee7BY_HGv84TC9xCNAXiLrKz4LwVqzGaz2TugCHPkdNMqR06Em8s6ysCb5D0RsoFAKhLWTvBJUhkcQSpEZTDieUQMLSL0I0udruvVNJKgKFx4iI_2PnEMf7HbwFbe-yMhRMrLudlrWW_lloiMWPj_hXxq0)
+
+### Bookmark Post 
+![bookmark post](https://www.planttext.com/api/plantuml/png/LP1H2eCm44J_Suh5VozGi8Zr0ANI0wncbQ198BiMl7sZZMtwbIKpRtROcWM3h7PHE8WFyA39i50W_MGAW0pxgyY9aGsARekYBVR_pwWq2lR814MRfaDj6wMg2XhlPujXXhjdWQfIHsfvJJHS_Xrx2VD2eJCzsIBGDj7SnOhqHNxkk2tgPPvxysuqmQ8Oxy2Fq2V8k4bfoibpHwIFTbcdRXq6OXxN9MTIjvgSZeTx0m00)
+
+### Create Post 
+![create post](https://www.planttext.com/api/plantuml/png/PP1H2eCm44J_Suh5VoyWf8ZD0KfB3x0rsnBGHB9RmTitqPGg_SecEszcICk2KTxZeB2N4E5AByT2aUoTAG8ov5EH5oSBLBSbBSSgls-ZiYZuG2QeJ9dMhUcKqXhEaL08Be45j5QhPtqgB3JxVIxWvdmhpaMKvAPBqXlE15CsiYJe1lu1AIn9weDny4yNnmteSueBNbdQCz-0nAt56Z2Efm6N8mNzvlLdKNggbhpDF_W1)
+
+### Like Post 
+![like posts](https://www.planttext.com/api/plantuml/png/XP112eCm44NtESNWtWi8AI9PTb4iFS3K32LKesGc1M_Vn4PqrrM6_F_-7qQrB1WaJgF2GUO0FRqS2mMo3wO0o91VHLwSh53TroHELVx_ZSgYu1EPe39bsbJJAQKrNDsRu3QpWDPgIwmlXOJcK3ctkmyAxR75azocIyx7OhCuPc2OevS3I4t9KfzpUv8OFCGDicVAqfdRInAxxTQ0SRoCkFv1ouujUPikzmK0)
+
+### Write Comments to the Posts
+![write comments to the posts](https://www.planttext.com/api/plantuml/png/PP1H2eCm44J_Suh5VoyWf8ZD0OhI0spDKWIJIB8Athvhr5ReLvRCczbXwyGOUNQZmfv3X9RUGsAAP9-98c22xLNaUU0LYcuLqHNR_pugYumlJ0I5EQQicaOfhU4Ud1Cl10-Fa3Y1rYe7bxSZ0Ae_QAioBCXqxZX8yPX6-0uNWdut_LZPA6fv3Mw9v-XXjfC0DeShIrV7cIokNAi2CwHfnFMRV-6FDZLvAmVx0000)
+
+### Follow/Unfollow User
+![follow/unfollow user](https://www.planttext.com/api/plantuml/png/bP312eCm38RlVOhWNNON729b3-3m0R8raqAjqiODttvjhSp3TjWfQPB_ovysdj7nCXg1TvuST3Hep-H8zPuSe8SO1LdMl49nNKDpB69zIuL2nXjwWaBcB7LbAqHTmsKoPdgTUlj8IO91NOiKotE6GFLrC5hIJsJQT-Nfe9DjqFIpYirDGSu3MfLVsWx-8mzcWg0yxkk85sTXIGZrcw7eIDaD15Awe0Af_Mnm_GkKhsd8gl3nRm00)
+
+### View Followers 
+![view followers](https://www.planttext.com/api/plantuml/png/NOxH2eCm34NV-nN1Ttz0w1XIzW6ExJsRsIXK7KrK_Fj5hPlurD2SatlFB1YbRuB1ftGHAdfx5efKtvWY8CFy6ch5omJPTT9bayt_wsXg57mW4sGkJSlMbSPO2tTF8row4BgH8eErPZcRdv8EnG6PQ_W1XRRxYLF3bKfN9D7JGF1A1WJj-xSqLxby7w1A7zk3KDDUsK9KM_eLu3n_0au_Y_V6Ydy1)
+
+### View Following Users 
+![view following users](https://www.planttext.com/api/plantuml/png/VP112eCm44NtESNWtWi85f7G0xIq-sapbK2C9HaLRzynJQsBqaN8aFdl_q-Qo1Xux9t2Emy1JjJPo1J8N285m0ZhhSYpvGMAyoBBlbZVtwCoo7Z3I53eFAMjRfMgQxXQck4uE3VCrdV9Aq9TgsHU7h89L3-5QoKx8TCdAwk5qwqm9-9WQI9uR9oJybzCL4fEkGyIQ0n-Xumfoj2Ese84J4qhq3O-7Ix_k5oo8M_aFry0)
+
+### Create List 
+![create list](https://www.planttext.com/api/plantuml/png/PP112i8m44NtESNGVIzGY9GQNBcoU82n6IMGf9B4Ic_lf8rOwIh3p7__VzB6X26zd1Kuf370XHuc9Wgahv42O8Jy2lB9f1cgVkQZg_9-7ON6X3UC19Kgqt9LdH1ImZ4G9eAJiGxER1n1Ih4uruVY0CrUbSkOAUzAIf4of3e6Ufm8FBrNn382FuIZMLJ_1Op-ReBRo8SSQKOlD6t1Rmx3Iyi6b8bFYpCCgyKEAWLRyZh_uWS0)
+
+</details>
