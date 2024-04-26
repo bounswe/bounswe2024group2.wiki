@@ -45,3 +45,27 @@
 ![create list](https://www.planttext.com/api/plantuml/png/PP112i8m44NtESNGVIzGY9GQNBcoU82n6IMGf9B4Ic_lf8rOwIh3p7__VzB6X26zd1Kuf370XHuc9Wgahv42O8Jy2lB9f1cgVkQZg_9-7ON6X3UC19Kgqt9LdH1ImZ4G9eAJiGxER1n1Ih4uruVY0CrUbSkOAUzAIf4of3e6Ufm8FBrNn382FuIZMLJ_1Op-ReBRo8SSQKOlD6t1Rmx3Iyi6b8bFYpCCgyKEAWLRyZh_uWS0)
 
 </details>
+
+# Admin
+<details>
+<summary>Registered Admin Diagrams</summary>
+
+### Login 
+![login](https://planttext.com/api/plantuml/png/VL5BQyCm3BxhLuZSm-w3Z3vo6VHMs5srHMVcECLIMlhlAzVf5Zes7uJ4zvBjbIXbdOO8v7JCkFP3IC19WrwnsLz5UMYG16iBdfGE98nDFtTtjDy0T5rLusuyMkqwg6FxDelnjK8bAfn9-M4wmqRiDqQgCfVPbpqe2fuf1aiEescZudO1VHG8qCwtgorJPlDgbzdRPyCxwv5jp9fh-Swn21up9MKF7EswI_5x-f7_5n8MFC_Fw_qTR0Q1FRReFjbzuIIS4mtySYAHovX_6SwloCa3hAoMtxm1)
+
+### Logout 
+![logout](https://planttext.com/api/plantuml/png/SoWkIImgAStDuKfCBialKd1CoStCumAJ2hfs2i6LnIMfkGfM2ZxvwVcb9I15cMM99QbG2IweFB9ArxmKXKIm_kBKukBC_3ou8g0gYC5M2ixvUMcPHRaAEH1ZKrBH3NP8pKi1kGe0)
+
+### Delete Film List 
+![delete list](https://planttext.com/api/plantuml/png/LP312eCm38RlVOhWtHSOE9nut6rFaBKH0caT9Wg-_QfMvcuf_Vxl3sdLSB8vYaDlumIF43avIiQsGlLQrIXMW0h7w08Qlb49ghvC-s_VkQQ1deICuCbgq3HkTq5zBrcudO1aOElZ1VEhc0kKyRxxHo6G8Ol-8hakG_LLlPTE5CU50kZiFQaEiyZg0brpPqtE7llbAjQFu0e3IpmKAE37DF0KqNXCLqNPrhMKmdQsBm00)
+
+### Ban Registered User Account 
+![ban registeredUser accounts](https://planttext.com/api/plantuml/png/LT312eCm30RWUvyYUDyB20wLNdSQUu3OPgFCfgED0zz-LIkwMw1V_Z-qJO9H9ZygD18YTDOxLiJYP8RgFYSXNm4cs4PbKN30H53fCgslkbTD0pqoH7gvB2FPHwASPqoOMA1fr1eDbsk9Wdhrk86btdrHQ2ygA7FTPth3-Duj3CXCzbZ9xHcTaxj_QUbiZ-Zjf1gqIvyHvuM32VnqqQEumEV5SfTgYUtoNpy0)
+
+### Remove Post 
+![remove posts](https://planttext.com/api/plantuml/png/LP192iCm34NtFeN8lXS8kAJ11oZj2THO1O67OAk5tBwEuv1qzq7l3sZ8Waa-tYcS92QuMSz1KH2M1RhdaeLy1vXXaygYu0ipGMUQgbSpAgtXGJv-2Uun2sYjQXPShiqB_GxC1LZx-8j2UtA32cx6VnGi2RBBXwNK5UYSN3jJzLXbwKmUmTkW7WpdsU6oyUXWYk7DoQDm36TpMwO62dPzqGy0)
+
+### Remove Comments on Posts 
+![remove comments on posts](https://planttext.com/api/plantuml/png/PP1D2i8m48NtESNGlHSeH6hDNj4JZCq8WVn8PopqzgPDIWlk1lAzxptIiU0et-0L3f96kDZWeg8eJcPedZCBXGQGePpAek0BcQ0nzLfVJQ-qXWU5D15SKmZPm72BS4yieBLQlN0wLm-q6pmKUAbt4mfjHPNB2TF_qM19q7dUKtb0vex-kWB6DMcLfIEywyko5epZZyUvyEXpLNoxCQ2u58_Xkazr5EtoRpy0)
+
+</details>
