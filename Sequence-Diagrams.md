@@ -69,3 +69,24 @@
 ![remove comments on posts](https://planttext.com/api/plantuml/png/PP1D2i8m48NtESNGlHSeH6hDNj4JZCq8WVn8PopqzgPDIWlk1lAzxptIiU0et-0L3f96kDZWeg8eJcPedZCBXGQGePpAek0BcQ0nzLfVJQ-qXWU5D15SKmZPm72BS4yieBLQlN0wLm-q6pmKUAbt4mfjHPNB2TF_qM19q7dUKtb0vex-kWB6DMcLfIEywyko5epZZyUvyEXpLNoxCQ2u58_Xkazr5EtoRpy0)
 
 </details>
+
+# User
+<details>
+<summary> User Diagrams </summary>
+
+### Search Film 
+![search film](https://planttext.com/api/plantuml/png/ZP7T2eCm38NlynJ1Urz0S8YulO3i0JARiKBLOR8nttvjrIdxWVMYfEGxvwHj8Kg3tbe7r6W_u55u0ExKweX9FOfoco09JYKOKZgHC2RLNCLkLGBaETPCGtF1WtKjvZa4BqntinQpRJ_4sJifByupvF6gND5pi0gX0EHqSju_hAW0-lKoyGE4ivUcsy38yyel8Pw9msLOMRaw6cEG03j_jIWoFGjslKxgt-PVECFlOtt6_g6TtuKx0r3uFVpH4m00)
+
+### View Film 
+![view film](https://planttext.com/api/plantuml/png/JP1D2i8m48NtSugX-rwW42abU015zwCT8P1KIQQLtjv9cs9s0-zxFqoVXABCmGCzvHtnbZW2J-9anUQw9k7G82NSJnX9w469iR7bsbGx01Y3TyTVF3iVq1Z8ITYUYXExNNsfcglSGi97Qa4KjeE25vReUE4DnbpvTsYJCcsTg_WSfmeUkSQFSBLiapgqBdqyhVkM2YvheETfp1_v0G00)
+
+### View User Profiles
+![view user profiles](https://planttext.com/api/plantuml/png/RP1D2iCW44RtSueX-rmWO0d10vIMTZzjfY3a3vqaUFkgCJI1xaRztdmFQoTaPUuxeBUC5X-EBV0WHZmMT--4-mB9uJP2Iq8lSeo5pbDwrGs0KlWqlAODUBNZntICIa4wbvUy0QijDSVRQKl5QhEGyDwIem7IJG1kBDRmmYS8emhyqA0GmkMnA72p7VvGBH-nlIsWoRL2RTpKaJzB7g2i2JKFRVowBm00)
+
+### View Post
+![view post](https://planttext.com/api/plantuml/png/JP192iCm34NtFeN8FXS8k8JW0vIMTgysMXWoOIa9ldtbnA7U2Vxx0sfPCCWw3WQ_CWTuCGL3atY9K3qZ2uqL8CDvcXu5FyW4bSlNeRhE66lXxMc7-ym2rfgK1FKjEw4vrKNLLEKt5BfICwAmwnHya0HF6nqmfCg_GvkKgSjSnTSm5N1F9Nw5g-MOr83pl0mOpoq5dDUqDFNf8Jy0)
+
+### View Film List
+![view film lists](https://planttext.com/api/plantuml/png/NP312i8m38RlUOgm-rv0g8nHF7bIz1vTX40tfSqcUtlRhMF5Mo3Vb_ydJL3oElOEwAblZxV07dXGqHchwnoK-mefu3f2HqeF2eoLpTEojIs0CNWN_k99N8zd2Oh60AHxM1-pZuULUIN6HIQboaJAMq3cec7RI5zOlV34ku6fmgx5v0ZMPK9qHZ_y6nsNpXOJlQNX0Qs4ZwEvg5OOkHmqF7JfLpy0)
+
+</details>
