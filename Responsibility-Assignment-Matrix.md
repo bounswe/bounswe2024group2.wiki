@@ -18,7 +18,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Issue Labels | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
 | ☑️ Issue Templates | 🟩 C | ⬜ N | ⬜ N | 🟦 R | ⬜ N | 🟦 R | 🟦 R | 🟩 C |
 | ☑️ Wiki Templates | ⬜ N | 🟩 C | ⬜ N | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Milestones | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Milestones | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
 | ☑️ Readme | 🟩 C | ⬜ N | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | ⬜ N |
 | ☑️ Personal Pages| 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I |
 | ☑️ Git&Repo Research | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I |
