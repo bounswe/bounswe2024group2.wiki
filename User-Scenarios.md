@@ -67,8 +67,8 @@ Fahri grew up in Germany during his childhood despite the fact that his origin i
 - **1.2.1.1.2** The platform shall allow users to search for films by using the release date, genre, director’s name, rating.
 - **1.2.3.1** Posts should be created by the users.
 - **1.2.3.3** Posts should contain reviews and comments about the films.
-- **??** Posts shall be viewed by other users on the platform.
-- **??** Posts must belong to a film, i.e., each film must be in a one-to-many relationship with posts.
+- **1.1.2.1.1** Posts shall be viewed by other users on the platform.
+- **1.2.3.2** Posts must belong to a film, i.e., each film must be in a one-to-many relationship with posts.
 
 </details>
 
