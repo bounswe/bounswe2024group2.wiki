@@ -86,6 +86,6 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Configure Environment | 🟩 C | 🟩 C | 🟩 C | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N |
 ||||||||||
 | 🚀  **Milestone Reports**    ||||||||||
-| ☑️ Milestone Report #1 | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟥 L |
+| ☑️ Milestone Report #1 | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟥 L | 🟩 C | 🟩 C |
 | ☑️ Milestone Report #2 | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟥 L |
 ||||||||||
