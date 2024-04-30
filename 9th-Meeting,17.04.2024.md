@@ -29,11 +29,11 @@
 
 ## Action Items
 
-- [ ] Revise Project Plan (mahmutbugramert , reviewe: m-erkam) 
-- [ ] Update User Scenarios (rukiyeaslan, yasinbastug, iremnuy, reviewe: Halil-Ibrahim-Kasapoglu)
-- [ ] Update Non-Functional Requirements (mahmutbugramert, reviewe: danzio19)
-- [ ] Update System Requirements (furkansenkal, reviewe : Halil-Ibrahim-Kasapoglu)
-- [ ] Update User Types of the Requirements (m-erkam, reviewe: yasinbastug)
+- [ ] Revise Project Plan (mahmutbugramert , reviewer: m-erkam) 
+- [ ] Update User Scenarios (rukiyeaslan, yasinbastug, iremnuy, reviewer: Halil-Ibrahim-Kasapoglu)
+- [ ] Update Non-Functional Requirements (mahmutbugramert, reviewer: danzio19)
+- [ ] Update System Requirements (furkansenkal, reviewer: Halil-Ibrahim-Kasapoglu)
+- [ ] Update User Types of the Requirements (m-erkam, reviewer: yasinbastug)
 - [ ] Update Signup & Login Part of the Requirements (m-erkam, iremnuy)
 - [ ] Update Glossary of the Requirements (m-erkam, rukiyeaslan)
 
