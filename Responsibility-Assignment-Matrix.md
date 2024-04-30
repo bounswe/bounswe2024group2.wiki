@@ -78,8 +78,6 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Film Search Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 | ☑️ Profile Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
 | ☑️ Main Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
-| ☑️ Login Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
-| ☑️ Signup Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 ||||||||||
 | 🚀  **Deployment**    ||||||||||
 | ☑️ Docker Research | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N |
