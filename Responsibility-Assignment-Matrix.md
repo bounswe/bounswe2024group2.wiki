@@ -74,7 +74,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ React-Native Framework Research | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N |
 | ☑️ Api Connection | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 | ☑️ Mock Data | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
-| ☑️ Authentication UI | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
+| ☑️ Authentication UI (Login and Signup) | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 | ☑️ Film Search Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 | ☑️ Profile Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
 | ☑️ Main Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
