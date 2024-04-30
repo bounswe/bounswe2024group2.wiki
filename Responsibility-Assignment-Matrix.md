@@ -44,7 +44,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ User Scenarios | 🟦 R | 🟩 C | ⬜ N | ⬜ N | 🟥 L | ⬜ N | ⬜ N | 🟩 C |
 ||||||||||
 | 🚀  **Design**    ||||||||||
-| ☑️ Class Diagrams | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C |
+| ☑️ Class Diagrams | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
 | ☑️ Sequence Diagrams | 🟦 R  | 🟩 C  | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C  |
 | ☑️ Use Case Diagrams | ⬜ N | ⬜ N | 🟩 C | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N |
 | ☑️ Diagram Tool Research | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N | ⬜ N |
@@ -78,6 +78,8 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Film Search Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 | ☑️ Profile Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
 | ☑️ Main Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N |
+| ☑️ Login Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
+| ☑️ Signup Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N |
 ||||||||||
 | 🚀  **Deployment**    ||||||||||
 | ☑️ Docker Research | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N |
