@@ -41,4 +41,5 @@ You can observe and check our current progress status via the documents related 
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
