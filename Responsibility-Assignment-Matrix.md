@@ -44,7 +44,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ User Scenarios | 🟦 R | 🟩 C | ⬜ N | ⬜ N | 🟥 L | ⬜ N | ⬜ N | 🟩 C |
 ||||||||||
 | 🚀  **Design**    ||||||||||
-| ☑️ Class Diagrams | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
+| ☑️ Class Diagrams | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | ⬜ N |
 | ☑️ Sequence Diagrams | 🟦 R  | 🟩 C  | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C  |
 | ☑️ Use Case Diagrams | ⬜ N | ⬜ N | 🟩 C | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N |
 | ☑️ Diagram Tool Research | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N | ⬜ N |
