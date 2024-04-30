@@ -89,12 +89,12 @@ Mahmur is a 50 years-old, retired petty officer living in İzmir.After retiremen
 ### Related Requirements
 - **1.1.1.1** Users shall be able to register with a unique username, e-mail address, and password.
 - **1.1.1.3** Users shall be able to log in using their registered credentials.
-- **??** Users shall be able to filter films by their types: documentary, horror, action, comedy, war.
+- **1.1.2.1.6** Users shall be able to filter films by their types: documentary, horror, action, comedy, war.
 - **1.2.3.1** Posts should be created by the users.
 - **1.2.3.3** Posts should contain reviews and comments about the films.
-- **??** Posts shall be viewed by other users on the platform.
-- **??** Posts must belong to a film, i.e., each film must be in a one-to-many relationship with posts.
-- **??** Users shall be able to create and manage a wishlist of films.
+- **1.1.2.1.1** Posts shall be viewed by other users on the platform.
+- **1.2.3.2** Posts must belong to a film, i.e., each film must be in a one-to-many relationship with posts.
+- **1.1.2.2.9** Users shall be able to create and manage a wishlist of films.
 
 </details>
 
