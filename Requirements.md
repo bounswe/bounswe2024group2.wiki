@@ -98,10 +98,10 @@
 ### 2.1 Platforms & Compatibility
 * 2.1.1 The application shall be available for Web and Mobile platforms.
 * 2.1.2 The web application shall be available for web browsers supporting ES6.
-* 2.1.5 The web application shall support FHD or higher resolutions.
-* 2.1.3 The mobile application shall be available for IOS(IOS 17 or higher) and Android(API 33 or higher) operating systems.
-* 2.1.4 The mobile application shall support portrait orientation on mobile devices.
-* 2.1.5 The mobile application shall support FHD or higher resolutions.
+* 2.1.3 The web application shall support FHD or higher resolutions.
+* 2.1.4 The mobile application shall be available for IOS(IOS 17 or higher) and Android(API 33 or higher) operating systems.
+* 2.1.5 The mobile application shall support portrait orientation on mobile devices.
+* 2.1.6 The mobile application shall support FHD or higher resolutions.
 
 ### 2.2 Supported Languages
 * 2.1.1 Application shall be available in English Language
