@@ -108,7 +108,7 @@ She took her ticket for Dune 2 and when the time has arrived went to the cinema 
 ### Following Actions
 
 * Billur searches for the film Dune 2.
-* Then proceed to the comments about Dune 2.
+* Then proceed to the posts about Dune 2.
 * Sees the users on each post.
 * Sees the profile pictures of each user and recognizes her crush.
 * Follows her crush.
@@ -121,5 +121,16 @@ She took her ticket for Dune 2 and when the time has arrived went to the cinema 
 * **1.1.2.2.6** Users shall be able to follow other users on the platform.
 * **1.1.2.2.4** Users shall be able to write comments to posts.
 
-</details>
+### Related Mockups
+#### Search for the film:
+![films page](https://github.com/bounswe/bounswe2024group2/assets/36034222/2e4d1bb7-540c-4b91-946b-1c9694c4e11c)
 
+#### See the posts for a film:
+![posts for films](https://github.com/bounswe/bounswe2024group2/assets/36034222/7f9fa1bc-0b01-4f6f-bfd1-b46a92afe1e5)
+
+#### See the details of the posts:
+![post page](https://github.com/bounswe/bounswe2024group2/assets/36034222/54b1ad4d-0f24-4115-826e-82b3d85aa1ff)
+
+#### See the profile page of the user:
+![profile page](https://github.com/bounswe/bounswe2024group2/assets/36034222/52d1c790-6161-46f0-8047-b9e6a0c17a09)
+</details>
