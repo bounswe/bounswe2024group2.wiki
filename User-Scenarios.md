@@ -116,7 +116,7 @@ She took her ticket for Dune 2 and when the time has arrived went to the cinema 
 
 ### Related requirements 
 
-* **1.2.1.1.2** The platform shall allow users to search for films by using the release date, genre, director’s name, rating.
+* **1.2.1.1.2** The platform shall allow users to semantic search for films according to the film's name, release date, genre, director’s name, rating by using Wikidata.
 * **1.2.1.3.1** The platform shall allow users to filter the search results by films, posts, directors/actors and film lists.
 * **1.1.2.2.6** Users shall be able to follow other users on the platform.
 * **1.1.2.2.4** Users shall be able to write comments to posts.
