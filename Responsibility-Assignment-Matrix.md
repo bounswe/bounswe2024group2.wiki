@@ -61,14 +61,15 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 ||||||||||
 | 🚀  **Web Implementation**    ||||||||||
 | ☑️ React Framework Research | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
-| ☑️ Api Connection | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Search Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Mock Data | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Authentication UI | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Film List | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Navigation Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Recent Posts | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Search Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
+| ☑️ Api Connection | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟥 L |
+| ☑️ Search Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
+| ☑️ Mock Data | ⬜ N | ⬜ N | 🟦 R | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
+| ☑️ Authentication UI | ⬜ N | ⬜ N | 🟩 C | 🟥 L | ⬜ N | ⬜ N | ⬜ N | 🟩 C |
+| ☑️ Film List | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
+| ☑️ Navigation Bar | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟥 L |
+| ☑️ Recent Posts | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
+| ☑️ Search Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
+| ☑️ General Design | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C |
 ||||||||||
 | 🚀  **Mobile Implementation**    ||||||||||
 | ☑️ React-Native Framework Research | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N |
