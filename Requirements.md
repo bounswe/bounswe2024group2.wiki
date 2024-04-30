@@ -99,7 +99,7 @@
 * 2.1.1 The application shall be available for Web and Mobile platforms.
 * 2.1.2 The web application shall be available for web browsers supporting ES6.
 * 2.1.3 The web application shall support FHD or higher resolutions.
-* 2.1.4 The mobile application shall be available for IOS(IOS 17 or higher) and Android(API 33 or higher) operating systems.
+* 2.1.4 The mobile application shall be available for Android(API 33 or higher) operating systems.
 * 2.1.5 The mobile application shall support portrait orientation on mobile devices.
 * 2.1.6 The mobile application shall support FHD or higher resolutions.
 
@@ -115,7 +115,7 @@
 * 2.4.3 The application shall provide a privacy policy to users and get confirmation to operate.
 
 ### 2.5 Restricted Content
-* 2.5.1 Adult content shall have age restrictions and be marked as adult content.
+* 2.5.1 Adult content shall be marked as adult content.
 * 2.5.2 The application shall provide **MPAA** rating information of films.
 
 ### 2.6 Performance
