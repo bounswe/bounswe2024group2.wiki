@@ -1,4 +1,4 @@
-# CMPE352 Group 2 Milestone 1 Report
+# CMPE352 Group 2 Milestone 2 Report
 
 ## Contributors
 
