@@ -13,6 +13,15 @@ We are developing a platform which you can rate movies and post your thoughts ab
 * 👤 [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
 * ❓ [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions)
 
+## 📝 Milestone Reports
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report)
+
+## 📊 Diagrams
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)
+
 ## 📆 Meeting Notes
 * [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)
 * [2nd Meeting,21.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-2,21.02.2024)
