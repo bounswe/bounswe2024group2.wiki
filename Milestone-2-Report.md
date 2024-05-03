@@ -47,6 +47,7 @@ We have updated our previous deliverables "User Scenarios, Requirements, Glossar
 | Deliverable/Work                       | Related Link |
 | ------------------------- | ------------- | 
 | Github Code Repository        | [Repository](https://github.com/bounswe/bounswe2024group2)        |
+| URL to the Deployed Application      | [Deployed Application](http://207.154.242.6:3000/)        |
 | Instruction to build Deployed Application       | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)        |
 | Release Tag    | [Group2-Practice-App-Release-v0.1](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.1)       |
 | Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)        |
