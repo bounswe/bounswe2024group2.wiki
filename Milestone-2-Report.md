@@ -2,31 +2,31 @@
 
 ## Contributors
 
-- **Rukiye Aslan**
-- **İrem Nur Yıldırım**
-- **Halil İbrahim Kasapoğlu**
-- **Buğra Mert**
-- **Yasin Baştuğ**
-- **Muhammed Erkam Gökcepınar**
-- **Deniz Coşkuner**
-- **Furkan Şenkal**
+* **Rukiye Aslan**
+* **Osman Yasin Baştuğ**
+* **Kamil Deniz Coşkuner**
+* **Muhammed Erkam Gökcepınar**
+* **Halil İbrahim Kasapoğlu**
+* **Mahmut Buğra Mert**
+* **Furkan Şenkal**
+* **İrem Nur Yıldırım**
 
 ## Table of contents
 
-   * 1 Introduction
+   * 1 **Introduction**
 
-   * 2 Project Status
+   * 2 **Project Status**
    
-   * 3 Links
+   * 3 **Links**
 
-   * 4 Evaluations and Lessons Learned 
+   * 4 **Evaluations and Lessons Learned**
       
       * 4.1 Evaluation of Tools
       * 4.2 Evaluation of Processes
 
-   * 5 Challenges Encountered
-   
-   * 6 Individual Contribution Report
+   * 5 **Challenges Encountered**
+               
+   * 6 **Individual Contribution Report**
 
 ### Executive Summary
 
