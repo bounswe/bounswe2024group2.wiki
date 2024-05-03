@@ -48,7 +48,7 @@ We have updated our previous deliverables "User Scenarios, Requirements, Glossar
 | ------------------------- | ------------- | 
 | Github Code Repository        | [Repository](https://github.com/bounswe/bounswe2024group2)        |
 | Instruction to build Deployed Application       | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)        |
-| Release Tag    | [Group2-Practice-App-Release-v0.1](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.1)        |
+| Release Tag    | [Group2-Practice-App-Release-v0.1](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.1)       |
 | Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)        |
 | Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagram)        |
 | Use-Case Diagram        | [PDF](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)        |
@@ -129,6 +129,18 @@ We couldn't presented the mock reviews because we deleted in the last push accid
 Banners were planned to be fetched from IMDB API but both frontend and backend were too busy to implement it on time. Hence we put placeholders for the banners instead of real ones for the presentation.
 
 ### Mobile
+
+#### Third-Party Library Compatibility 
+
+React Native has a vast ecosystem of third-party libraries, but not all of them are well-maintained or compatible with the latest versions of React Native. Ensuring compatibility and stability when using these libraries was a challenge for us. For example, one of the icon libraries that we used sometimes disappear in some environments, but we found a way to fix it eventually.
+
+#### Debugging 
+
+Debugging React Native apps can be more challenging compared to traditional web development. Issues like layout inconsistencies, and bugs required extra effort.
+
+#### Setting Up the Environment to Start
+
+Installing and using React Native CLI is the biggest challenge that we encountered while developing mobile app so far. We encountered so many user specific bugs and errors while trying to install. Finding solutions to them one by one is required patience and hard work. We even had to borrow a computer from one of our friends as a short-term solution.
 
 ## 6 Individual Contribution Report
 | Team Member  | Contributions |
