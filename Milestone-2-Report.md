@@ -50,10 +50,11 @@ We have updated our previous deliverables "User Scenarios, Requirements, Glossar
 | Instruction to build Deployed Application       | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)        |
 | Release Tag    | [Group2-Practice-App-Release-v0.1](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.1)       |
 | Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)        |
-| Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagram)        |
+| Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)        |
 | Use-Case Diagram        | [PDF](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)        |
 | Updated Project Plan (RAM is under deliverables)      | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)        |
 | Meeting Notes on Practice App (9th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/9th-Meeting,17.04.2024)        |
+| Meeting Notes on Practice App (10th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/10th-Meeting,18.04.2024)        |
 | Meeting Notes on Practice App (11th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024)        |
 | Meeting Notes on Practice App (12th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/12th-Meeting,02.05.2024)        |
 | RAM        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix) |
@@ -91,7 +92,7 @@ We paid attention to have reviewers on each pull-request and have distinct branc
 For creating diagrams and development of the application we gave importance to always distribute the load evenly and have reviewer for all work. Hence we created teams ensuring these. We will continue distribution of work this way.
 #### 4.2.3 Notes
 We had moderators, note takers and wiki editors for every meeting hence there was a reviewing mechanism inherently and also they were neatly recorded. We will continue this method.
-#### 4.2. 4 Issues
+#### 4.2.4 Issues
 They allowed us to record and review all work we need to do and did. We also created new templates for issues which made issue opening easier and have a more general look. We agree that continuing this procedure will ensure that no work will lack documentation.
 
 
@@ -107,7 +108,7 @@ Our domain films have a lot of entities like more than 100k on wikidata. For wik
 It was hard for us to connect the frontend to the backend with proper CORS settings due to the stringent security measures implemented by modern web browsers. Cross-Origin Resource Sharing (CORS) policies dictate how web browsers allow or restrict web pages to access resources from different origins. 
 To address this issue, we configured the backend server to permit requests originating from specific domains utilized by both the frontend web application and the mobile application.
 
-#### 5.1.3 SMTP Config 
+#### 5.1.3 SMTP Configuration 
 We use Google's SMTP server for email verification, however, Google has implemented security measures to protect its SMTP servers from unauthorized access.
 So, to be able to send verification emails to users, we needed to get an app password which grants permission for a specific non-Google app or device to access Google services.
 
