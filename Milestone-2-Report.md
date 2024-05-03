@@ -175,8 +175,8 @@ Installing and using React Native CLI is the biggest challenge that we encounter
   - Besides attending all meetings, I took the minutes of the [11th meeting](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024). 
   - I finally once again prepared this [milestone report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report) with Furkan Senkal.
 - **Challenges:** 
+  - It was my first time developing frontend and working with React, hence I needed to learn and implement lots of things in a limited time. Although it was a challenge I believe I did well.
   - Implementing search bar with debouncing system was a challenge for me since I couldn't comprehend the system in that little time left.
-
 
 ### Kamil Deniz Coşkuner
 - **Contributions:** 
