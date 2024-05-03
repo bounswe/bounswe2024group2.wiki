@@ -7,7 +7,7 @@
 - **Halil İbrahim Kasapoğlu**
 - **Buğra Mert**
 - **Yasin Baştuğ**
-- **Muhammed Erkam Gökçepınar**
+- **Muhammed Erkam Gökcepınar**
 - **Deniz Coşkuner**
 - **Furkan Şenkal**
 
