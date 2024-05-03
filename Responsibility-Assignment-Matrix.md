@@ -7,7 +7,6 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | 🟩 Contributor    | Significantly contributed to the task|
 | 🟨 Individual     | Works individually on the task    |
 | 🟦 Reviewer       | Reviews the task                  |
-| 🟫 Attendee       | Contributed  by attending         |
 | ⬜ Not Contributed| Not contributed to task           |
 
 ## Responsibility Assignment Matrix
