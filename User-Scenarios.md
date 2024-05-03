@@ -65,9 +65,9 @@ Fahri grew up in Germany during his childhood despite the fact that his origin i
 - **1.1.1.1** Users shall be able to register with a unique username, e-mail address, and password.
 - **1.1.1.3** Users shall be able to log in using their registered credentials.
 - **1.1.2.1.6** Global user shall be able to semantic search for films by using Wikidata.
-- **1.1.2.1.1.1** Registered users shall be able to create posts
+- **1.1.2.1.1.1** Registered users shall be able to create posts.
 - **1.2.3.1** Posts should contain reviews about the films.
-- **1.1.2.1.1** Global user shall be able to view posts
+- **1.1.2.1.1** Global user shall be able to view posts.
 
 ### Related Mockups
 #### Register to the system:
@@ -100,12 +100,32 @@ Mahmur is a 50 years-old, retired petty officer living in İzmir.After retiremen
 ### Related Requirements
 - **1.1.1.1** Users shall be able to register with a unique username, e-mail address, and password.
 - **1.1.1.3** Users shall be able to log in using their registered credentials.
-- **1.1.2.1.6** Users shall be able to filter films by their types: documentary, horror, action, comedy, war.
-- **1.2.3.1** Posts should be created by the users.
-- **1.2.3.3** Posts should contain reviews and comments about the films.
-- **1.1.2.1.1** Posts shall be viewed by other users on the platform.
-- **1.2.3.2** Posts must belong to a film, i.e., each film must be in a one-to-many relationship with posts.
-- **1.1.2.2.9** Users shall be able to create and manage a wishlist of films.
+- **1.2.1.3.1** The platform shall allow users to filter the search results by films, posts, directors/actors and film lists.
+- **1.1.2.1.1.1** Registered users shall be able to create posts
+- **1.2.3.1** Posts should contain reviews about the films.
+- **1.1.2.1.1** Global user shall be able to view posts.
+- **1.2.3.3** Each post shall be associated with a single film in a many-to-one relationship.
+- **1.1.2.1.1.9** Registered users shall be able to create lists.
+
+### Related Mockups
+#### Register to the system:
+![Mobile-signup-screen](https://github.com/bounswe/bounswe2024group2/assets/36034222/190b30e3-d447-4d19-946f-983732dbb304)
+
+#### Login to the system:
+![Mobile-login-screen](https://github.com/bounswe/bounswe2024group2/assets/36034222/f1000009-4bf5-4470-9816-c4a77a29cef7)
+
+#### Search for a film:
+![films page](https://github.com/bounswe/bounswe2024group2/assets/36034222/2e4d1bb7-540c-4b91-946b-1c9694c4e11c)
+
+#### Write a post for the film:
+![Create post page](https://github.com/bounswe/bounswe2024group2/assets/36034222/c03ed5ea-9f4f-44cb-94f0-fcad542a975c)
+
+#### See the posts for a film:
+![posts for films](https://github.com/bounswe/bounswe2024group2/assets/36034222/7f9fa1bc-0b01-4f6f-bfd1-b46a92afe1e5)
+
+### Create a Film List 
+![Create List](https://github.com/bounswe/bounswe2024group2/assets/36034222/b8d62982-8341-4349-86ed-cd70ed2ce96c)
+</details>
 
 </details>
 
