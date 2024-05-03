@@ -77,35 +77,57 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 
 <details>
 <summary>Week 6</summary>
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+Can't attend the meeting since I was abroad 
 </details>
 
 <details>
 <summary>Week 7</summary>
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #8       | meeting   | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
+| Research and plan class diagrams  | planning   | 2 hours | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/93) | 
+
 </details>
+
 
 <details>
 <summary>Week 8</summary>
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+
+Spring Break
 </details>
 
 <details>
 <summary>Week 9</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #9       | meeting   | 1 hour 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
+| Attended Meeting #10       | meeting   | 1 hour 30 minutes  | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         | 
+| Create class diagram     | planning | 3 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/107)         |
+| Update user requirements      | wiki | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/99)         |
 </details>
 
 <details>
 <summary>Week 10</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #11       | meeting   | 1 hour 30 minutes  | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         | 
+| Initialize mobile development and solve some errors     | development | 4 hours | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/108)         | 
+| Create the login and signup pages (mobile app)    | development | 3 hours | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/108)         |
+| Connect the login and signup pages to the backend (mobile app)    | development | 3 hours | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/134)         |
+| Create the forgot password related pages (mobile app)    | development | 1 hour | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/140)         | 
+| Create the search page and connect it to the backend (mobile app)    | development | 4 hours | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/147)         |
+| Review some issues about mobile dev   | review| 1 hour | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/141),[link](https://github.com/bounswe/bounswe2024group2/issues/150)          |
+</details>
+
+<details>
+<summary>Week 11</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #12       | meeting   | 2 hours  | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
+| Create the APK file of the mobile app    | development | 2 hours   | completed | [link](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.1)         |
+| Create wiki page of the meeting notes 11     | wiki | 1 hour   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/167)         |
 </details>
