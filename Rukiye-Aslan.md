@@ -116,7 +116,7 @@ SPRING BREAK
 | Attended huddles with backend team       | meeting   | 4 hours    |completed | --        |
 | Helped frontend and mobile team on using endpoints in backend       | meeting   | 2 hours    |completed | --        |
 |   Implement logout endpoint   | backend    | 4 hours    | completed | [121](https://github.com/bounswe/bounswe2024group2/issues/121) |
-|   Implement email verification   | backend    | 3 hours    | completed | [123](https://github.com/bounswe/bounswe2024group2/issues/123) |
+|   Implement email verification during signup | backend    | 3 hours    | completed | [123](https://github.com/bounswe/bounswe2024group2/issues/123) |
 |   Fix cors error in backend   | backend    | 1 hour    | completed | [144](https://github.com/bounswe/bounswe2024group2/issues/144) |
 |  Update user endpoints in backend   | backend    | 2 hours    | completed | [144](https://github.com/bounswe/bounswe2024group2/issues/144) |
 |  Implement semantic search in backend  | backend    | 2 hours    | completed | [148](https://github.com/bounswe/bounswe2024group2/pull/148) |
