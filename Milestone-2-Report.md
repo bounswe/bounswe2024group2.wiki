@@ -165,7 +165,19 @@ Installing and using React Native CLI is the biggest challenge that we encounter
   
 ### Osman Yasin Baştuğ
 - **Contributions:** 
+  - I created a general issue template which enable all team members to open a issue generically and easily [#84](https://github.com/bounswe/bounswe2024group2/issues/84).  
+  - I have done the [planning](https://github.com/bounswe/bounswe2024group2/issues/94) of Sequence Diagrams which helped us know which tools we will use (PlantUml), how we will distribute work and the general process.
+  - I updated two of [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios) according to the feedback of Milestone 1 [#102](https://github.com/bounswe/bounswe2024group2/issues/102). 
+  - We created the [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams) with Rukiye Aslan and Mahmut Bugra Mert distributing the diagrams and actions of the actors as I did Admin [#106](https://github.com/bounswe/bounswe2024group2/issues/106).
+  - I have initialized the design items of the main page and upgraded the authentication design items with css files.
+  - I created the (Login Page)[http://207.154.242.6:3000/login] of the web app frontend and attached with the login endpoint. I also implemented a system where the profile becomes reachable when logged in, hence a state logged local storage system. [#127](https://github.com/bounswe/bounswe2024group2/issues/127), [#146](https://github.com/bounswe/bounswe2024group2/issues/146). I also created the [Main Page](http://207.154.242.6:3000/main-page) with film list bars and a navigation bar [#159](https://github.com/bounswe/bounswe2024group2/issues/159).
+  - I implemented a search bar on navigation bar of the main page enabling users to see  5 search results with their input patterns that is fetched from the wikidata endpoint in backend [#161](https://github.com/bounswe/bounswe2024group2/issues/161). 
+  - I reviewed the works of my frontend teammates Mahmut Bugra Mert and Kamil Deniz Coskuner.
+  - Besides attending all meetings, I took the minutes of the [11th meeting](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024). 
+  - I finally once again prepared this [milestone report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report) with Furkan Senkal.
 - **Challenges:** 
+  - Implementing search bar with debouncing system was a challenge for me since I couldn't comprehend the system in that little time left.
+
 
 ### Kamil Deniz Coşkuner
 - **Contributions:** 
