@@ -1,11 +1,3 @@
-# Guest
-<details>
-<summary>Guest Diagrams</summary>
-
-### Register
-![register](https://planttext.com/api/plantuml/png/TP9BReCm48RtFiM8LIgH2qIYYW9LTrqqoW6cU6YjWbrvXhQvVSUOK18fB907_u_F5diMZ38ElS5MGeJdaLWCUN5oXk9uPg6X06J8IsDHy0sPe6ZcrRJR78ofgko6LtftB1751GzLPVBNxUES0RjPGH4sDA3hInYPeiU1IlX2vfyGxKC2SjyeTAasirs3ceE6r1_KVeBh9ZFGhoQomLxWbEQdF8C-Iv1IfbdTspNDQULF-vSUrMJqtVMHEaKcMrxrKgztCWKrWHXUWcI2-uKswRpgQD5PkaNzF_9YhYCbmLIERHj6B_Uew-0x5mU8A_hRelbooLjZzlfEly8V)
-
-</details>
 
 # Registered User
 <details>
@@ -70,9 +62,12 @@
 
 </details>
 
-# User
+# Global User
 <details>
-<summary> User Diagrams </summary>
+<summary>Global User Diagrams </summary>
+
+### Register
+![register](https://planttext.com/api/plantuml/png/TP9BReCm48RtFiM8LIgH2qIYYW9LTrqqoW6cU6YjWbrvXhQvVSUOK18fB907_u_F5diMZ38ElS5MGeJdaLWCUN5oXk9uPg6X06J8IsDHy0sPe6ZcrRJR78ofgko6LtftB1751GzLPVBNxUES0RjPGH4sDA3hInYPeiU1IlX2vfyGxKC2SjyeTAasirs3ceE6r1_KVeBh9ZFGhoQomLxWbEQdF8C-Iv1IfbdTspNDQULF-vSUrMJqtVMHEaKcMrxrKgztCWKrWHXUWcI2-uKswRpgQD5PkaNzF_9YhYCbmLIERHj6B_Uew-0x5mU8A_hRelbooLjZzlfEly8V)
 
 ### Search Film 
 ![search film](https://planttext.com/api/plantuml/png/ZP7T2eCm38NlynJ1Urz0S8YulO3i0JARiKBLOR8nttvjrIdxWVMYfEGxvwHj8Kg3tbe7r6W_u55u0ExKweX9FOfoco09JYKOKZgHC2RLNCLkLGBaETPCGtF1WtKjvZa4BqntinQpRJ_4sJifByupvF6gND5pi0gX0EHqSju_hAW0-lKoyGE4ivUcsy38yyel8Pw9msLOMRaw6cEG03j_jIWoFGjslKxgt-PVECFlOtt6_g6TtuKx0r3uFVpH4m00)
