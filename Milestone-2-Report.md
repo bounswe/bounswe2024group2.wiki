@@ -108,8 +108,9 @@ Our domain films have a lot of entities like more than 100k on wikidata. For wik
 It was hard for us to connect frontend to backend with proper cors settings. 
 `TODO more blah blah`
 
-#### SMPT Config ? 
-`TODO Rukiyeye sormak lazim, illaki zorluk cikmistir`
+#### SMTP Config 
+We use Google's SMTP server for email verification, however, Google has implemented security measures to protect its SMTP servers from unauthorized access.
+So, to be able to send verification emails to users, we needed to get an app password which grants permission for a specific non-Google app or device to access Google services.
 
 ### Devops
 
