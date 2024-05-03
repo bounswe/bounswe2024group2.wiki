@@ -24,9 +24,9 @@ classDiagram
       +viewFilm(String name)
       +viewFilmList(int id)
       +viewProfile(String username)
-      +searchUsers(String searchWord):List<User>
+      +searchUsers(String searchWord):List~User~
       +searchFilms(String searchWord):WikidataObject
-      +serachLists(String searchWord):List<FilmList>
+      +serachLists(String searchWord):List~FilmList~
     }
     class Admin{
       +deleteList(int List_id)
@@ -43,7 +43,7 @@ classDiagram
       +String content
       +String film_name
       +User author
-      +List<String> comments
+      +List~String~ comments
       +int like_count
       +create(String content, String film_name, User author)
       +delete(int post_id)
@@ -55,9 +55,9 @@ classDiagram
     class Film{
        +String name 
        +String description
-       +List<Actor> cast 
+       +List~Actor~ cast 
        +String genre
-       +List<Director> director
+       +List~Director~ director
        +String release_date
        +double rating
        +rateFilm(String film_name, double rating)
@@ -67,11 +67,11 @@ classDiagram
        +int id 
        +String title 
        +String description
-       +List<Film> films
+       +List~Film~ films
        +User creator
        +int like_count
-       +List<String> comments
-       +createFilmlist(String title, String description, List films, User creator)
+       +List~String~ comments
+       +createFilmlist(String title, String description, List~Film~ films, User creator)
        +deleteFilmlist(int film_list_id)
        +likeFilmList(int film_list_id)
        +addComment(int film_list_id, String comment)
@@ -86,14 +86,14 @@ classDiagram
        +String name
        +String surname
        +String description
-       +List <Film> acted_films
+       +List~Film~ acted_films
     }
 
     class Director{
        +String name
        +String surname
        +String description
-       +List <Film> directed_films
+       +List~Film~ directed_films
     }
     Director o-- SearchEngine
     Actor o-- SearchEngine
@@ -108,17 +108,17 @@ classDiagram
        +searchFilmList(String searchWord):WikidataObject
     }
     class Browser{
-       +browseByReleaseDate():List<Film>
-       +browseByRating():List<Film>
-       +browseByGenre():List<Film>
+       +browseByReleaseDate():List~Film~
+       +browseByRating():List~Film~
+       +browseByGenre():List~Film~
 
     }
 
     class Filter{
-       +filterByFilms():List<Film>
-       +filterByPosts():List<Post>
-       +filterByDirectorsActors():List<Film>
-       +filterByDirectorsActors():List<Film>
-       +filterByFilmLists():List<Film>
+       +filterByFilms():List~Film~
+       +filterByPosts():List~Post~
+       +filterByDirectorsActors():List~Film~
+       +filterByDirectorsActors():List~Film~
+       +filterByFilmLists():List~Film~
     }
 ```
