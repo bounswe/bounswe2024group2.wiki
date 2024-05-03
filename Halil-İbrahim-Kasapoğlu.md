@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/D4D03AQHYVTqGahA2_Q/profile-displayphoto-shrink_400_400/0/1691054985332?e=1714003200&v=beta&t=iXZJb9Z8Tw29B8y_Q5_SQNl6tlLNaxN1hoXRyhBdvfg" width="150" height="150">
+  <img src="https://github.com/bounswe/bounswe2024group2/assets/36034222/4656b78c-18d8-4c24-a659-4198b982f479" width="300" height="300">
 </p>
 
 ## 👋 About Me
@@ -98,3 +98,37 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 </details>
 
+<details>
+<summary>Week 6</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 7</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 8</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 9</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 10</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
