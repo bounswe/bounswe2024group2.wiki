@@ -12,6 +12,7 @@ We are developing a platform which you can rate movies and post your thoughts ab
 * 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 * 👤 [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
 * ❓ [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions)
+* 🤓 [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%BB-Mockups)
 
 ## 📝 Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report)
