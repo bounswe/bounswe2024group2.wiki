@@ -212,7 +212,21 @@ Installing and using React Native CLI is the biggest challenge that we encounter
 
 ### Furkan Şenkal
 - **Contributions:** 
+    - I attended all the meetings and had some additional meetings with @m-erkam to create the mobile application. 
+    - I did a research on use case diagrams to decide which tools to use [#90](https://github.com/bounswe/bounswe2024group2/issues/90). 
+    - I reviewed the plan created by @iremnuy for use case diagrams [#92](https://github.com/bounswe/bounswe2024group2/issues/92). 
+    - I was note taker of the meeting 8 [#95](https://github.com/bounswe/bounswe2024group2/issues/95).
+    - I updated our system requirements according to the feedback given by teaching assistant [#100](https://github.com/bounswe/bounswe2024group2/issues/100). 
+    - I contributed the process of creating use case diagrams using mermaid [#105](https://github.com/bounswe/bounswe2024group2/issues/105).
+    - We initialized the mobile development with @m-erkam [#108](https://github.com/bounswe/bounswe2024group2/issues/108).
+    - I created the first version of main page for our mobile app using mock data [#141](https://github.com/bounswe/bounswe2024group2/issues/141). 
+    - I created the first version of profile page for our mobile app using mock data [#150](https://github.com/bounswe/bounswe2024group2/issues/150). 
+    - I also reviewed the works done by my partner @m-erkam on mobile development. [#134](https://github.com/bounswe/bounswe2024group2/issues/134),[#140](https://github.com/bounswe/bounswe2024group2/issues/140), [#147](https://github.com/bounswe/bounswe2024group2/issues/147).
+    - I also reviewed the meeting notes 11 [#167](https://github.com/bounswe/bounswe2024group2/issues/167).
+    - Eventually, I prepared the Milestone Report 2 with @yasinbastug [#166](https://github.com/bounswe/bounswe2024group2/issues/166).
 - **Challenges:** 
+    - I had a hard time trying to get the React Native CLI up and running. It took me so long to fix the errors that I had to borrow my friend's computer to avoid interrupting the process of mobile development.
+    - I also had difficulty finding and using the correct git commands. To avoid doing something wrong, I researched for a long time or asked my friends to be sure.
 
 ### İrem Nur Yıldırım
 - **Contributions:** 
