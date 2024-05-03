@@ -109,6 +109,8 @@ Our domain films have a lot of entities like more than 100k on wikidata. For wik
 It was hard for us to connect the frontend to the backend with proper CORS settings due to the stringent security measures implemented by modern web browsers. Cross-Origin Resource Sharing (CORS) policies dictate how web browsers allow or restrict web pages to access resources from different origins. 
 To address this issue, we configured the backend server to permit requests originating from specific domains utilized by both the frontend web application and the mobile application.
 
+**Important Note**: However, CORS error still arises if a user is connected to eduroam while using our app and we couldn't solve this specific error for now.
+
 #### 5.1.3 SMTP Configuration 
 We use Google's SMTP server for email verification, however, Google has implemented security measures to protect its SMTP servers from unauthorized access.
 So, to be able to send verification emails to users, we needed to get an app password which grants permission for a specific non-Google app or device to access Google services.
