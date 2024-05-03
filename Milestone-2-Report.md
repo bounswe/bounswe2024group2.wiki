@@ -7,21 +7,19 @@
 - **Halil İbrahim Kasapoğlu**
 - **Buğra Mert**
 - **Yasin Baştuğ**
-- **Muhammed Erkam Gökcepınar**
+- **Muhammed Erkam Gökçepınar**
 - **Deniz Coşkuner**
 - **Furkan Şenkal**
 
 ## Table of contents
 
-### Executive Summary
-
    * 1 Introduction
 
    * 2 Project Status
    
-   * 3 List and Status of Deliverables
+   * 3 Links
 
-   * 4 Decisions and Choices
+   * 4 Evaluations and Lessons Learned 
       
       * 4.1 Evaluation of Tools
       * 4.2 Evaluation of Processes
@@ -30,17 +28,7 @@
    
    * 6 Individual Contribution Report
 
-   * 7 Evaluation of tools and processes
-
-      * 7.1 Discord
-
-      * 7.2 WhatsApp
- 
-      * 7.3 Github
-
-      * 7.4 Figma
-
-
+### Executive Summary
 
 ## 1 Introduction
 
@@ -54,9 +42,9 @@ Moreover, this report serves as a comprehensive record of our development journe
 
 We have updated our previous deliverables "User Scenarios, Requirements, Glossary and Project Plan". We have completed our UML diagrams to have a abstract of the process of implementation and to satisfy this milestone's requirements. We have published our first release corresponding the requirements we have written previously. We have developed features for our web and mobile application. Then we deployed our webpage and we created APK for mobile. We released our first version which contains authentication functions like login/signup, verifying emails, front-end for password resetting and semantic searches implemented for recently released films and search bar on the main page. Profile page is also implemented in mobile app. In the main page the functions not implemented in the backend has been featured with mock data in both mobile and webpage. 
 
-## 3 Links
+## 3 List of Deliverable and Work Links 
 
-| Deliverable                       | Related Link |
+| Deliverable/Work                       | Related Link |
 | ------------------------- | ------------- | 
 | Github Code Repository        | [Repository](https://github.com/bounswe/bounswe2024group2)        |
 | Instruction to build Deployed Application       | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)        |
@@ -65,29 +53,49 @@ We have updated our previous deliverables "User Scenarios, Requirements, Glossar
 | Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagram)        |
 | Use-Case Diagram        | [PDF](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)        |
 | Updated Project Plan (RAM is under deliverables)      | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)        |
-| Meeting Notes on Practice App (9th)    | [Wiki] (https://github.com/bounswe/bounswe2024group2/wiki/9th-Meeting,17.04.2024)        |
-| Meeting Notes on Practice App (11th)    | [Wiki] (https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024)        |
-| Meeting Notes on Practice App (12th)    | [Wiki] (https://github.com/bounswe/bounswe2024group2/wiki/12th-Meeting,02.05.2024)        |
+| Meeting Notes on Practice App (9th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/9th-Meeting,17.04.2024)        |
+| Meeting Notes on Practice App (11th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024)        |
+| Meeting Notes on Practice App (12th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/12th-Meeting,02.05.2024)        |
+| Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)        |
+| RAM        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix) |
+| Milestone 2 Report         | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix) |
 
 ## 4 Lessons Learned
 
 ### 4.1 Evaluation of Tools
 #### VSCode
+VSCode has supported our development across both the front-end and back-end, providing a consistent and reliable environment for writing, testing, and debugging our code. Its cross-platform capability has also been crucial, as our team members use a mix of operating systems.=
 #### Github Desktop
+Github Desktop was useful at first since it allowed us to handle branches and commits easily but since we were not that familiar using it we deleted main branch at some point and had to reload it from one of the latest branches. This was a frustrating moment hence we used terminal afterwards.
 #### React 
+Since React is widely used for frontend applications it was easy for us to find examples we can learn and implement from. Also there was lots of tutorials of it. Also packages like NPM helped us utilize hot reloads on local which was again an advantage of using React and JS.
 #### React Native
+When creating the mobile application, we used React Native. Despite the complicated installation and clean-up process, the language's simplicity, and speed gave us an advantage when writing. One of the things that motivated us to use it was the fact that people who specialize in the mobile side are accustomed to it.
 #### Django
-#### Mermaid
+For the backend development of our  film app, we used Django, a high-level Python web framework. Django's MVC architecture enhanced code readability and maintainability for our film app. Additionally, Django's built-in ORM facilitated seamless integration with our chosen database management system, MySQL. Finally, its clear documentation provided access to a wealth of tutorials, forums, and third-party packages that has helped us throughout our implementation.
+#### Mermaid 
+We used Mermaid when writing the use case and class diagrams. The most functional feature for us was that we did not need to download or pay anything to use the site's free live editor, and the editor also allowed us to instantly see the effect of the code we wrote on the diagram.
 #### PlantUml
-In order to create sequence diagrams we used Plant UML
+In order to create sequence diagrams we used Plant UML. As programmers it was delightful to only code and not draw anything for our diagram. Also we avoided repetitions and effort loss using it.
 #### Docker
-Docker has played a crucial role in our deployment strategy, providing a consistent environment for our application across different stages of development and production.
-#### Digital Ocean
-
-
+Docker has played a crucial role in our deployment strategy, providing a consistent environment for our application across different stages of development and production. Docker Compose tool helped us to build services at the same time and easily. 
+#### Digital Ocean 
+Digital Ocean has served as our hosting platform, offering scalable and reliable infrastructure to deploy and manage our application in a production environment. There was a 200$ free starter pack we benefited from. It enabled us to connect it with SSH so that we had full control (seeing logs etc.).
+#### Discord
+We continued to use Discord our weekly meetings and as we defined development teams like frontend, backend and mobile and we opened different channels to communicate and hold records separately. This feature helped us organize the development process.
+#### WhatsApp
+As before, we used WhatsApp for urgent things and meeting reminders. This helped us prioritize the messages from the WhatsApp group.
 ### 4.2 Evaluation of Processes
+#### Pull-request and naming
+We paid attention to have reviewers on each pull-request and have distinct branch names. We will be using a more issue related naming method now on because some branch names lacked descriptiveness.
+#### Teaming
+For creating diagrams and development of the application we gave importance to always distribute the load evenly and have reviewer for all work. Hence we created teams ensuring these. We will continue distribution of work this way.
+#### Notes
+We had moderators, note takers and wiki editors for every meeting hence there was a reviewing mechanism inherently and also they were neatly recorded. We will continue this method.
+#### Issues
+They allowed us to record and review all work we need to do and did. We also created new templates for issues which made issue opening easier and have a more general look. We agree that continuing this procedure will ensure that no work will lack documentation.
 
- 
+
 
 ## 5 Challenges Encountered
 
@@ -106,8 +114,12 @@ It was hard for us to connect frontend to backend with proper cors settings.
 ### Devops
 
 #### App Platform vs Droplet
-We have first tested the app plaftorm for deployment in Digital Ocean. But it was way too simple and lacked proper logs for us to test. Thus we have decided to create a droplet and run our containers there. Droplet worked perfectly but it was much harder to set up than app platform.
+We have first tested the app platform for deployment in Digital Ocean. But it was way too simple and lacked proper logs for us to test. Thus we have decided to create a droplet and run our containers there. Droplet worked perfectly but it was much harder to set up than app platform.
 Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when certain tasks could not progress as planned due to dependencies on other unresolved issues. To mitigate this, we introduced more rigorous dependency tracking and proactive issue management like deadlines and reviewers. We used GitHub's issue tracking features to link dependent tasks and applied labels to identify and prioritize issues that were blocking others.
+
+### Frontend
+
+### Mobile
 
 ## 6 Individual Contribution Report
 | Team Member  | Contributions |
@@ -120,22 +132,3 @@ Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when ce
 | Muhammed Erkam Gökcepınar | I have attended the weekly and sometimes additional meetings and tried to be open minded and collaborative with my team members. Also, I took the meeting notes 4. I have created my wiki page and researched [React Native repo](https://github.com/bounswe/bounswe2024group2/wiki/React%E2%80%90Native-Repository-Document-(M.Erkam-G%C3%B6kcep%C4%B1nar)) We organized the issue labels with @furkansenkal. The project part of the github is researched and a new project for our team is created. I learned and experienced the Sparql queries and Wikidata with my teammates, and I documented [Sparql](https://github.com/bounswe/bounswe2024group2/wiki/Wikidata,-Linked-Data,-SPARQL-semantic-queries,-and-Wikidata-API) in our wiki page. In order to choose our domain suitable to aim of using Wikidata, I made a research about possible domains, chose to do a [travel platform](https://github.com/bounswe/bounswe2024group2/wiki/Domain-Analysis) and documented it. For our project requirments, I met with my teammates(Halil and Rukiye) and discussed the what properties our film platform should have. Then, we wrote requirements and documented [them](https://github.com/bounswe/bounswe2024group2/wiki/Requirements). Besides those, I updated some wiki pages, readme file and project board. | 
 | Osman Yasin Baştuğ | I have attended all of the meetings and took the notes on the 3rd one. I have researched PRAM and [documented](https://github.com/bounswe/bounswe2024group2/wiki/PRAW-Documentation) it. I have brought up discussions like Issue Formats. I have studied git to comprehend the workflow well. I have researched SPARQL and Wikidata to be able to work with semantic queries for our Semanticflix domain and I tried various queries to gather some data to discuss the feasibility of Archeological Sites domain. I have updated [RAM](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix) by filling all the closed issues according to individual contribution. I developed [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions) for domain requirements to address possible discussions and decisions to be made in the flow of development of the project. Finally I prepared Milestone Report 1 with Furkan.| 
 |Rukiye Aslan| I attended and actively contributed all the meetings and took the meeting notes for the 1st and 6th meetings. I also created a [wiki](https://github.com/bounswe/bounswe2024group2/issues/4) page for myself where I introduced myself, expressed my skills and contact details. I documented the Pydantic repository on [wiki](https://github.com/bounswe/bounswe2024group2/issues/14), as it had good issue templates and practices that we could utilize as a team. I studied [git](https://github.com/bounswe/bounswe2024group2/issues/25) as a version managament system and tried to use some of the practices that I learned on our repository. I did a research on Github Projects and [created](https://github.com/bounswe/bounswe2024group2/issues/30) the project board for our github repository. I also did a [research](https://github.com/bounswe/bounswe2024group2/issues/41) on Wikidata, Linked Data, SPARQL and [documented](https://github.com/bounswe/bounswe2024group2/issues/44) my research on Wikidata to be displayed on wiki. I did a research on domain selection which involved experimenting with some queries on Wikidata to check if a domain has enough data to be selected or not. I worked on [requirements elicitation](https://github.com/bounswe/bounswe2024group2/issues/75) with my teammates. Joined the extra meetings to write the requirements and [documented](https://github.com/bounswe/bounswe2024group2/issues/66) the User requirements on wiki. Also, our communication plan needed to be updated with the information about our extra meetings other than the weekly regular one. So, I [updated](https://github.com/bounswe/bounswe2024group2/issues/58) the communication plan. Finally, I learned mockup design on Figma and created the [web mockups](https://github.com/bounswe/bounswe2024group2/issues/71) for our project. |
-
-## 7 Evaluation of tools and processes
-### 7.1 Discord
-Usage: Discord served as our primary channel for real-time communication.
-
-Evaluation: Its robust voice and text communication features facilitated dynamic discussions and rapid problem-solving sessions. The ability to create topic-specific channels helped in organizing conversations and ensuring that all team members were aware of the latest updates.
-### 7.2 WhatsApp
-Usage: WhatsApp was used for quick, informal chats and immediate notifications.
-
-Evaluation: Its widespread adoption made it an accessible platform for all team members. However, its limited search functionality and lack of formal thread organization made it less suitable for detailed project discussions.
-### 7.3 Github and Project Automation
-Usage: For version control and project management, we chose GitHub. The GitHub project automation was used extensively to streamline our workflows.
-
-Evaluation: GitHub’s automation tools, such as automated issue assignments and progress tracking, have increased our productivity by reducing manual overhead. Automated Kanban boards allowed for a clear visualization of task statuses, and GitHub Actions helped in managing CI/CD 
-pipelines. The integration of GitHub with other tools has provided a central hub for our code and project tracking.
-### 7.4 Figma
-Usage: Figma was our main design tool for creating mockups.
-
-Evaluation: Its collaborative features allowed multiple team members to work on designs simultaneously. Also it’s design structure allowed us to create mockups faster after creating the first a few ones.
