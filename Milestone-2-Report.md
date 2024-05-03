@@ -265,7 +265,7 @@ Installing and using React Native CLI is the biggest challenge that we encounter
     - I contributed to backend team in Django application initialization, mysql database connection. 
     - I wrote docker images for backend and mysql image, docker-compose and Dockerfiles, login and signup endpoints, swagger UI implementation. 
     - For second milestone there was missing requirements and some needed updates in User Scenarios,[I checked end edited them whenever necessary.](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios)
-- I have attended all the meetings and reviewed many issues and commented on them whenever necessary, also actively contributed to decisions and planning processes in our meetings, also took meeting notes of [10th meeting(https://github.com/bounswe/bounswe2024group2/issues/104)
+- I have attended all the meetings and reviewed many issues and commented on them whenever necessary, also actively contributed to decisions and planning processes in our meetings, also took meeting notes of [10th meeting](https://github.com/bounswe/bounswe2024group2/issues/104)
 - **Challenges:** 
 
 - It took me some time to get familiar with container and image concepts in Docker. For a while I repeatedly rebuild the images to get the right configuration.
