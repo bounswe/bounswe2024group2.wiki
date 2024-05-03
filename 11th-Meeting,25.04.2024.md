@@ -10,10 +10,10 @@
 - [x] **Rukiye Aslan**
 - [x] **İrem Nur Yıldırım**
 - [x] **Halil İbrahim Kasapoğlu**
-- [x] **Buğra Mert**
+- [x] **Mahmut Buğra Mert**
 - [x] **Yasin Baştuğ**
-- [x] **Muhammed Erkam**
-- [x] **Deniz Coşkuner**
+- [x] **Muhammed Erkam Gökcepınar**
+- [x] **Kamil Deniz Coşkuner**
 - [x] **Furkan Şenkal**
 
 
