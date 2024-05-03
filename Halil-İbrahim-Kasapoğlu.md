@@ -24,6 +24,8 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 ## 🌟 Contributions
 
+### Milestone 1 1️⃣
+
 <details>
 <summary>Week 1</summary>
 
@@ -97,6 +99,8 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Update Milestone Report 1 for Individual Contribution | report | 30 min | completed | [#84](https://github.com/bounswe/bounswe2024group2/issues/84)
 
 </details>
+
+#### Milestone 2️⃣
 
 <details>
 <summary>Week 6</summary>
