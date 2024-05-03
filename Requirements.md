@@ -1,9 +1,9 @@
 ### Glossary
-* Guest: A user who can only view the platform content without signing up.
-* User: A logged-in user who can view the platform content and create posts.
-* Admin: An admin user who can create/delete/edit posts and comments.
+* Global User: A user who can only view the platform content without signing up.
+* Registered User: A logged-in user who can view the platform content, create posts and film lists.
+* Admin: A user who has additional authority which are create/delete/edit posts and comments.
 * Post: A review or comment of users about films on the platform.
-* List: Lists of films created by users/admin.
+* List: A group of films which has a title, description, poster and which is created by users/admin.
 * **KVKK**: Personal Data Protection Law with number 6698
 * **MPAA**: Motion Picture Association of America
 
@@ -28,38 +28,35 @@
 * 1.1.2.1.5 Global user shall be able to search for users by their usernames.
 * 1.1.2.1.6 Global user shall be able to semantic search for films by using Wikidata.
 * 1.1.2.1.7 Global user shall be able to search for film lists.
-* 1.1.2.1.8 Global user shall not be able to follow existing users
-* 1.1.2.1.9 Global user shall not be able to share or like posts
-* 1.1.2.1.10 Global user shall accept the Terms of Use and Privacy Policy in order to register.
-* 1.1.2.1.11 Global user shall enter their e-mail, username and a password in order to sign up.
+* 1.1.2.1.8 Global user shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.9 Global user shall enter their e-mail, username and a password in order to sign up.
 
 
-##### 1.1.2.2 User
-* 1.1.2.2.1 Users shall be able to create posts
-* 1.1.2.2.2 Users shall be able to like posts.
-* 1.1.2.2.3 Users shall be able to rate films.
-* 1.1.2.2.4 Users shall be able to write comments to posts.
-* 1.1.2.2.5 Users shall be able to bookmark a post.
-* 1.1.2.2.6 Users shall be able to follow other users on the platform.
-* 1.1.2.2.7 Users shall be able to view her/his followers
-* 1.1.2.2.8 Users shall be able to remove her/his followers
-* 1.1.2.2.9 Users shall be able to create lists.
-* 1.1.2.2.10 Users shall be able to perform the same actions as guests from 1.1.2.1.1 to 1.1.2.1.7
-* 1.1.2.2.11 Users shall be able to view the content posted by followed accounts.
+##### 1.1.2.1.1 Registered User
+* 1.1.2.1.1.1 Registered users shall be able to create posts
+* 1.1.2.1.1.2 Registered users shall be able to like posts.
+* 1.1.2.1.1.3 Registered users shall be able to rate films.
+* 1.1.2.1.1.4 Registered users shall be able to write comments to posts.
+* 1.1.2.1.1.5 Registered users shall be able to bookmark a post.
+* 1.1.2.1.1.6 Registered users shall be able to follow other users on the platform.
+* 1.1.2.1.1.7 Registered users shall be able to view her/his followers
+* 1.1.2.1.1.8 Registered users shall be able to remove her/his followers
+* 1.1.2.1.1.9 Registered users shall be able to create lists.
+* 1.1.2.1.1.10 Registered users shall be able to view the content posted by followed accounts.
+* 1.1.2.1.1.11 Registered users shall be able to mark films as watched.
+* 1.1.2.1.1.12 Registered users shall be able to view his/her bookmarked posts.
 
-##### 1.1.2.3 Admin
-* 1.1.2.3.1 An admin shall be able to delete lists.
-* 1.1.2.3.2 An admin shall be able to ban user accounts.
-* 1.1.2.3.3 An admin shall be able to remove(ban) posts.
-* 1.1.2.3.4 An admin shall be able to remove(hide) comments on posts.
-* 1.1.2.3.5 An admin shall be able to perform the same actions as users.
+##### 1.1.2.1.1.1 Admin
+* 1.1.2.1.1.1.1 An admin shall be able to delete lists.
+* 1.1.2.1.1.1.2 An admin shall be able to ban user accounts.
+* 1.1.2.1.1.1.3 An admin shall be able to remove(ban) posts.
+* 1.1.2.1.1.1.4 An admin shall be able to remove(hide) comments on posts.
 
 
 #### 1.1.3 Profile Preferences
 * 1.1.3.1 Users shall be able to view profile information.
 * 1.1.3.2 Users shall be able to update her/his profile information.
-* 1.1.3.3 Users shall be able to take notification about the activities of her/his followers.
-* 1.1.3.4 Users shall be able to view films watched by him/her.
+* 1.1.3.3 Users shall be able to view films watched by him/her.
 
 
 ### 1.2 System Requirements
@@ -83,8 +80,9 @@
 * 1.2.2.1 The system shall include description, cast, genre, director of the films.
 
 #### 1.2.3 Posts
-* 1.2.3.1 Posts should contain reviews and comments about the films.
-* 1.2.3.2 Each post shall be associated with a single film in a many-to-one relationship.
+* 1.2.3.1 Posts should contain reviews about the films.
+* 1.2.3.2 Posts should contain comments about the films.
+* 1.2.3.3 Each post shall be associated with a single film in a many-to-one relationship.
 
 
 
@@ -108,6 +106,8 @@
 
 ### 2.3 Security
 * 2.3.1 User authorization credentials shall be encrypted.
+* 2.3.2 User login shall expire after 12 hours.
+* 2.3.3 User shall verify his/her email after signing up in order to login the system
 
 ### 2.4 Privacy
 * 2.4.1 Users shall have the option to organize their profile as private.
