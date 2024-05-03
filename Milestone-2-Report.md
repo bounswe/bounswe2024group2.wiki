@@ -105,8 +105,8 @@ They allowed us to record and review all work we need to do and did. We also cre
 Our domain films have a lot of entities like more than 100k on wikidata. For wikidata api it is hard to handle queries requiring a full scan on films. For example if we want to search a film that matches a given pattern, if there are no match we need to scan all the films. This is a huge bottleneck for us and validates our requirement of response time. Thus we have found a more powerful sparql engine called [QLever](https://qlever.cs.uni-freiburg.de/wikidata) and it worked pefectly for heavy sparql queries. We have decided to use it in our backend alongside with wiki data api which is used in more simple queries like getting film details where we have the film id.
 
 #### Cors Settings
-It was hard for us to connect frontend to backend with proper cors settings. 
-`TODO more blah blah`
+It was hard for us to connect the frontend to the backend with proper CORS settings due to the stringent security measures implemented by modern web browsers. Cross-Origin Resource Sharing (CORS) policies dictate how web browsers allow or restrict web pages to access resources from different origins. 
+To address this issue, we configured the backend server to permit requests originating from specific domains utilized by both the frontend web application and the mobile application.
 
 #### SMTP Config 
 We use Google's SMTP server for email verification, however, Google has implemented security measures to protect its SMTP servers from unauthorized access.
