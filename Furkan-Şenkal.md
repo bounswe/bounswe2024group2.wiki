@@ -107,7 +107,7 @@ HOLIDAY
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #9       | meeting   | 1 hour 30 min    |completed | --        |
-| Updated System Requirements  | wiki | 1 hour 20 min | completed | [100](https://github.com/bounswe/bounswe2024group2/issues/100) | 
+| Updated System Requirements  | wiki | 1 hour | completed | [100](https://github.com/bounswe/bounswe2024group2/issues/100) | 
 | Attended Meeting #10       | meeting   | 1 hour 30 min    |completed | --        |
 | Created Use Case Diagrams       | planning  | 1 hour 30 min    |completed | [105](https://github.com/bounswe/bounswe2024group2/issues/105)       |
 </details>
@@ -120,7 +120,6 @@ HOLIDAY
 | Attended Meeting #11      | meeting   | 2 hours   |completed | --        |
 | Initialized mobile development  | planning    | 2 hours | completed | [108](https://github.com/bounswe/bounswe2024group2/issues/108) |
 | Created the main page for mobile app| development | 4 hours | completed | [#141](https://github.com/bounswe/bounswe2024group2/issues/141) |
-| Created the profile page for mobile app| development | 3 hours | completed | [#150](https://github.com/bounswe/bounswe2024group2/issues/150) |
 | Created the profile page for mobile app| development | 3 hours | completed | [#150](https://github.com/bounswe/bounswe2024group2/issues/150) |
 | Reviewed the works done by @m-erkam on mobile development | review | 1 hour | completed | [#134](https://github.com/bounswe/bounswe2024group2/issues/134),[#140](https://github.com/bounswe/bounswe2024group2/issues/140), [#147](https://github.com/bounswe/bounswe2024group2/issues/147) |
  
