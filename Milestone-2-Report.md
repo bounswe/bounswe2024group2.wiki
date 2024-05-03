@@ -225,6 +225,9 @@ Installing and using React Native CLI is the biggest challenge that we encounter
     - I have also reviewed a few issues of the frontend team like [#146](https://github.com/bounswe/bounswe2024group2/issues/146).
     - I have attended the demo presentation and was one of the presenters. I have presented the backend/deployment part of the project. 
 - **Challenges:** 
+    - While trying to add sparql queries to Wikidata I have realized since Films have too many entities it is very slow to process those queries on Wikidata. Through some research I have figured out that there exist Qlever engine which handles sparql queries on wikidata data much faster that Wikidata Api which allowed us to stay inside the boundries defined by our non-functional requirements
+    - Cors settings were a bit challanging to set up. I have helped on resolving cors issue on deployed application yet it is not fully resolved.
+    - I have faced some problems with App Platform of Digital Ocean. It was way too simple and lacked proper logs for us to test. Thus we have decided to create a droplet and run our containers there. Droplet worked perfectly but it was much harder to set up than app platform.
 
   
 ### Mahmut Buğra Mert
