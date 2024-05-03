@@ -180,7 +180,17 @@ Installing and using React Native CLI is the biggest challenge that we encounter
 
 ### Kamil Deniz Coşkuner
 - **Contributions:** 
+  - I have attended the weekly meetings.
+  - I have created the wiki pages for meeting notes 7 and 9.
+  - I have initialized web development, implemented sign in page and css classes.
+  - I have organized the file structure of the front end code.
+  - I have implemented the sign up notification.
+  - I have reviewed some issues to check whether the requirements were met.
+  - I have reviewed the code written by my teammates.
+  - I have attended the demo presentation.
 - **Challenges:** 
+  - I had some trouble starting our backend server locally for testing, but overcame this issue thanks to the help of my friends in the group.
+
 
 ### Muhammed Erkam Gökcepınar
 - **Contributions:** 
