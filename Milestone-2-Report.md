@@ -182,10 +182,9 @@ Installing and using React Native CLI is the biggest challenge that we encounter
    - I have created the login and signup pages of the mobile app and when the endpoints are written, I connect those pages to our backend.[#134](https://github.com/bounswe/bounswe2024group2/issues/134) 
    - I also initialized the pages about password reset,[#140](https://github.com/bounswe/bounswe2024group2/issues/140) and created semantic search and connect the search to our Wikidata endpoint.[#147](https://github.com/bounswe/bounswe2024group2/issues/147) 
    - I reviewed some issues about mobile. I have created the APK file for the first version release of our project. 
-   - Additionally, I was one the presenters in our demo session. 
+   - Additionally, I was one the presenters in our demo session. I have presented the mobile application part. 
 - **Challenges:** 
-  - When I tried to push a new mobile project to our repository, github accepted it as a submodule and I spent plenty of time to solve it. 
-  - Then I deleted the .git file in the mobile part and solved the problem. 
+  - When I tried to push a new mobile project to our repository, github accepted it as a submodule and I spent plenty of time to solve it. Then I deleted the .git file in the mobile part and solved the problem. 
   - For the release, I am not very experienced with APK creation, so I have encountered some problems with it. For the next releases I will learn those details and try to be more beneficial to the project.
   
 ### Halil İbrahim Kasapoğlu
