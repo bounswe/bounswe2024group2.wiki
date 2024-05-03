@@ -15,6 +15,7 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 * [Github](https://github.com/m-erkam)
 
 ## 🚀 Contributions
+### Milestone 1
 <details>
 <summary>Week 1</summary>
 
@@ -59,6 +60,7 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 | Attended Meeting #5       | meeting   | 1 hour    | completed | [link](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)         |
 | Reviewed the newly added issue template  | review | 10 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/62)       |
 </details>
+
 <details>
 <summary>Week 5</summary>
 
@@ -69,4 +71,41 @@ Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering studen
 | Reviewed the user requirements  | requirements & review | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/75)  |
 | Updated the Readme file  | documentation | 30 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/69)       |
 | Updated the React Native wiki page  | wiki | 10 minutes   | completed | [link](https://github.com/bounswe/bounswe2024group2/issues/85)       |
+</details>
+
+### Milestone 2
+
+<details>
+<summary>Week 6</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 7</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 8</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 9</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+<details>
+<summary>Week 10</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
 </details>
