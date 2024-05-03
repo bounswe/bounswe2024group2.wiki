@@ -76,5 +76,48 @@ I am Rukiye Aslan, a senior computer engineering student at Bogazici University.
 | Attended Meeting #7       | meeting   | 2 hours    |completed | --        |
 | Research on class diagrams      | research    | 2 hours    | completed | [91](https://github.com/bounswe/bounswe2024group2/issues/91) |
 
+</details>
+
+<details>
+<summary>Week 7</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #8       | meeting   | 1 hour    |completed | --        |
+|    Update user scenarios  | wiki    | 2 hours    | completed | [102](https://github.com/bounswe/bounswe2024group2/issues/102) |
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+SPRING BREAK
+</details>
+
+<details>
+<summary>Week 9</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #9       | meeting   | 1.5 hours    |completed | --        |
+| Attended Meeting #10       | meeting   | 1.5 hours    |completed | --        |
+|    Create Sequence diagrams  | research    | 4 hours    | completed | [106](https://github.com/bounswe/bounswe2024group2/issues/106) |
+|    Implement First Models in Backend  | backend    | 5 hours    | completed | [122](https://github.com/bounswe/bounswe2024group2/issues/122) |
+|    Update swagger for authentication  | backend    | 2 hours    | completed | [114](https://github.com/bounswe/bounswe2024group2/pull/114) |
+
+</details>
+<details>
+<summary>Week 10</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #11       | meeting   | 2 hours    |completed | --        |
+| Attended Meeting #12       | meeting   | 2 hours    |completed | --        |
+| Attended huddles with backend team       | meeting   | 4 hours    |completed | --        |
+| Helped mobile team on using endpoints in backend       | meeting   | 4 hours    |completed | --        |
+|   Implement logout endpoint   | backend    | 4 hours    | completed | [121](https://github.com/bounswe/bounswe2024group2/issues/121) |
+|   Implement email verification   | backend    | 3 hours    | completed | [123](https://github.com/bounswe/bounswe2024group2/issues/123) |
+|   Fix cors error in backend   | backend    | 2 hours    | completed | [144](https://github.com/bounswe/bounswe2024group2/issues/144) |
+|  Update user endpoints in backend   | backend    | 2 hours    | completed | [144](https://github.com/bounswe/bounswe2024group2/issues/144) |
+|  Implement semantic search in backend  | backend    | 2 hours    | completed | [148](https://github.com/bounswe/bounswe2024group2/pull/148) |
 
 </details>
