@@ -64,12 +64,23 @@ Fahri grew up in Germany during his childhood despite the fact that his origin i
 ### Related Requirements
 - **1.1.1.1** Users shall be able to register with a unique username, e-mail address, and password.
 - **1.1.1.3** Users shall be able to log in using their registered credentials.
-- **1.2.1.1.2** The platform shall allow users to search for films by using the release date, genre, director’s name, rating.
-- **1.2.3.1** Posts should be created by the users.
-- **1.2.3.3** Posts should contain reviews and comments about the films.
-- **1.1.2.1.1** Posts shall be viewed by other users on the platform.
-- **1.2.3.2** Posts must belong to a film, i.e., each film must be in a one-to-many relationship with posts.
+- **1.1.2.1.6** Global user shall be able to semantic search for films by using Wikidata.
+- **1.1.2.1.1.1** Registered users shall be able to create posts
+- **1.2.3.1** Posts should contain reviews about the films.
+- **1.1.2.1.1** Global user shall be able to view posts
 
+### Related Mockups
+#### Register to the system:
+![Mobile-signup-screen](https://github.com/bounswe/bounswe2024group2/assets/36034222/190b30e3-d447-4d19-946f-983732dbb304)
+
+#### Login to the system:
+![Mobile-login-screen](https://github.com/bounswe/bounswe2024group2/assets/36034222/f1000009-4bf5-4470-9816-c4a77a29cef7)
+
+#### Search for a film:
+![films page](https://github.com/bounswe/bounswe2024group2/assets/36034222/2e4d1bb7-540c-4b91-946b-1c9694c4e11c)
+
+#### Write a post for the film:
+![Create post page](https://github.com/bounswe/bounswe2024group2/assets/36034222/c03ed5ea-9f4f-44cb-94f0-fcad542a975c)
 </details>
 
 ## Scenario 4
