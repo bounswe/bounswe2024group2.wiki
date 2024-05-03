@@ -56,90 +56,89 @@ We have updated our previous deliverables "User Scenarios, Requirements, Glossar
 | Meeting Notes on Practice App (9th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/9th-Meeting,17.04.2024)        |
 | Meeting Notes on Practice App (11th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024)        |
 | Meeting Notes on Practice App (12th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/12th-Meeting,02.05.2024)        |
-| Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)        |
 | RAM        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix) |
 | Milestone 2 Report         | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report) |
 
 ## 4 Lessons Learned
 
 ### 4.1 Evaluation of Tools
-#### VSCode
+####  4.1.1 VSCode
 VSCode has supported our development across both the front-end and back-end, providing a consistent and reliable environment for writing, testing, and debugging our code. Its cross-platform capability has also been crucial, as our team members use a mix of operating systems.=
-#### Github Desktop
+#### 4.1.2 Github Desktop
 Github Desktop was useful at first since it allowed us to handle branches and commits easily but since we were not that familiar using it we deleted main branch at some point and had to reload it from one of the latest branches. This was a frustrating moment hence we used terminal afterwards.
-#### React 
+#### 4.1.3 React 
 Since React is widely used for frontend applications it was easy for us to find examples we can learn and implement from. Also there was lots of tutorials of it. Also packages like NPM helped us utilize hot reloads on local which was again an advantage of using React and JS.
-#### React Native
+#### 4.1.4 React Native
 When creating the mobile application, we used React Native. Despite the complicated installation and clean-up process, the language's simplicity, and speed gave us an advantage when writing. One of the things that motivated us to use it was the fact that people who specialize in the mobile side are accustomed to it.
-#### Django
+#### 4.1.5 Django
 For the backend development of our  film app, we used Django, a high-level Python web framework. Django's MVC architecture enhanced code readability and maintainability for our film app. Additionally, Django's built-in ORM facilitated seamless integration with our chosen database management system, MySQL. Finally, its clear documentation provided access to a wealth of tutorials, forums, and third-party packages that has helped us throughout our implementation.
-#### Mermaid 
+#### 4.1.6 Mermaid 
 We used Mermaid when writing the use case and class diagrams. The most functional feature for us was that we did not need to download or pay anything to use the site's free live editor, and the editor also allowed us to instantly see the effect of the code we wrote on the diagram.
-#### PlantUml
+#### 4.1.7 PlantUml
 In order to create use-case and sequence diagrams we used Plant UML. As programmers it was delightful to only code and not draw anything for our diagram. Also it was easy to deploy via docker image of plantuml, we just used our localhost to edit our puml file.
-#### Docker
+#### 4.1.8 Docker
 Docker has played a crucial role in our deployment strategy, providing a consistent environment for our application across different stages of development and production. Docker Compose tool helped us to build services at the same time and easily. 
-#### Digital Ocean 
+#### 4.1.9 Digital Ocean 
 Digital Ocean has served as our hosting platform, offering scalable and reliable infrastructure to deploy and manage our application in a production environment. There was a 200$ free starter pack we benefited from. It enabled us to connect it with SSH so that we had full control (seeing logs etc.).
-#### Discord
+#### 4.1.10 Discord
 We continued to use Discord our weekly meetings and as we defined development teams like frontend, backend and mobile and we opened different channels to communicate and hold records separately. This feature helped us organize the development process.
-#### WhatsApp
+#### 4.1.11 WhatsApp
 As before, we used WhatsApp for urgent things and meeting reminders. This helped us prioritize the messages from the WhatsApp group.
 ### 4.2 Evaluation of Processes
-#### Pull-request and naming
+#### 4.2.1 Pull-request and naming
 We paid attention to have reviewers on each pull-request and have distinct branch names. We will be using a more issue related naming method now on because some branch names lacked descriptiveness.
-#### Teaming
+#### 4.2.2 Teaming
 For creating diagrams and development of the application we gave importance to always distribute the load evenly and have reviewer for all work. Hence we created teams ensuring these. We will continue distribution of work this way.
-#### Notes
+#### 4.2.3 Notes
 We had moderators, note takers and wiki editors for every meeting hence there was a reviewing mechanism inherently and also they were neatly recorded. We will continue this method.
-#### Issues
+#### 4.2. 4 Issues
 They allowed us to record and review all work we need to do and did. We also created new templates for issues which made issue opening easier and have a more general look. We agree that continuing this procedure will ensure that no work will lack documentation.
 
 
 
 ## 5 Challenges Encountered
 
-### Backend
+### 5.1 Backend
 
-#### Slow Semantic Queries
+#### 5.1.1 Slow Semantic Queries
 Our domain films have a lot of entities like more than 100k on wikidata. For wikidata api it is hard to handle queries requiring a full scan on films. For example if we want to search a film that matches a given pattern, if there are no match we need to scan all the films. This is a huge bottleneck for us and validates our requirement of response time. Thus we have found a more powerful sparql engine called [QLever](https://qlever.cs.uni-freiburg.de/wikidata) and it worked pefectly for heavy sparql queries. We have decided to use it in our backend alongside with wiki data api which is used in more simple queries like getting film details where we have the film id.
 
-#### Cors Settings
+#### 5.1.2 Cors Settings
 It was hard for us to connect the frontend to the backend with proper CORS settings due to the stringent security measures implemented by modern web browsers. Cross-Origin Resource Sharing (CORS) policies dictate how web browsers allow or restrict web pages to access resources from different origins. 
 To address this issue, we configured the backend server to permit requests originating from specific domains utilized by both the frontend web application and the mobile application.
 
-#### SMTP Config 
+#### 5.1.3 SMTP Config 
 We use Google's SMTP server for email verification, however, Google has implemented security measures to protect its SMTP servers from unauthorized access.
 So, to be able to send verification emails to users, we needed to get an app password which grants permission for a specific non-Google app or device to access Google services.
 
-### Devops
+### 5.2 Devops
 
-#### App Platform vs Droplet
+#### 5.2.1 App Platform vs Droplet
 We have first tested the app platform for deployment in Digital Ocean. But it was way too simple and lacked proper logs for us to test. Thus we have decided to create a droplet and run our containers there. Droplet worked perfectly but it was much harder to set up than app platform.
 Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when certain tasks could not progress as planned due to dependencies on other unresolved issues. To mitigate this, we introduced more rigorous dependency tracking and proactive issue management like deadlines and reviewers. We used GitHub's issue tracking features to link dependent tasks and applied labels to identify and prioritize issues that were blocking others.
 
-### Frontend
+### 5.3 Frontend
 
-#### Search Bar
+#### 5.3.1 Search Bar
 We planned the search bar to have a debouncing system which enables a time-aware searching (refreshing results with change in input with a delay). It didn't go accordingly and we couldn't implement it in time because we didn't have to comprehend that function. Hence we implemented it without time awareness (it works with another input as "enter").
 
-#### Mock Data
+#### 5.3.2 Mock Data
 We couldn't presented the mock reviews because we deleted in the last push accidentally.
 
-#### Movie Banners
+#### 5.3.3 Movie Banners
 Banners were planned to be fetched from IMDB API but both frontend and backend were too busy to implement it on time. Hence we put placeholders for the banners instead of real ones for the presentation.
 
-### Mobile
+### 5.4 Mobile
 
-#### Third-Party Library Compatibility 
+#### 5.4.1 Third-Party Library Compatibility 
 
 React Native has a vast ecosystem of third-party libraries, but not all of them are well-maintained or compatible with the latest versions of React Native. Ensuring compatibility and stability when using these libraries was a challenge for us. For example, one of the icon libraries that we used sometimes disappear in some environments, but we found a way to fix it eventually.
 
-#### Debugging 
+#### 5.4.2 Debugging 
 
 Debugging React Native apps can be more challenging compared to traditional web development. Issues like layout inconsistencies, and bugs required extra effort.
 
-#### Setting Up the Environment to Start
+#### 5.4.3 Setting Up the Environment to Start
 
 Installing and using React Native CLI is the biggest challenge that we encountered while developing mobile app so far. We encountered so many user specific bugs and errors while trying to install. Finding solutions to them one by one is required patience and hard work. We even had to borrow a computer from one of our friends as a short-term solution.
 
@@ -176,7 +175,6 @@ Installing and using React Native CLI is the biggest challenge that we encounter
   - Besides attending all meetings, I took the minutes of the [11th meeting](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024). 
   - I finally once again prepared this [milestone report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report) with Furkan Senkal.
 - **Challenges:** 
-  - It was my first time developing frontend and working with React, hence I needed to learn and implement lots of things in a limited time. Although it was a challenge I believe I did well.
   - Implementing search bar with debouncing system was a challenge for me since I couldn't comprehend the system in that little time left.
 
 
