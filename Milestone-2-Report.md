@@ -119,6 +119,15 @@ Dependent Issues and Deadlines: Our workflow occasionally faced setbacks when ce
 
 ### Frontend
 
+#### Search Bar
+We planned the search bar to have a debouncing system which enables a time-aware searching (refreshing results with change in input with a delay). It didn't go accordingly and we couldn't implement it in time because we didn't have to comprehend that function. Hence we implemented it without time awareness (it works with another input as "enter").
+
+#### Mock Data
+We couldn't presented the mock reviews because we deleted in the last push accidentally.
+
+#### Movie Banners
+Banners were planned to be fetched from IMDB API but both frontend and backend were too busy to implement it on time. Hence we put placeholders for the banners instead of real ones for the presentation.
+
 ### Mobile
 
 ## 6 Individual Contribution Report
