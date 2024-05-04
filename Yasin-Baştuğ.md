@@ -115,6 +115,5 @@ SPRING BREAK
 | Implemented Search Bar      | frontend   | 4 hours    |completed | [#161](https://github.com/bounswe/bounswe2024group2/issues/161)      |
 | Prepared Milestone Report 2     | documentation   | 4 hours    |completed | [milestone report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report)  |
 | Created the [Main Page] (http://207.154.242.6:3000/main-page)    | frontend   | 4 hours    |completed | [#159](https://github.com/bounswe/bounswe2024group2/issues/159)  |
- with film list bars and a navigation bar .
 
 </details>
