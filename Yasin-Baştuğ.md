@@ -1,5 +1,5 @@
 ## 👋 About Me
-I am Yasin. I am a junior Computer Engineering student in Bogazici University. I love researching ML, have experience with backend and data analysis.
+I am Yasin. I am a junior Computer Engineering student in Bogazici University. I love doing research on ML, have experience with backend and data analysis.
 
 ## 🛠️ Skills
 
