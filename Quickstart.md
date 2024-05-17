@@ -27,6 +27,9 @@ cd bounswe2024group2
 SECRET_KEY= <your_django_secret_key>
 EMAIL_HOST_USER= <your-email-host>
 EMAIL_HOST_PASSWORD= <your-email-host-password>
+TMDB_API_KEY=<your_tmdb_api_key>
+TMDB_RATE_LIMIT=40
+OMDB_API_KEY=<your_omdb_api_key>
 
 DEBUG=True
 MYSQL_ROOT_PASSWORD=password
@@ -36,6 +39,8 @@ DB_USER='root'
 DB_PASSWORD='password'
 DB_HOST='db'
 DB_PORT='3306'
+APP_USER_PASS=irem1717
+
 ```
 
 One way to generate a Django secret key is to use the following command:
