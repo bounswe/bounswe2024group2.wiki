@@ -104,15 +104,71 @@ We have completed the following since the last milestone:
 
 ### Rukiye Aslan
 - **Contributions**: 
-  - Research and update of user scenarios, project plan review, sequence diagrams creation, implementation of initial endpoints, SMTP configuration, and semantic search queries.
-  - Added and updated like and post functionalities ([commit1](https://github.com/bounswe/bounswe2024group2/commit/fc03a61), [commit2](https://github.com/bounswe/bounswe2024group2/commit/d243f91)).
-  - Updated user_active default status ([commit](https://github.com/bounswe/bounswe2024group2/commit/2e0e905)).
-  - Fixed error in settings.py ([commit](https://github.com/bounswe/bounswe2024group2/commit/db561b3)).
-  - Updated user model ([commit](https://github.com/bounswe/bounswe2024group2/commit/c228b3e)).
-  - Implemented search post functionality ([commit](https://github.com/bounswe/bounswe2024group2/commit/d647b83)).
-- **Challenges**: 
-  - Ensuring proper authentication, resolving CORS errors, and SMTP configuration.
+  - **Pull Requests**
+      - Implemented post and like endpoints in the backend([PR1](https://github.com/bounswe/bounswe2024group2/pull/180))
+      - Implemented search post functionality([PR2](https://github.com/bounswe/bounswe2024group2/pull/198))
+      - Implemented getting posts with usernames([PR3](https://github.com/bounswe/bounswe2024group2/pull/193))
+  - **Issues**
+      - Implemented Post Endpoints in Backend ([Commit1](https://github.com/bounswe/bounswe2024group2/issues/172))
+      - Implemented Like Post Endpoints in Backend ([Commit2](https://github.com/bounswe/bounswe2024group2/issues/172))
+      - Implemented Search Post Endpint in Backend([Issue3](https://github.com/bounswe/bounswe2024group2/issues/197))
+  - **Wiki Documentation**
+      - Personal Wiki Page - [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
+  - **Descriptions of third-party APIs and the API functions**
+      - Post Endpoints:
+          - **GET** /post/: Retrieve a list of all posts.
+          - **POST** /post/: Create a new post.
+          - **GET** /post/search/{search_query}/: Search for posts based on a query.
+      - Like Endpoints:
+          - **POST** /like/: Add a like.
+          - **GET** /like/like-count/{_id}/: Retrieve the like count for a specific post.
 
+  - **Sample API Call Transcripts**:
+      - **Create a Post**:
+        - **Request**: 
+          ```http
+          POST /post/
+          Content-Type: application/json
+
+          {
+            "title": "New Post",
+            "content": "This is the content of the new post.",
+            "film": "Q123"
+          }
+          ```
+        - **Response**:
+          ```http
+          HTTP/1.1 201 Created
+          Content-Type: application/json
+
+          {
+            "_id": "1",
+            "title": "New Post",
+            "content": "This is the content of the new post.",
+            "author": "1",
+            "film": "Q123"
+            "created_at": "2024-05-17T15:00:00Z",
+            "updated_at": "2024-05-17T15:00:00Z"
+          }
+          ```
+   - **Get Like Count for a Post**:
+        - **Request**: 
+          ```http
+          GET /like/like-count/1
+          ```
+        - **Response**:
+          ```http
+          HTTP/1.1 200 OK
+          Content-Type: application/json
+
+          {
+            "post_id": "60c72b2f5f1b2c001f8e4e6f",
+            "like_count": 42
+          }
+          ```
+- **Challenges**: 
+  - Ensuring proper authentication
+  -
 ### Osman Yasin Baştuğ
 - **Contributions**: 
   - Created issue template, planned sequence diagrams, updated user scenarios, developed frontend features, search bar implementation, and milestone report preparation.
