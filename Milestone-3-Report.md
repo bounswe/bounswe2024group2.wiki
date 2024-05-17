@@ -109,8 +109,8 @@ We have completed the following since the last milestone:
       - Implemented search post functionality([PR2](https://github.com/bounswe/bounswe2024group2/pull/198))
       - Implemented getting posts with usernames([PR3](https://github.com/bounswe/bounswe2024group2/pull/193))
   - **Issues**
-      - Implemented Post Endpoints in Backend ([Commit1](https://github.com/bounswe/bounswe2024group2/issues/172))
-      - Implemented Like Post Endpoints in Backend ([Commit2](https://github.com/bounswe/bounswe2024group2/issues/172))
+      - Implemented Post Endpoints in Backend ([Issue1](https://github.com/bounswe/bounswe2024group2/issues/172))
+      - Implemented Like Post Endpoints in Backend ([Issue2](https://github.com/bounswe/bounswe2024group2/issues/172))
       - Implemented Search Post Endpint in Backend([Issue3](https://github.com/bounswe/bounswe2024group2/issues/197))
   - **Wiki Documentation**
       - Personal Wiki Page - [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
