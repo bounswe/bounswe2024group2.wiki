@@ -192,14 +192,242 @@ We have completed the following since the last milestone:
   - Resolving submodule issue in GitHub and creating APK file.
 
 ### Halil İbrahim Kasapoğlu
-- **Contributions**: 
-  - Class diagrams creation, devops setup, backend development, semantic queries integration, and deployment.
-  - Added endpoints for director and actor details ([commit](https://github.com/bounswe/bounswe2024group2/commit/fb3d63d)).
-  - Added TMDB connection ([commit](https://github.com/bounswe/bounswe2024group2/commit/a396722)).
-  - Fixed sparql queries ([commit](https://github.com/bounswe/bounswe2024group2/commit/ecbde96)).
-  - Updated token expiration time ([commit](https://github.com/bounswe/bounswe2024group2/commit/21395c4)).
-- **Challenges**: 
-  - Setting up CORS, integrating QLever for semantic queries, and deployment setup.
+- ### Introduction
+    I have taken part in the development of wikidata api entegration and deployment process. My contributions on implementation part concers writing efficient sparql queries and api endpoints to those services. For the deployment part, I have contributed to the dockerization of the services, setting up the DigitalOcean droplets and deploying the services to the droplets.
+- ### Contributions
+    - #### Important Issues
+    1. [#136](https://github.com/bounswe/bounswe2024group2/issues/136)
+    - **Description**: Backend needs to be able to get the details of an actor's details using a proper sparql query.
+    2. [#186](https://github.com/bounswe/bounswe2024group2/issues/186)
+    - **Description**: Backend needs to be able to get the film details using a proper sparql query. It is decided to use TMDB API to get the posters of the films. Queries should be edited to retrieve TMDB id of the films. And a service to get the posters of the films using TMDB API should be implemented.
+
+    3. [#179](https://github.com/bounswe/bounswe2024group2/issues/179)
+    - **Description**: I have discovered that our endpoint for get film details fails when asked with a film with cast members. After investigating the issue, I have found out that the issue is caused by the rate limiting of Wikidata API. I have proposed a solution to this issue.
+
+    - #### Important Pull Requests
+    1. [#194](https://github.com/bounswe/bounswe2024group2/pull/194)
+    - **Description**: Added actor and director details sparql/endpoints. With this change, the backend can now get the details (name, birthdate, description, image and related films) of an actor or director using their wikidata id.
+    
+    2. [#187](https://github.com/bounswe/bounswe2024group2/pull/187)
+    - **Description**: Added TMDB Integration and edit film details endpoint to get posters using new sparql response with tmdbid. 
+
+    3. [#181](https://github.com/bounswe/bounswe2024group2/pull/181)
+    - **Description**: Resolved a critical issue due to rate limiting of Wikidata API. Optimized sparql queries to reduce the number of requests. Also added functionality to respect 429 status code and retry the request after a certain amount of time.
+
+    - #### [Wiki Documentation](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu#-contributions)
+- ### Third-Party APIs and Implemented Functions
+
+    - #### Third-Party APIs Used
+    - **[TMDB API](https://github.com/bounswe/bounswe2024group2/blob/main/backend/project/app/tmdb.py#L39C9-L39C25)**: Used to get the posters of the films.
+    - **Implemented Functions**:
+        - **Function Name**: `get_movie_poster()`
+        - **Description**: Returns the poster of the film with the given TMDB id.
+
+    - **[QLever REST API](https://github.com/bounswe/bounswe2024group2/blob/main/backend/project/app/qlever.py)**: Used to query the wikidata for queries that might be too demanding for the wikidata sparql endpoint. It is a faster sparql endpoint even though it still operates on the same wikidata data.
+        - **Implemented Functions**:
+            - **Function Name**: `recently_released_films()`
+            - **Description**: Returns the recently released films. 
+
+    - #### Implemented Functions
+
+    - **1 [Get Director Details]**: API endpoint for retrieving director details from Wikidata.
+        - **Request**:
+        ```
+        curl -X 'POST' \
+            'http://207.154.242.6:8020/get-director-details/' \
+            -H 'accept: */*' \
+            -H 'Content-Type: application/json' \
+            -H 'X-CSRFToken: 7mpWnDgwstKXIBbDlb8uqcyOvbWs9w3p9Ub7sLTmuhaEdZx3xpGSQXXsUFlQ4DRN' \
+            -d '{
+            "entity_id": "Q25191"
+        }'
+        ```
+        - **Response**
+        ```json
+        {
+            "name": "Christopher Nolan",
+            "description": "British-American filmmaker (born 1970)",
+            "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Christopher%20Nolan%20Cannes%202018.jpg",
+            "dob": "1970-07-30T00:00:00Z",
+            "films": [
+            {
+                "id": "http://www.wikidata.org/entity/Q13417189",
+                "label": "Interstellar"
+            },
+            ...
+            {
+                "id": "http://www.wikidata.org/entity/Q429969",
+                "label": "Insomnia"
+            },
+            ]
+        }
+        ```
+
+    - **2 [Get Actor Details]**: API endpoint for retrieving actor details from Wikidata.
+        - **Request**:
+        ```
+        curl -X 'POST' \
+            'http://207.154.242.6:8020/get-actor-details/' \
+            -H 'accept: */*' \
+            -H 'Content-Type: application/json' \
+            -H 'X-CSRFToken: 7mpWnDgwstKXIBbDlb8uqcyOvbWs9w3p9Ub7sLTmuhaEdZx3xpGSQXXsUFlQ4DRN' \
+            -d '{
+            "entity_id": "Q38111"
+        }'
+        ```
+        - **Response**
+        ```json
+            {
+                "name": "Leonardo DiCaprio",
+                "description": "American actor and film producer (born 1974)",
+                "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leonardo%20DiCaprio%20in%202023%20%28cropped%29.png",
+                "dob": "1974-11-11T00:00:00Z",
+                "films": [
+                {
+                    "id": "http://www.wikidata.org/entity/Q47300912",
+                    "label": "Once Upon a Time in Hollywood"
+                },
+                ...
+                {
+                    "id": "http://www.wikidata.org/entity/Q22272",
+                    "label": "Santa Barbara"
+                }
+                ]
+            }
+        ```
+
+    - **3 [Get Film Details]**: API endpoint for retrieving film details from Wikidata.
+        - **Request**:
+        ```
+        curl -X 'POST' \
+            'http://207.154.242.6:8020/get-film-details/' \
+            -H 'accept: */*' \
+            -H 'Content-Type: application/json' \
+            -H 'X-CSRFToken: 7mpWnDgwstKXIBbDlb8uqcyOvbWs9w3p9Ub7sLTmuhaEdZx3xpGSQXXsUFlQ4DRN' \
+            -d '{
+            "entity_id": "Q108839994"
+            }'
+        ```
+        - **Response**
+        ```json
+
+            {
+                "label": "Oppenheimer",
+                "description": "2023 film by Christopher Nolan",
+                "image": null,
+                "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+                "genres": [
+                {
+                    "id": "http://www.wikidata.org/entity/Q130232",
+                    "label": "drama film"
+                },
+                ...
+                {
+                    "id": "http://www.wikidata.org/entity/Q21010853",
+                    "label": "historical film"
+                }
+                ],
+                "directors": [
+                {
+                    "id": "http://www.wikidata.org/entity/Q25191",
+                    "label": "Christopher Nolan"
+                }
+                ],
+                "castMembers": [
+                {
+                    "id": "http://www.wikidata.org/entity/Q55294",
+                    "label": "Kenneth Branagh"
+                },
+                ...
+                {
+                    "id": "http://www.wikidata.org/entity/Q125145908",
+                    "label": "Olli Haaskivi"
+                }
+                ]
+            }
+        ```
+- ### Unit Test Developed
+
+    From milestone 2 to milestone 3, I have developed mainly 3 endpoints as I have described above. I have written unit tests for those endpoints. They are existent in the tests.py file of the project. Also I will provide the snippets of the tests below. What those test does is to check if the endpoints return the expected response for the given input and also check if the response is in the correct format.
+
+    - #### Unit Test Snippets
+
+    ```python
+    class TestDirectorDetailsEndpoint(TestCase):
+        def setUp(self):
+            self.client = APIClient()
+
+        def test_get_director_details(self):
+            url = '/get-director-details/'
+            data = {
+                "entity_id": "Q25191"
+            }
+            response = self.client.post(url, data, format='json')
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            response_data = json.loads(response.content)[0]
+            self.assertIn('name', response_data)
+            self.assertIn('description', response_data)
+            self.assertIn('image', response_data)
+            self.assertIn('dob', response_data)
+            self.assertIn('films', response_data)
+
+
+    class TestActorDetailsEndpoint(TestCase):
+        def setUp(self):
+            self.client = APIClient()
+
+        def test_get_actor_details(self):
+            url = '/get-actor-details/'
+            data = {
+                "entity_id": "Q38111"
+            }
+            response = self.client.post(url, data, format='json')
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            response_data = json.loads(response.content)[0]
+            self.assertIn('name', response_data)
+            self.assertIn('description', response_data)
+            self.assertIn('image', response_data)
+            self.assertIn('dob', response_data)
+            self.assertIn('films', response_data)
+
+    class TestFilmDetailsEndpoint(TestCase):
+        def setUp(self):
+            self.client = APIClient()
+
+        def test_get_film_details(self):
+            url = '/get-film-details/'
+            data = {
+                "entity_id": "Q108839994"
+            }
+            response = self.client.post(url, data, format='json')
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            response_data = json.loads(response.content)[0]
+            self.assertIn('label', response_data)
+            self.assertIn('description', response_data)
+            self.assertIn('image', response_data)
+            self.assertIn('poster', response_data)
+            self.assertIn('genres', response_data)
+            self.assertIn('directors', response_data)
+            self.assertIn('castMembers', response_data)
+    ```
+- ### Other Significant Work
+I have set up the DigitalOcean droplets and deployed the services to the droplets. I have also contributed to the dockerization of the services. But those were done prior to the 2nd milestone. I have no main enhancements on that side as they are already working correctly. Up to third milestone, I have just maintained the deployment environment and pulled the latest changes to the droplets as my team members have made changes on the dev branch.
+- ### Challenges and Solutions
+
+    - #### Wikidata API Rate Limiting
+    I have realized, sometimes our wikidata requests behave unstable and we dont get response on frontend. After investigating the issue, I have found out that the issue is caused by the rate limiting of Wikidata API. I have proposed a solution to this issue. I have optimized sparql queries to reduce the number of requests. Also added functionality to respect 429 status code and retry the request after a certain amount of time.
+
+    - #### Finding Posters of the Films
+
+    Wikidata does not provide a comprehensive list of film posters but they are sure needed to display on the frontend. They make a huge difference in the user experience. Me and irem have investigated the issue and found out that TMDB API provides a comprehensive list of film posters. And good thing is that nearly all films entities in wikidata have a TMDB id. So we have decided to use TMDB API to get the posters of the films. I have implemented the TMDB integration and edited the film details endpoint to get posters using new sparql response with tmdbid.
+
+    - #### Batching Sparql Queries
+    Sending multiple sparql queries carelessly can cause rate limiting issues. To prevent it, I realized one should crefully engineer the queries to minimize the number of requests. For example in the case of getting a film details with cast members we were getting their id from one request and then sending for each of them to get their name to display them on the film details page under cast members section. Sending those queries for each cast member overwhemled the Wikidata API, making it throw 429 errors. Later on I have figured out, it is possible to batch those into a single query by using a subquery and also returning a name list in another column. 
+
+
+
+
+
 
 ### Mahmut Buğra Mert
 - **Contributions**: 
