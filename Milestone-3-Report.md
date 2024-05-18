@@ -51,27 +51,30 @@ We have completed the following since the last milestone:
 - GitHub Code Repository: [Repository](https://github.com/bounswe/bounswe2024group2)
 - Release Tag: [Group2-Practice-App-Release-v0.2](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.2)
 - Deployed Application: [Deployed Application](http://207.154.242.6:3000/)
-- APK File: [APK](link_to_apk)
-- Documented API: [Swagger API](link_to_api)
-- Final SRS: [SRS Document](link_to_srs)
-- Final Design Diagrams: [Design Diagrams](link_to_design_diagrams)
-- Project Plan: [Project Plan](link_to_project_plan)
+- APK File: [APK](https://github.com/bounswe/bounswe2024group2/releases/download/Group2-Practice-App-Release-v0.2/app-debug.apk)
+- Documented API: [Swagger API](http://207.154.242.6:3000/docs)
+- Final SRS: [SRS Document](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
+- Final Design Diagrams:
+    - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
+    - [Class Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)
+    - [Use Case Diagrams](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)
+- Project Plan: [Project Plan](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pdf)
 - Meeting Notes: [Meeting Notes](link_to_meeting_notes)
 - Instructions for Building and Deploying using Docker: [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)
 - Testing Information: 
   - Username: testuser
   - Password: testpassword
-  - Communities: testcommunity
 
 ## Challenges Encountered
 
 ### Backend
 - **Slow Semantic Queries**: Initially, the Wikidata API struggled with the volume of entities, causing slow query responses. We resolved this by integrating QLever, a more efficient SPARQL engine.
-- **CORS Settings**: Configuring proper CORS settings for frontend-backend communication was challenging due to modern web browsers' security measures. We resolved most issues, but some persist when using certain networks.
-- **SMTP Configuration**: Setting up Google's SMTP server for email verification required obtaining an app password due to Google's security measures.
+- **CORS Settings**: Configuring proper CORS settings for frontend-backend communication was challenging due to modern web browsers' security measures. We resolved most issues, but some persist when using certain networks. Also, we still face CORS errors when a user is connected to eduroam while using our app.
+- **Django Migrations**: Django's migration structure caused problems when we wanted to change the user model provided by django.contrib.auth. We needed to remove all previous migrations and make migrations again.
 
 ### DevOps
 - **Deployment Platform**: We initially used Digital Ocean's App Platform but switched to a droplet for better control and logging, despite the more complex setup process.
+- **DB Connection**: Database connection on the deployed app sometimes failed and we needed to manually restart the docker container for the db initialization.
 
 ### Frontend
 - **Search Bar**: Implementing a debouncing system for the search bar was challenging, so we used a simpler implementation that updates on "enter" keypress.
