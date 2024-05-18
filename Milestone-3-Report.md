@@ -314,10 +314,46 @@ We have completed the following since the last milestone:
   - Starting backend server locally for testing.
 
 ### Muhammed Erkam Gökcepınar
-- **Contributions**: 
-  - Class diagrams creation, user scenarios update, mobile app initialization, and semantic search implementation.
-- **Challenges**: 
-  - Resolving submodule issue in GitHub and creating APK file.
+
+### Introduction
+I am a member of our project's mobile team. I have initialize the mobile app from scratch. I have implemented login, signup pages and provide authentication through our database to the app. I have brought the search ability and film, actor and director pages to app by using wikidata endpoints prepared by the backend team. Post creation functionality is also added. I have created the Apk file for our release. 
+
+#### Important Issues
+1. [#174](https://github.com/bounswe/bounswe2024group2/issues/174)
+   - **Description**: Mobile app should allow the user to create posts about films and those post should be saved in the database of our app.
+   
+2. [#176](https://github.com/bounswe/bounswe2024group2/issues/176)
+   - **Description**: The main page has to be functional, so some design features should be added like bottom navigation bar
+
+3. [#178](https://github.com/bounswe/bounswe2024group2/issues/178)
+   - **Description**: One of the crucial features of our app is the showing movie deatils. Therefore, the movie page should be created and it needs to have information about the film like poster, cast and director. Also, from the movie page, actor and director pages should be accesable, so they should be implemented.
+
+#### Important Pull Requests
+1. [#183](https://github.com/bounswe/bounswe2024group2/pull/183)
+   - **Description**: Profile page changes done by my teammate @furkansenkal and create post function are merged 
+   
+2. [#206](https://github.com/bounswe/bounswe2024group2/pull/206)
+   - **Description**: Movie pages, actor and director pages are added and merged with the new features added by @furkansenkal
+
+3. [#213](https://github.com/bounswe/bounswe2024group2/pull/213)
+   - **Description**: The last version of the mobile app is merged into the mobile dev branch in order to be prepared for the release
+
+#### [Wiki Documentation](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
+
+### Third-Party APIs and Implemented Functions
+
+Since I have worked on the mobile development, I have slightly contributed to that part. Communicating with the backend team, we decided to which responses this functions should return and as the mobile team, we implemented the app accordingly.
+
+### Other Significant Work
+I have initialized the mobile app with React Native framework and solved initializing errors before the milestone 2. Until the milestone 3, I maintained the proper mobile development environment and solved some errors with gradle. I also created the Apk file of our mobile app for the release.
+
+### Challenges and Solutions
+
+#### Using Access Token in the Mobile App
+Our app requires authorization in order to view movie pages, create posts and make searchs. At the starting of the mobile development, we didn't use the access token which is given to the user when s/he was logged in. Therefore, it was challenging to fetch the token and use it in the app. Then with the help of our teammate @rukiyeaslan, we handled the problem and create a config file to store the token.
+
+#### Managing State and Navigation in React Native
+Since the mobile app consists of lots of pages, the data transmission between the pages can be forceful. Even if the data is given to the page properly, using data in the given page is hard to handle because if different types of navigations are used, the data should be transmitted at the top page of this navigator. I have spent energy to solve this issue, then after making some research and watching videos, I can use the data wherever I want.
 
 ### Halil İbrahim Kasapoğlu
 - ### Introduction
