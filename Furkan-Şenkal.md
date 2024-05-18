@@ -118,9 +118,12 @@ HOLIDAY
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #11      | meeting   | 2 hours   |completed | --        |
+| Attended Meeting #12      | meeting   | 2 hours   |completed | --        |
 | Initialized mobile development  | planning    | 2 hours | completed | [108](https://github.com/bounswe/bounswe2024group2/issues/108) |
 | Created the main page for mobile app| development | 4 hours | completed | [#141](https://github.com/bounswe/bounswe2024group2/issues/141) |
 | Created the profile page for mobile app| development | 3 hours | completed | [#150](https://github.com/bounswe/bounswe2024group2/issues/150) |
+| Prepared Milestone 2 Report for Wiki | wiki   | 4 hours    |completed | [166](https://github.com/bounswe/bounswe2024group2/issues/166)        |
+| Reviewed Meeting Notes 11     | review   | 20 minutes  |completed | [#167](https://github.com/bounswe/bounswe2024group2/issues/167)       |
 | Reviewed the works done by @m-erkam on mobile development | review | 1 hour | completed | [#134](https://github.com/bounswe/bounswe2024group2/issues/134),[#140](https://github.com/bounswe/bounswe2024group2/issues/140), [#147](https://github.com/bounswe/bounswe2024group2/issues/147) |
  
 
@@ -131,9 +134,11 @@ HOLIDAY
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #12      | meeting   | 2 hours   |completed | --        |
-| Reviewed Meeting Notes 11     | review   | 20 minutes  |completed | [#167](https://github.com/bounswe/bounswe2024group2/issues/167)       |
-| Prepared Milestone 2 Report for Wiki | wiki   | 4 hours    |completed | [166](https://github.com/bounswe/bounswe2024group2/issues/166)        |
+| Attended Meeting #13      | meeting   | 2 hours   |completed | --        |
+| Attended Huddles with team members      | meeting   | 2 hours   |completed | --        |
+| Update Profile Page | development | 4 hours | completed | [#173](https://github.com/bounswe/bounswe2024group2/issues/173) |
+| Add Genre Filter to Films Page | development | 5 hours | completed | [#210](https://github.com/bounswe/bounswe2024group2/issues/210) |
+| Reviewed the works done by @m-erkam on mobile development | review | 1 hour | completed | [#174](https://github.com/bounswe/bounswe2024group2/issues/174),[#176](https://github.com/bounswe/bounswe2024group2/issues/176), [#178](https://github.com/bounswe/bounswe2024group2/issues/178) |
 
 </details>
 
