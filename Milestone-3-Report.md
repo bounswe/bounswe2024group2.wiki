@@ -275,6 +275,13 @@ We have completed the following since the last milestone:
             self.assertEqual(response.status_code, status.HTTP_200_OK)
             self.assertEqual(response.data['like_count'], 1)
     ```
+  - **Database Management**:
+    - Managed database migrations using Django's migration framework to ensure smooth schema updates.
+    - Resolved conflicts and issues related to schema changes and migrations, maintaining database integrity.
+
+  - **Django Customizations**:
+    - Implemented middleware for logging and request validation, improving monitoring and security.
+    - Made adjustments to the Django REST framework to handle custom serialization and validation logic.
 
 - **Challenges**:
   - **Django-MySQL Connection**:
