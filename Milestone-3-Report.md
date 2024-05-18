@@ -567,10 +567,31 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
   - Getting used to React environment and connecting frontend with backend.
 
 ### Furkan Şenkal
-- **Contributions**: 
-  - Mobile app development, user scenarios update, use case diagrams creation, and milestone report preparation.
-- **Challenges**: 
-  - Setting up React Native CLI and using correct git commands.
+- ### Introduction
+    I have taken part in the development of mobile application of our project. My contributions on that part includes preparing mock data, initializing main and profile page, adding filtering by genre feature to movies page and connecting it to backend, updating profile page by adding edit profile functionality and my posts sections. I also reviewed my partner @m-erkam's works and played an active role in solving application bugs and design issues. 
+
+- ### Contributions
+    - Mobile app development, user scenarios update, use case diagrams creation, and milestone report preparation.
+
+    - #### Important Issues
+    1. [#173](https://github.com/bounswe/bounswe2024group2/issues/186)
+    - **Description**: Profile page should be updated so that the users can see their information and the posts, film lists etc properly.
+    2. [#210](https://github.com/bounswe/bounswe2024group2/issues/210)
+    - **Description**: Filter buttons should be created and genre filter should be connected to the relevant backend endpoint.
+
+    - #### Important Commits
+    1. Added filter by genre functionality to movies page and connected to backend [(commit)](https://github.com/bounswe/bounswe2024group2/commit/44e44ba552e445abdfee2a1ba6632fa22ccce979)
+    2. Added edit profile page, also made user's posts visible in profile page [(commit)](https://github.com/bounswe/bounswe2024group2/commit/e5f22870d33bf37d94d49a266118c7621b8863b0).
+    
+    - #### [Wiki Documentation](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal#-contributions)
+
+- ### Challenges and Solutions
+    
+    - #### Setting up React Native CLI
+    Since my username, which I could not change due to my Windows education membership, contained Turkish characters, I had problems installing and using React Native CLI and Android Studio. As a solution, I had to format my computer. Since I could not do this in the middle of the semester, I borrowed my room mate's old computer and used it to develop the mobile app.
+    
+    - #### Connecting mobile app with backend
+    While adding filters to the movies page, I had to brainstorm and research for a while to adapt the backend functions to the design of the mobile app and make it work smoothly.
 
 ### İrem Nur Yıldırım
 - **Contributions**: 
@@ -598,6 +619,16 @@ Related to the submission of all the project deliverables for the project of the
 ### Rukiye Aslan
 
 Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Rukiye Aslan, declare that:
+
+- I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
+
+- All the material that I am submitting related to my project (including but not limited to the project repository, the final project report, and supplementary documents) have been exclusively prepared by myself.
+
+- I have prepared this material individually without the assistance of anyone else with the exception of permitted peer assistance which I have explicitly disclosed in this report.
+
+### Furkan Şenkal
+ 
+Related to the submission of all the project deliverables for the project of the CMPE 352 course, during the 2024 Spring semester, reported in this report, I, Furkan Şenkal, declare that:
 
 - I am a student in the Computer Engineering program at Boğaziçi University and am registered for the CMPE 352 course during the 2024 Spring semester.
 
