@@ -104,71 +104,188 @@ We have completed the following since the last milestone:
 
 ### Rukiye Aslan
 - **Contributions**: 
-  - **Pull Requests**
-      - Implemented post and like endpoints in the backend([PR1](https://github.com/bounswe/bounswe2024group2/pull/180))
-      - Implemented search post functionality([PR2](https://github.com/bounswe/bounswe2024group2/pull/198))
-      - Implemented getting posts with usernames([PR3](https://github.com/bounswe/bounswe2024group2/pull/193))
-  - **Issues**
-      - Implemented Post Endpoints in Backend ([Issue1](https://github.com/bounswe/bounswe2024group2/issues/172))
-      - Implemented Like Post Endpoints in Backend ([Issue2](https://github.com/bounswe/bounswe2024group2/issues/172))
-      - Implemented Search Post Endpint in Backend([Issue3](https://github.com/bounswe/bounswe2024group2/issues/197))
-  - **Wiki Documentation**
-      - Personal Wiki Page - [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
-  - **Descriptions of third-party APIs and the API functions**
-      - Post Endpoints:
-          - **GET** /post/: Retrieve a list of all posts.
-          - **POST** /post/: Create a new post.
-          - **GET** /post/search/{search_query}/: Search for posts based on a query.
-      - Like Endpoints:
-          - **POST** /like/: Add a like.
-          - **GET** /like/like-count/{_id}/: Retrieve the like count for a specific post.
+  - **Pull Requests**:
+    - Implemented post and like endpoints in the backend ([PR1](https://github.com/bounswe/bounswe2024group2/pull/180))
+    - Implemented search post functionality ([PR2](https://github.com/bounswe/bounswe2024group2/pull/198))
+    - Implemented getting posts with usernames ([PR3](https://github.com/bounswe/bounswe2024group2/pull/193))
+  - **Issues**:
+    - Implemented Post Endpoints in Backend ([Issue1](https://github.com/bounswe/bounswe2024group2/issues/172))
+    - Implemented Like Post Endpoints in Backend ([Issue2](https://github.com/bounswe/bounswe2024group2/issues/172))
+    - Implemented Search Post Endpoint in Backend ([Issue3](https://github.com/bounswe/bounswe2024group2/issues/197))
+  - **Wiki Documentation**:
+    - Personal Wiki Page - [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
+  - **Descriptions of Third-Party APIs and API Functions**:
+    I implemented post and like endpoints in the backend as follows:
+    - **Post Endpoints**:
+      - **GET** `/post/`: Retrieve a list of all posts in the database.
+      - **POST** `/post/`: Create a new post.
+      - **GET** `/post/search/{search_query}/`: Search for posts based on a given query.
+    - **Like Endpoints**:
+      - **POST** `/like/`: Like a post.
+      - **GET** `/like/like-count/{_id}/`: Retrieve the like count for a specific post.
 
   - **Sample API Call Transcripts**:
-      - **Create a Post**:
-        - **Request**: 
-          ```http
-          POST /post/
-          Content-Type: application/json
+    - **Get All Posts**:
+      - **Request**: 
+        ```http
+        curl -X 'GET' \
+            'http://example.com/api/post/' \
+            -H 'accept: application/json' \
+            -H 'Authorization: Bearer token' \
+            -H 'X-CSRFToken: token'
+        ```
+      - **Response**:
+        ```json
+        HTTP/1.1 200 OK
+        Content-Type: application/json
+        
+        [
+            {
+              "title": "What an incredible film",
+              "content": "Nice film with an amazing story ending!! Eagerly waiting the next film",
+              "film": "Unsung Hero",
+              "author_username": "rukiye"
+            },
+            {
+              "title": "Der Atem des Himmels",
+              "content": "I watched the movie last night. It was amazing!!",
+              "film": "Der Atem des Himmels",
+              "author_username": "subartug"
+            }
+        ]
+        ```
+    - **Create a Post**:
+      - **Request**: 
+        ```http
+        POST /post/
+        Content-Type: application/json
 
-          {
-            "title": "New Post",
-            "content": "This is the content of the new post.",
-            "film": "Q123"
-          }
-          ```
-        - **Response**:
-          ```http
-          HTTP/1.1 201 Created
-          Content-Type: application/json
+        {
+          "title": "New Post",
+          "content": "This is the content of the new post.",
+          "film": "Q123"
+        }
+        ```
+      - **Response**:
+        ```json
+        HTTP/1.1 201 Created
+        Content-Type: application/json
 
+        {
+          "_id": "1",
+          "title": "New Post",
+          "content": "This is the content of the new post.",
+          "author": "1",
+          "film": "Q123",
+          "created_at": "2024-05-17T15:00:00Z",
+          "updated_at": "2024-05-17T15:00:00Z"
+        }
+        ```
+    - **Search a Post**:
+      - **Request**: 
+        ```http
+        GET /post/search/great/ \
+        -H 'accept: application/json' \
+        -H 'Authorization: Bearer token' \
+        -H 'X-CSRFToken: token'
+        ```
+      - **Response**:
+        ```json
+        HTTP/1.1 200 OK
+        Content-Type: application/json
+        
+        [
           {
-            "_id": "1",
-            "title": "New Post",
-            "content": "This is the content of the new post.",
-            "author": "1",
-            "film": "Q123"
-            "created_at": "2024-05-17T15:00:00Z",
-            "updated_at": "2024-05-17T15:00:00Z"
+            "title": "Manchester by the Sea",
+            "content": "great film",
+            "film": "Manchester by the Sea",
+            "author_username": "rukiye.123"
           }
-          ```
-   - **Get Like Count for a Post**:
-        - **Request**: 
-          ```http
-          GET /like/like-count/1
-          ```
-        - **Response**:
-          ```http
-          HTTP/1.1 200 OK
-          Content-Type: application/json
+        ]
+        ```
+    - **Get Like Count for a Post**:
+      - **Request**: 
+        ```http
+        GET /like/like-count/1
+        ```
+      - **Response**:
+        ```json
+        HTTP/1.1 200 OK
+        Content-Type: application/json
 
-          {
-            "post_id": "60c72b2f5f1b2c001f8e4e6f",
-            "like_count": 42
-          }
-          ```
-- **Challenges**: 
-  - Ensuring proper authentication
-  -
+        {
+          "post_id": "60c72b2f5f1b2c001f8e4e6f",
+          "like_count": 42
+        }
+        ```
+
+  - **Unit Tests**:
+    I implemented unit tests for the post and like endpoints that I have previously implemented. Each unit test first checks the response status to ensure that the request didn't fail, then does additional checks like checking the response format. Code snippets for unit tests are as follows:
+    ```python
+    class PostViewSetTests(APITestCase):
+        def setUp(self):
+            self.user = User.objects.create_user(username='testuser', password='testpassword')
+            self.client.force_authenticate(user=self.user)
+            self.post = Post.objects.create(title='Test Post', content='Test Content', film='Test Film', author=self.user)
+            
+        def test_get_all_posts(self):
+            url = reverse('create_post')
+            response = self.client.get(url)
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            self.assertEqual(response.data[0]['title'], 'Test Post')
+
+        def test_create_post(self):
+            url = reverse('create_post')
+            data = {'title': 'New Post', 'content': 'New Content', 'film': 'New Film'}
+            response = self.client.post(url, data, format='json')
+            self.assertEqual(response.status_code, status.HTTP_201_CREATED)
+
+        def test_search_post(self):
+            url = reverse('search-post', args=['Test'])
+            response = self.client.get(url)
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            self.assertEqual(len(response.data), 1)
+            self.assertEqual(response.data[0]['title'], 'Test Post')
+    ```
+
+    Here are the code snippets for unit tests of like endpoints:
+    ```python
+    class LikeViewSetTests(APITestCase):
+        def setUp(self):
+            self.user = User.objects.create_user(username='testuser', password='testpassword')
+            self.client.force_authenticate(user=self.user)
+            self.post = Post.objects.create(title='Test Post', content='Test Content', film='Test Film', author=self.user)
+            self.like = Like.objects.create(user=self.user, post=self.post)
+
+        def test_get_like(self):
+            url = reverse('like-detail', args=[self.like._id])
+            response = self.client.get(url)
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            self.assertEqual(response.data['post'], self.post._id)
+
+        def test_create_like(self):
+            url = reverse('create_like')
+            data = {'post': self.post._id}
+            response = self.client.post(url, data, format='json')
+            self.assertEqual(response.status_code, status.HTTP_201_CREATED)
+
+        def test_get_like_count(self):
+            url = reverse('like-count', args=[self.post._id])
+            response = self.client.get(url)
+            self.assertEqual(response.status_code, status.HTTP_200_OK)
+            self.assertEqual(response.data['like_count'], 1)
+    ```
+
+- **Challenges**:
+  - **Django-MySQL Connection**:
+    Maintaining a proper connection with MySQL was challenging because sometimes changes in my local MySQL connection affected the project even though we dockerized our DB connection.
+  - **Changing User Model Mid-Project and Migrations**:
+    Initially, we used the User model from [django.contrib.auth](https://docs.djangoproject.com/en/5.0/ref/contrib/auth/), which met our needs for the first milestone. However, for this milestone, I needed to add fields to the user model, so I wrote a custom user model. Django's migration structure caused problems with the database tables, requiring me to delete all previous migrations and create new ones from scratch.
+  - **Timing Issues**:
+    The milestone deadline was very close to the previous one, and my teammates and I had many other deadlines during these two weeks. This made it difficult to manage our time and complete all the required work for this milestone, resulting in some unmet project requirements.
+  - **Testing Some Features**:
+    As a backend team member, I implemented post and like endpoints, thinking they would meet the needs of the mobile and frontend teams. However, some minor changes were needed, so continuous communication with these teams was essential. I am grateful to have had teammates who provided valuable feedback.
+
 ### Osman Yasin Baştuğ
 - **Contributions**: 
   - Created issue template, planned sequence diagrams, updated user scenarios, developed frontend features, search bar implementation, and milestone report preparation.
