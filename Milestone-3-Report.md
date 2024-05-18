@@ -574,16 +574,14 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
     - Mobile app development, user scenarios update, use case diagrams creation, and milestone report preparation.
 
     - #### Important Issues
-    1. [#173](https://github.com/bounswe/bounswe2024group2/issues/186)
-    - **Description**: Profile page should be updated so that the users can see their information and the posts, film lists etc properly.
-    2. [#210](https://github.com/bounswe/bounswe2024group2/issues/210)
-    - **Description**: Filter buttons should be created and genre filter should be connected to the relevant backend endpoint.
+    1. Profile page updated so that the users can see their information and the posts, film lists etc properly. [#173](https://github.com/bounswe/bounswe2024group2/issues/186)
+    2. Filter buttons created and genre filter connected to the relevant backend endpoint.[#210](https://github.com/bounswe/bounswe2024group2/issues/210)
 
     - #### Important Commits
     1. Added filter by genre functionality to movies page and connected to backend [(commit)](https://github.com/bounswe/bounswe2024group2/commit/44e44ba552e445abdfee2a1ba6632fa22ccce979)
     2. Added edit profile page, also made user's posts visible in profile page [(commit)](https://github.com/bounswe/bounswe2024group2/commit/e5f22870d33bf37d94d49a266118c7621b8863b0).
     
-    - #### [Wiki Documentation](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal#-contributions)
+    - #### [Wiki Documentation of Personal Contributions](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal#-contributions)
 
 - ### Challenges and Solutions
     
