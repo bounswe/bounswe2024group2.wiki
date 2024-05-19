@@ -603,7 +603,7 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
 
 ### Furkan Şenkal
 - ### Introduction
-    I have taken part in the development of mobile application of our project. My contributions on that part includes preparing mock data, initializing main and profile page, adding filtering by genre feature to movies page and connecting it to backend, updating profile page by adding edit profile functionality and my posts sections. I also reviewed my partner @m-erkam's works and played an active role in solving application bugs and design issues. 
+    I have contributed to the creation of our project's mobile application. My contributions to that part include preparing mock data, initializing main and profile page, adding filtering by genre feature to movies page and connecting it to backend, updating profile page by adding edit profile functionality and my posts sections. I also reviewed my partner @m-erkam's works and played an active role in solving application bugs and design issues. 
 
 - ### Contributions
     - Mobile app development, user scenarios update, use case diagrams creation, and milestone report preparation.
@@ -619,7 +619,7 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
     - #### [Wiki Documentation of Personal Contributions](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal#-contributions)
     
 - ### Third-Party APIs and Implemented Functions
-Since I have worked on the mobile development, I have slightly contributed to that part. Communicating with the backend team, we decided to which responses this functions should return and as the mobile team, we implemented the app accordingly.
+    I have made a small contribution to that section because I had worked on the mobile development. We chose which responses the functions should return in communication with the backend team, and as the mobile team, we created the app in line with that decisions.
 
 - ### Challenges and Solutions
     
