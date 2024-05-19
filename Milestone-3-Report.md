@@ -677,8 +677,9 @@ I am in the backend team, for milestone 3, we prioritized adding Wikidata API ca
 2. [#196](https://github.com/bounswe/bounswe2024group2/pull/196)
    - **Description**: 
   I first wrote another function for searching the name of directors in Wikidata, after discussing with frontend team, I added their Wikidata entity id to the query result for properly displaying their page in the app.
-3. []()
+3. [#186](https://github.com/bounswe/bounswe2024group2/pull/189)
    - **Description**: 
+Although this was not a game changer, I solved here some problems related to the query result, same films were showing off multiple times in the result and also there was a mismatch in their release dates, I ordered and constrained the dates and added some DISTINCT constraints to the query.
 
 #### []()
 
