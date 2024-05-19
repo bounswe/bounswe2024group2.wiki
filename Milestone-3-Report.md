@@ -671,6 +671,14 @@ I am in the backend team, for milestone 3, we prioritized adding Wikidata API ca
    - **Description**: 
 
 #### Important Pull Requests
+1. [#185](https://github.com/bounswe/bounswe2024group2/pull/185)
+   - **Description**: 
+   I wrote here the SPARQL query for enabling filtering with respect to genre of the movies and displaying their posters in the main page.
+2. [](
+   - **Description**: 
+
+3. []()
+   - **Description**: 
 
 #### []()
 
