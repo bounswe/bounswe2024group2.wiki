@@ -661,33 +661,23 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
 ### Introduction
 I am in the backend team, for milestone 3, we prioritized adding Wikidata API call's and enhance the semantic search capability of our app, thus I wrote some sparql queries and wrote another query for getting the poster from OMDB API. I also added the genre label field to the search query for displaying movies's genres. Also wrote unit tests in tests.py under the src/app for login and get-film-info endpoints which I wrote before. Also discussed and developed solutions for the problems that we continuously encountered during deployment and dockerization processes.
 #### Important Issues
-1. [#174](https://github.com/bounswe/bounswe2024group2/issues/174)
-   - **Description**: Mobile app should allow the user to create posts about films and those post should be saved in the database of our app.
+1. []()
+   - **Description**: 
    
-2. [#176](https://github.com/bounswe/bounswe2024group2/issues/176)
-   - **Description**: The main page has to be functional, so some design features should be added like bottom navigation bar
+2. [](
+   - **Description**: 
 
-3. [#178](https://github.com/bounswe/bounswe2024group2/issues/178)
-   - **Description**: One of the crucial features of our app is the showing movie deatils. Therefore, the movie page should be created and it needs to have information about the film like poster, cast and director. Also, from the movie page, actor and director pages should be accesable, so they should be implemented.
+3. []()
+   - **Description**: 
 
 #### Important Pull Requests
-1. [#183](https://github.com/bounswe/bounswe2024group2/pull/183)
-   - **Description**: Profile page changes done by my teammate @furkansenkal and create post function are merged 
-   
-2. [#206](https://github.com/bounswe/bounswe2024group2/pull/206)
-   - **Description**: Movie pages, actor and director pages are added and merged with the new features added by @furkansenkal
 
-3. [#213](https://github.com/bounswe/bounswe2024group2/pull/213)
-   - **Description**: The last version of the mobile app is merged into the mobile dev branch in order to be prepared for the release
-
-#### [Wiki Documentation](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar)
+#### []()
 
 ### Third-Party APIs and Implemented Functions
 
-Since I have worked on the mobile development, I have slightly contributed to that part. Communicating with the backend team, we decided to which responses this functions should return and as the mobile team, we implemented the app accordingly.
 
-### Other Significant Work
-I have initialized the mobile app with React Native framework and solved initializing errors before the milestone 2. Until the milestone 3, I maintained the proper mobile development environment and solved some errors with gradle. I also created the Apk file of our mobile app for the release.
+
 
 ### Challenges and Solutions
 
