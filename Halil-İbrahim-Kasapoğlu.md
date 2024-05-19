@@ -108,6 +108,8 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #7         | meeting    | 2 hours    | completed | --        |
+| Update Ram Page         | wiki    | 3 hours    | completed | [#86](https://github.com/bounswe/bounswe2024group2/issues/86)       |
+| Plan Class Diagrams         | planning    | 2 hours    | reassigned | [#93](https://github.com/bounswe/bounswe2024group2/issues/93)        |
 
 </details>
 
