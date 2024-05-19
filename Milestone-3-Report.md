@@ -305,18 +305,22 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
     - Implemented posting functionality and interface ([Issue2](https://github.com/bounswe/bounswe2024group2/issues/171))
     - Implemented film details page ([Issue3](https://github.com/bounswe/bounswe2024group2/issues/216))
 - **Contributions**: 
-  - Updated navigation bar,
+  - Updated navigation bar with a better search bar,
   - Updated the design items to for a nicer UI,
   - Opened all front-end issues and planned how and by whom it will be done
   - Arranged meetings with front-end team member and backend team members
   - Planned issue and pull request naming convention [issue](https://github.com/bounswe/bounswe2024group2/issues/168),  
   - Developed film details page ([commit](https://github.com/bounswe/bounswe2024group2/commit/83c728c)).
+<img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/acb8e8c4-d439-41ac-836c-d49c062e77c8">
   - Developed post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/8231401)).
+<img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/069f3f7d-2026-4489-b8c2-6066f2a8830f">
+
   - Implemented search for films ([commit](https://github.com/bounswe/bounswe2024group2/commit/412aa20)).
-  - Created the post page with authorization ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
+<img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/43d1f809-ccd5-4ff7-94c6-7b03e4328e1f">
+
+  - Attached the post page with authorization ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
   - Updated the main page to have films with posters and an upgraded search bar 
 <img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/96bf323f-9aad-41ff-9b67-bef83b979d07">
-
 
 - **Challenges**: 
   - First-time frontend development
