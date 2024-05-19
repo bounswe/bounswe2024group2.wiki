@@ -118,9 +118,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 <details>
 <summary>Week 8</summary>
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+Spring Break
 </details>
 
 <details>
@@ -132,6 +130,31 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 <details>
 <summary>Week 10</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+#### Milestone 3️⃣
+
+<details>
+<summary>Week 11</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+
+<details>
+<summary>Week 12</summary>
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+</details>
+
+
+<details>
+<summary>Week 13</summary>
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | --------------------------  | -------    | --------- | --------- | ------------- | 
