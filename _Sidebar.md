@@ -5,6 +5,7 @@
 ## 📝 Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report)
+* [Milestone 3 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-3-Report)
 
 ## 📆 Meeting Notes
 * [1st Meeting,19.02.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting,19.02.2024)
