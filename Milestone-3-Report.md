@@ -663,13 +663,15 @@ I am in the backend team, for milestone 3, we prioritized adding Wikidata API ca
 #### Important Issues
 1. [#118](https://github.com/bounswe/bounswe2024group2/issues/118)
    - **Description**: 
-Creating login endpoint with JWT, checked and tested its integrity with database
+Created login endpoint with JWT, checked and tested its integrity with database.
    
-2. [](
+2. [#184](https://github.com/bounswe/bounswe2024group2/issues/184)
    - **Description**: 
+This was for Wikidata queries that will be added to app for 3rd milestone.
 
-3. []()
+3. [#105](https://github.com/bounswe/bounswe2024group2/issues/105)
    - **Description**: 
+Created a use case diagram, It was important in providing us an abstract view of the app and helped us a lot in determining the priorities of features.
 
 #### Important Pull Requests
 1. [#185](https://github.com/bounswe/bounswe2024group2/pull/185)
@@ -682,7 +684,6 @@ Creating login endpoint with JWT, checked and tested its integrity with database
    - **Description**: 
 Although this was not a game changer, I solved here some problems related to the query result, same films were showing off multiple times in the result and also there was a mismatch in their release dates, I ordered and constrained the dates and added some DISTINCT constraints to the query.
 
-#### []()
 
 ### Third-Party APIs and Implemented Functions
 
