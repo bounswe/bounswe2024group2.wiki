@@ -297,15 +297,34 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
     As a backend team member, I implemented post and like endpoints, thinking they would meet the needs of the mobile and frontend teams. However, some minor changes were needed, so continuous communication with these teams was essential. I am grateful to have had teammates who provided valuable feedback.
 
 ### Osman Yasin Baştuğ
+  - **Pull Requests**:
+    - Developed post creating page and authorization ([PR1](https://github.com/bounswe/bounswe2024group2/pull/204)
+    - Developed film details page ([PR2](https://github.com/bounswe/bounswe2024group2/pull/201))
+    - Developed search page ([PR3](https://github.com/bounswe/bounswe2024group2/pull/200))
+  - **Issues**:
+    - Implemented searching films functionality ([Issue1](https://github.com/bounswe/bounswe2024group2/issues/182))
+    - Implemented posting functionality and interface ([Issue2](https://github.com/bounswe/bounswe2024group2/issues/171))
+    - Implemented film details page ([Issue3](https://github.com/bounswe/bounswe2024group2/issues/216))
 - **Contributions**: 
-  - Created issue template, planned sequence diagrams, updated user scenarios, developed frontend features, search bar implementation, and milestone report preparation.
+  - Updated navigation bar,
+  - Updated the design items to for a nicer UI,
+  - Opened all front-end issues and planned how and by whom it will be done
+  - Arranged meetings with front-end team member and backend team members
+  - Planned issue and pull request naming convention [issue](https://github.com/bounswe/bounswe2024group2/issues/168),  
   - Developed film details page ([commit](https://github.com/bounswe/bounswe2024group2/commit/83c728c)).
   - Developed post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/8231401)).
   - Implemented search for films ([commit](https://github.com/bounswe/bounswe2024group2/commit/412aa20)).
   - Created the post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
-- **Challenges**: 
-  - First-time frontend development, implementing search bar with debouncing system.
+  - Updated the main page to have films with posters and an upgraded search bar 
 
+- **Challenges**: 
+  - First-time frontend development
+  - Having no time for updating create post page to return failure when it fails, 
+  - Having no time to update film details page to present cast,
+  - Having no time to sleep
+  - Getting CORS failures randomly and not be able to present search function on deployed server
+  - Less team members working on front-end than before
+  - Reverting a branch to main, solved by Halil Ibrahim Kasapoglu like a senior thankfully
 ### Kamil Deniz Coşkuner
 - **Contributions**: 
   - Attended meetings, initialized web development, organized frontend file structure, and reviewed code.
