@@ -117,3 +117,20 @@ SPRING BREAK
 | Created the [Main Page] (http://207.154.242.6:3000/main-page)    | frontend   | 4 hours    |completed | [#159](https://github.com/bounswe/bounswe2024group2/issues/159)  |
 
 </details>
+
+<details>
+<summary>Week 11</summary>
+
+| Task                      | Subject | Duration  | Result | Related Issue |
+| ------------------------- | ------- | --------- | ------ | ------------- | 
+| Updated navigation bar       | meeting   | 2 hours    |completed | --        |
+| Opened all front-end issues       | planning   | 2 hours    |completed | --        |
+| Took Notes of Meeting #11       | documentation   | 2 hours    |completed | [#168](https://github.com/bounswe/bounswe2024group2/issues/168)   |
+| Attended huddles with frontend and backend team       | meeting   | 4 hours    |completed | --        |
+| Developed film details page      | frontend   | 2 hours    |completed | [#216](https://github.com/bounswe/bounswe2024group2/issues/216)     |
+| Updated the main page      | frontend   | 1 hour    |completed | [#170](https://github.com/bounswe/bounswe2024group2/issues/170)      |
+| Planned issue and branch naming convention     | documentation   | 1 hour   |completed | [issue](https://github.com/bounswe/bounswe2024group2/issues/168)  |
+| Created the post page and authorization for it   | frontend   | 4 hours    |completed | [#171](https://github.com/bounswe/bounswe2024group2/issues/171)  [#217](https://github.com/bounswe/bounswe2024group2/issues/217)|
+| Created the search page   | frontend   | 5 hours    |completed | [#182](https://github.com/bounswe/bounswe2024group2/issues/182)|
+
+</details>
