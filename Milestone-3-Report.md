@@ -77,9 +77,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
 - **DB Connection**: Database connection on the deployed app sometimes failed and we needed to manually restart the docker container for the db initialization.
 
 ### Frontend
-- **Search Bar**: Implementing a debouncing system for the search bar was challenging, so we used a simpler implementation that updates on "enter" keypress.
-- **Mock Data**: Accidentally deleted mock reviews in the last push, affecting the presentation.
-- **Movie Banners**: Placeholders were used instead of real banners due to time constraints in fetching from IMDB API.
+- **Create Post**: Couldn't figured out authorization, we were just using the wrong token.
 
 ### Mobile
 - **Third-Party Library Compatibility**: Ensuring stability and compatibility with the latest React Native versions was challenging.
@@ -325,6 +323,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
   - Getting CORS failures randomly and not be able to present search function on deployed server
   - Less team members working on front-end than before
   - Reverting a branch to main, solved by Halil Ibrahim Kasapoglu like a senior thankfully
+
 ### Kamil Deniz Coşkuner
 - **Contributions**: 
   - Attended meetings, initialized web development, organized frontend file structure, and reviewed code.
