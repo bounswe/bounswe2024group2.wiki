@@ -104,64 +104,80 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 <details>
 <summary>Week 6</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #7         | meeting    | 2 hours    | completed | --        |
+
 </details>
 
 <details>
 <summary>Week 7</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #8         | meeting    | 2 hours    | completed | --        |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+
 </details>
 
 <details>
 <summary>Week 8</summary>
+
 Spring Break
+
 </details>
 
 <details>
 <summary>Week 9</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #9         | meeting    | 2 hours    | completed | --        |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+
 </details>
 
 <details>
 <summary>Week 10</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #10         | meeting    | 2 hours    | completed | --        |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+
 </details>
 
 #### Milestone 3️⃣
 
 <details>
 <summary>Week 11</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #11         | meeting    | 2 hours    | completed | --        |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+
 </details>
 
 
 <details>
 <summary>Week 12</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #12         | meeting    | 2 hours    | completed | --        |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+
 </details>
 
 
 <details>
 <summary>Week 13</summary>
+
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #13         | meeting    | 2 hours    | completed | --        |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+
 </details>
