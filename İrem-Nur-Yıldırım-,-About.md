@@ -81,7 +81,7 @@ Hello 🐤 That's İrem , I am a junior computer engineering student at boun.
 | ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
 | Attended Meeting #7       |         | 2 hours   | completed | ---                                                                                                |
 | Login Endpoint            | backend | 3 hours   | completed | [#118](https://github.com/bounswe/bounswe2024group2/issues/118)                                   |
-
+| Signup Endpoint           | backend | 2 hours   | completed | [#119](https://github.com/bounswe/bounswe2024group2/issues/119)                                   |
 
 </details>
 
@@ -92,7 +92,7 @@ Hello 🐤 That's İrem , I am a junior computer engineering student at boun.
 | Task                      | Subject | Duration  | Result    | Related Issue                                                                                      |
 | ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
 | Attended Meeting #8      |         | 2 hours   | completed | ---                                                                                                |
-| Signup Endpoint           | backend | 2 hours   | completed | [#119](https://github.com/bounswe/bounswe2024group2/issues/119)                                   |
+HOLIDAY
 
 </details>
 
@@ -102,6 +102,28 @@ Hello 🐤 That's İrem , I am a junior computer engineering student at boun.
 | ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
 | Attended Meeting #9      |         | 2 hours   | completed | ---                                                                                                |
 | Wiki search filtering           | backend | 3 hours   | completed | [#177](https://github.com/bounswe/bounswe2024group2/issues/177)                                   |
+
+</details>
+
+<summary>Week 10</summary>
+
+| Task                      | Subject | Duration  | Result    | Related Issue                                                                                      |
+| ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
+| Attended Meeting #10     |         | 2 hours   | completed | ---                                                                                                |
+| Revise,rewrite user scenarios        | design | 4 hours   | completed |---                      |
+
+
+
+</details>
+
+
+<summary>Week 10</summary>
+
+| Task                      | Subject | Duration  | Result    | Related Issue                                                                                      |
+| ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
+| Attended Meeting #10     |         | 2 hours   | completed | ---                                                                                                |
+| Adjust Wikidata call for poster and genre  | backend | 4 hours   | completed | [#184](https://github.com/bounswe/bounswe2024group2/issues/184)                   |
+| Add filtering related needs | backend | 5 hours   | completed | [#177]https://github.com/bounswe/bounswe2024group2/issues/177()                   |
 
 
 
