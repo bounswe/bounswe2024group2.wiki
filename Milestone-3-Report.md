@@ -668,17 +668,17 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
 ### Introduction
 I am in the backend team, for milestone 3, we prioritized adding Wikidata API call's and enhance the semantic search capability of our app, thus I wrote some sparql queries and wrote another query for getting the poster from OMDB API. I also added the genre label field to the search query for displaying movies's genres. Also wrote unit tests in tests.py under the src/app for login and get-film-info endpoints which I wrote before. Also discussed and developed solutions for the problems that we continuously encountered during deployment and dockerization processes.
 #### Important Issues
-1. [#118](https://github.com/bounswe/bounswe2024group2/issues/118)
+1. [#177](https://github.com/bounswe/bounswe2024group2/issues/177)
    - **Description**: 
-Created login endpoint with JWT, checked and tested its integrity with database.
+We decided to implement filtering functionality, I did some research and analyzed our use case design and requirements to detect what will be included in the endpoint to enable filtering, further I created another issue to add some specific fields to the response like in  #184 .
    
 2. [#184](https://github.com/bounswe/bounswe2024group2/issues/184)
    - **Description**: 
-This was for Wikidata queries that will be added to app for 3rd milestone.
+This was for Wikidata queries' additional fields in the response that will be added to app for 3rd milestone.
 
-3. [#105](https://github.com/bounswe/bounswe2024group2/issues/105)
+3. [#195](https://github.com/bounswe/bounswe2024group2/issues/195)
    - **Description**: 
-Created a use case diagram, It was important in providing us an abstract view of the app and helped us a lot in determining the priorities of features.
+Added entity id to director call response.
 
 #### Important Pull Requests
 1. [#185](https://github.com/bounswe/bounswe2024group2/pull/185)
