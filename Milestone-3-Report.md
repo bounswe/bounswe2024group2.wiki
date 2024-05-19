@@ -59,7 +59,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
     - [Class Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)
     - [Use Case Diagrams](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)
 - Project Plan: [Project Plan](https://github.com/bounswe/bounswe2024group2/blob/main/Group2_Project_Plan.pdf)
-- Meeting Notes: [Meeting Notes](link_to_meeting_notes)
+- Meeting Notes: [Meeting Notes](https://github.com/bounswe/bounswe2024group2/wiki#-meeting-notes)
 - Instructions for Building and Deploying using Docker: [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)
 - Testing Information: 
   - Username: testuser
