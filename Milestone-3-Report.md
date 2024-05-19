@@ -297,7 +297,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
 
 ### Osman Yasin Baştuğ
   - **Pull Requests**:
-    - Developed post creating page and authorization ([PR1](https://github.com/bounswe/bounswe2024group2/pull/204)
+    - Developed post creating page and authorization ([PR1](https://github.com/bounswe/bounswe2024group2/pull/204))
     - Developed film details page ([PR2](https://github.com/bounswe/bounswe2024group2/pull/201))
     - Developed search page ([PR3](https://github.com/bounswe/bounswe2024group2/pull/200))
   - **Issues**:
@@ -312,6 +312,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
   - Planned issue and pull request naming convention [issue](https://github.com/bounswe/bounswe2024group2/issues/168),  
   - Developed film details page ([commit](https://github.com/bounswe/bounswe2024group2/commit/83c728c)).
 <img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/acb8e8c4-d439-41ac-836c-d49c062e77c8">
+
   - Developed post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/8231401)).
 <img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/069f3f7d-2026-4489-b8c2-6066f2a8830f">
 
