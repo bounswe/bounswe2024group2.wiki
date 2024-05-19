@@ -45,15 +45,14 @@ We have completed the following since the last milestone:
 - Mobile app development (APK creation and deployment)
 
 ### Screenshots and Basic Functionality
-![Screenshot 1](link_to_screenshot_1)
-![Screenshot 2](link_to_screenshot_2)
+Descriptions and screenshots of the basic functionalities of our app are accessable [here](https://github.com/bounswe/bounswe2024group2/wiki/Description-of-Basic-Functionalities).
 
 ### URLs and Links
 - GitHub Code Repository: [Repository](https://github.com/bounswe/bounswe2024group2)
 - Release Tag: [Group2-Practice-App-Release-v0.2](https://github.com/bounswe/bounswe2024group2/releases/tag/Group2-Practice-App-Release-v0.2)
 - Deployed Application: [Deployed Application](http://207.154.242.6:3000/)
 - APK File: [APK](https://github.com/bounswe/bounswe2024group2/releases/download/Group2-Practice-App-Release-v0.2/app-debug.apk)
-- Documented API: [Swagger API](http://207.154.242.6:3000/docs)
+- Documented API: [Swagger API](http://207.154.242.6:8020/docs)
 - Final SRS: [SRS Document](https://github.com/bounswe/bounswe2024group2/wiki/Requirements)
 - Final Design Diagrams:
     - [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
