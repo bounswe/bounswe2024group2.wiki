@@ -37,10 +37,10 @@ We have completed the following since the last milestone:
 - Addressed and resolved several challenges encountered during development.
 
 ### Completed Requirements
-- User authentication (login/signup, email verification, password reset)
-- Film exploration and semantic search functionalities
+- User authentication (login/signup, email verification, logout)
+- Film exploration and semantic search functionalities for films, actors, directors
 - User profile management
-- Initial social interaction features (comments, likes)
+- Initial social interaction features (creating posts)
 - Frontend and backend integration
 - Mobile app development (APK creation and deployment)
 
