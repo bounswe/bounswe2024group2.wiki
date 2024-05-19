@@ -96,35 +96,28 @@ HOLIDAY
 
 </details>
 
+<details>
 <summary>Week 9</summary>
 
 | Task                      | Subject | Duration  | Result    | Related Issue                                                                                      |
 | ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
 | Attended Meeting #9      |         | 2 hours   | completed | ---                                                                                                |
 | Wiki search filtering           | backend | 3 hours   | completed | [#177](https://github.com/bounswe/bounswe2024group2/issues/177)                                   |
-
-</details>
-
-<summary>Week 10</summary>
-
-| Task                      | Subject | Duration  | Result    | Related Issue                                                                                      |
-| ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
-| Attended Meeting #10     |         | 2 hours   | completed | ---                                                                                                |
 | Revise,rewrite user scenarios        | design | 4 hours   | completed |---                      |
 
-
-
 </details>
 
 
+
+
+<details>
 <summary>Week 10</summary>
 
 | Task                      | Subject | Duration  | Result    | Related Issue                                                                                      |
 | ------------------------- | ------- | --------- | --------- | ------------------------------------------------------------------------------------------------- | 
 | Attended Meeting #10     |         | 2 hours   | completed | ---                                                                                                |
 | Adjust Wikidata call for poster and genre  | backend | 4 hours   | completed | [#184](https://github.com/bounswe/bounswe2024group2/issues/184)                   |
-| Add filtering related needs | backend | 5 hours   | completed | [#177]https://github.com/bounswe/bounswe2024group2/issues/177()                   |
-
+| Add filtering related needs | backend | 5 hours   | completed | [#177](https://github.com/bounswe/bounswe2024group2/issues/177)                   |
 
 
 </details>
