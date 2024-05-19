@@ -773,17 +773,16 @@ def recently_released_and_info(self, limit):
 ```
 
 
-
 ### Challenges and Solutions
 
 #### SPARQL QUERY TIMEOUT 
 
-
-#### DATABASE CONNECTION ISSUES 
-
+As I was requesting too many fields from a large space of film entities, I was getting timeout error from Wikidata service, then parametrized the limit of requested queries to solve this.
 
 #### ROOT USER ERROR IN REMOTE MACHINE
 
+On remote machine we could not properly connect to our dockerized database and do some operation other than reading the data, then I searched for solutions and in mysql bash we run the following command: 
+ > GRANT ALL PRIVILEGES ON * TO 'root'@'%' WITH GRANT OPTION;
 
 
 ## Honor Code Statements
