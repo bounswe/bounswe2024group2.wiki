@@ -607,6 +607,8 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
     Sending multiple sparql queries carelessly can cause rate limiting issues. To prevent it, I realized one should crefully engineer the queries to minimize the number of requests. For example in the case of getting a film details with cast members we were getting their id from one request and then sending for each of them to get their name to display them on the film details page under cast members section. Sending those queries for each cast member overwhemled the Wikidata API, making it throw 429 errors. Later on I have figured out, it is possible to batch those into a single query by using a subquery and also returning a name list in another column. 
 
 ### Mahmut Buğra Mert
+- **Contributions:**
+   - Sequence diagrams creation, frontend development, project plan update, meeting notes, and demo presentation.
 - **Most Important Issues**:
   - [Sequence Diagrams Creation](https://github.com/bounswe/bounswe2024group2/issues/106)
   - [Add Profile Page](https://github.com/bounswe/bounswe2024group2/issues/169)
