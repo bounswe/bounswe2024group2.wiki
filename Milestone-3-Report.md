@@ -313,8 +313,10 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
   - Developed film details page ([commit](https://github.com/bounswe/bounswe2024group2/commit/83c728c)).
   - Developed post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/8231401)).
   - Implemented search for films ([commit](https://github.com/bounswe/bounswe2024group2/commit/412aa20)).
-  - Created the post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
+  - Created the post page with authorization ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
   - Updated the main page to have films with posters and an upgraded search bar 
+<img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/96bf323f-9aad-41ff-9b67-bef83b979d07">
+
 
 - **Challenges**: 
   - First-time frontend development
