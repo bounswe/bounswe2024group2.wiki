@@ -106,7 +106,6 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 <summary>Week 6</summary>
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | Attended Meeting #7         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
 </details>
 
 <details>
