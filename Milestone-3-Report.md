@@ -661,8 +661,9 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
 ### Introduction
 I am in the backend team, for milestone 3, we prioritized adding Wikidata API call's and enhance the semantic search capability of our app, thus I wrote some sparql queries and wrote another query for getting the poster from OMDB API. I also added the genre label field to the search query for displaying movies's genres. Also wrote unit tests in tests.py under the src/app for login and get-film-info endpoints which I wrote before. Also discussed and developed solutions for the problems that we continuously encountered during deployment and dockerization processes.
 #### Important Issues
-1. []()
+1. [#118](https://github.com/bounswe/bounswe2024group2/issues/118)
    - **Description**: 
+Creating login endpoint with JWT, checked and tested its integrity with database
    
 2. [](
    - **Description**: 
