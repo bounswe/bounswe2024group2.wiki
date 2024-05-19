@@ -150,9 +150,15 @@ Spring Break
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #10         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-
+| Attended Meeting #11         | meeting    | 2 hours    | completed | --        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#116](https://github.com/bounswe/bounswe2024group2/issues/116)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#117](https://github.com/bounswe/bounswe2024group2/issues/117)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#124](https://github.com/bounswe/bounswe2024group2/issues/124)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#130](https://github.com/bounswe/bounswe2024group2/issues/130)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#131](https://github.com/bounswe/bounswe2024group2/issues/131)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#132](https://github.com/bounswe/bounswe2024group2/issues/132)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#133](https://github.com/bounswe/bounswe2024group2/issues/133)        |
+| Add Container Settings For Web | devops    | 1 hours    | completed | [#135](https://github.com/bounswe/bounswe2024group2/issues/135)        |
 </details>
 
 #### Milestone 3️⃣
@@ -162,8 +168,10 @@ Spring Break
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #11         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #12         | meeting    | 2 hours    | completed | --        |
+| Add Actor Sparql Endpoint | devops    | 1 hours    | completed | [#136](https://github.com/bounswe/bounswe2024group2/issues/136)        |
+| Add Director Sparql Endpoint | devops    | 1 hours    | completed | [#137](https://github.com/bounswe/bounswe2024group2/issues/137)        |
+| Fix Cors Errors | backend    | 2 hour    | completed | [#144](https://github.com/bounswe/bounswe2024group2/issues/144)        |
 
 </details>
 
@@ -173,9 +181,10 @@ Spring Break
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #12         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-
+| Attended Meeting #13        | meeting    | 2 hours    | completed | --        |
+| Get Film Details Endpoint fails on films with casts | backend    | 3 hours    | completed | [#179](https://github.com/bounswe/bounswe2024group2/issues/179)        |
+| Add Film Poster to Film Details Endpoint | backend    | 3 hours    | completed | [#186](https://github.com/bounswe/bounswe2024group2/issues/186)        |
+| Fix Film Details Endpoint Sparql | backend    | 2 hours    | completed | [#190](https://github.com/bounswe/bounswe2024group2/issues/190)        |
 </details>
 
 
@@ -184,7 +193,7 @@ Spring Break
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #13         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Demo         | demo    | 15 min    | completed | --        |
+| Write Contributions To Report 3         | report    | 1.5 hour    | completed | --        |
 
 </details>
