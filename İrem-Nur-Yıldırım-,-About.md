@@ -17,7 +17,7 @@ Hello 🐤 That's İrem , I am a junior computer engineering student at boun.
 | ------------------------------------- | ------------- | --------- | ------------- | ------------------------------------------------------------------------------------------------------------- | 
 | Attended Meeting #1                   | meeting       | 1 hour    | completed     | --                                                                                                            |
 | Create meeting notes template         | wiki          | 1 hour    | completed     | [#inception_link](https://github.com/bounswe/bounswe2024group2/wiki/İrem-Nur-Yıldırım-,-introduction)        |
-| Document a Repository                 | wiki          | 1 hour    | non-completed | [#i_will]()                                                                                                   |
+| Document a Repository                 | wiki          | 1 hour    | completed | []()                                                                                                   |
 | Moving the meeting notes to wiki page | documentation | 1 hour    | completed     | [#here](https://github.com/bounswe/bounswe2024group2/wiki/1st-Meeting)                                        |
 
 </details>
