@@ -630,9 +630,18 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
     1. Profile page updated so that the users can see their information and the posts, film lists etc properly. [#173](https://github.com/bounswe/bounswe2024group2/issues/186)
     2. Filter buttons created and genre filter connected to the relevant backend endpoint.[#210](https://github.com/bounswe/bounswe2024group2/issues/210)
 
-    - #### Important Commits
-    1. Added filter by genre functionality to movies page and connected to backend [(commit)](https://github.com/bounswe/bounswe2024group2/commit/44e44ba552e445abdfee2a1ba6632fa22ccce979)
-    2. Added edit profile page, also made user's posts visible in profile page [(commit)](https://github.com/bounswe/bounswe2024group2/commit/e5f22870d33bf37d94d49a266118c7621b8863b0).
+    - #### Important Pull Requests & Commits
+    1. [PR#183](https://github.com/bounswe/bounswe2024group2/pull/183)
+    - **Description**: Profile page changes done by me and create post function done by my teammate @m-erkam are merged by my teammate @m-erkam.
+
+    2. [PR#206](https://github.com/bounswe/bounswe2024group2/pull/206)
+    - **Description**: Filter by genre functionality to movies page added and connected to backend and merged with the new features added by @m-erkam
+
+    3. [(commit)](https://github.com/bounswe/bounswe2024group2/commit/44e44ba552e445abdfee2a1ba6632fa22ccce979)
+    - **Description**: Added filter by genre functionality to movies page and connected to backend.
+
+    4. [(commit)](https://github.com/bounswe/bounswe2024group2/commit/e5f22870d33bf37d94d49a266118c7621b8863b0)
+    - **Description**: Added edit profile page, also made user's posts visible in profile page.
     
     - #### [Wiki Documentation of Personal Contributions](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal#-contributions)
     
