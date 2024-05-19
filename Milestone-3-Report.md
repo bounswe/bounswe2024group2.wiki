@@ -692,6 +692,83 @@ Although this was not a game changer, I solved here some problems related to the
 
 ### Third-Party APIs and Implemented Functions
 
+- **OMDB API CALL FOR POSTER AND RATING**: 
+```python
+import requests
+import os,dotenv 
+from dotenv import load_dotenv
+load_dotenv()
+omdb_api_key = os.getenv('OMDB_API_KEY')
+
+def get_movie_details(imdb_id, api_key:str=omdb_api_key):
+    url = f"http://www.omdbapi.com/?i={imdb_id}&apikey={api_key}"
+    response = requests.get(url)
+    if response.status_code == 200:
+        data = response.json()
+        print("-----")
+        print(data)
+        print("-----")
+        details = {}
+        if 'Ratings' in data:
+            for rating in data['Ratings']:
+                if rating['Source'] == 'Rotten Tomatoes':
+                    details['rotten_rating'] = rating['Value']
+        if 'Poster' in data:
+            details['Poster URL'] = data['Poster']
+        return details
+    else:
+        return None
+```
+
+- **Main Page Movie Rendering WikiData call** : 
+```python
+def recently_released_and_info(self, limit):
+
+        current_date = datetime.now().isoformat()
+
+        # Define the limit for the number of results
+
+        # SPARQL query
+        SPARQL = f"""
+    PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+    PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+    PREFIX wd: <http://www.wikidata.org/entity/>
+    PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+    SELECT ?film ?filmLabel (SAMPLE(?publicationDate) AS ?earliestPublicationDate) 
+        (SAMPLE(?genreLabel) AS ?sampleGenreLabel) (SAMPLE(?imdbID) AS ?sampleImdbID) WHERE {{
+        ?film wdt:P31 wd:Q11424;                  # Instance of film
+            wdt:P364 wd:Q1860;                    # Original language is English
+            wdt:P577 ?publicationDate;            # Publication date
+            wdt:P136 ?genre;                      # Genre
+            wdt:P345 ?imdbID;                     # IMDb ID
+        FILTER (?publicationDate < "{current_date}"^^xsd:dateTime)     
+        SERVICE wikibase:label {{
+            bd:serviceParam wikibase:language "en".
+            ?film rdfs:label ?filmLabel.
+            ?genre rdfs:label ?genreLabel.
+        }}
+    }}
+    GROUP BY ?film ?filmLabel
+    ORDER BY DESC(?earliestPublicationDate)
+    LIMIT {limit}
+"""
+        
+        results = self.execute_query(SPARQL)
+        print("heyyy ",results)
+        i=0
+        for result in results['results']['bindings']:
+            imdbID=results['results']['bindings'][i]['sampleImdbID']['value']
+            poster_url=get_movie_details(imdbID)['Poster URL'] if 'Poster URL' in get_movie_details(imdbID) else "No poster found"
+            ratings=get_movie_details(imdbID)['rotten_rating'] if 'rotten_rating' in get_movie_details(imdbID) else "No rating found"
+            print("poster url is ",poster_url)
+            results['results']['bindings'][i]['poster_url']=poster_url
+            results['results']['bindings'][i]['ratings']=ratings
+            i+=1
+
+
+        return results
+
+```
 
 
 
