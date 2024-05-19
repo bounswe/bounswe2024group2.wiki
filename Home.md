@@ -37,6 +37,7 @@ We are developing a platform which you can rate movies and post your thoughts ab
 * [10th Meeting,18.04.2024](https://github.com/bounswe/bounswe2024group2/wiki/10th-Meeting,18.04.2024)
 * [11th Meeting,25.04.2024](https://github.com/bounswe/bounswe2024group2/wiki/11th-Meeting,25.04.2024)
 * [12th Meeting,02.05.2024](https://github.com/bounswe/bounswe2024group2/wiki/12th-Meeting,02.05.2024)
+* [13th Meeting,09.05.2024](https://github.com/bounswe/bounswe2024group2/wiki/13th-Meeting,09.05.2024)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
