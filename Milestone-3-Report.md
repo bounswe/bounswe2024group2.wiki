@@ -321,7 +321,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
   - Attached the post page with authorization ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
   - Updated the main page to have films with posters and an upgraded search bar 
 <img width="1512" alt="image" src="https://github.com/bounswe/bounswe2024group2/assets/98092648/96bf323f-9aad-41ff-9b67-bef83b979d07">
-
+  - [Wikidoc] (https://github.com/bounswe/bounswe2024group2/wiki/Yasin-Ba%C5%9Ftu%C4%9F)
 - **Challenges**: 
   - First-time frontend development
   - Having no time for updating create post page to return failure when it fails, 
