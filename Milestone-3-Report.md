@@ -617,6 +617,9 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
     2. Added edit profile page, also made user's posts visible in profile page [(commit)](https://github.com/bounswe/bounswe2024group2/commit/e5f22870d33bf37d94d49a266118c7621b8863b0).
     
     - #### [Wiki Documentation of Personal Contributions](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal#-contributions)
+    
+- ### Third-Party APIs and Implemented Functions
+Since I have worked on the mobile development, I have slightly contributed to that part. Communicating with the backend team, we decided to which responses this functions should return and as the mobile team, we implemented the app accordingly.
 
 - ### Challenges and Solutions
     
