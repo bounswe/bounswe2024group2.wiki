@@ -118,8 +118,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #8         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #8         | meeting    | 1.5 hours    | completed | --        |
 
 </details>
 
@@ -136,7 +135,11 @@ Spring Break
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #9         | meeting    | 2 hours    | completed | --        |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Attended Meeting #10         | meeting    | 1.5 hours    | completed | --        |
+| Add Meeting Notes #10         | meeting    | 1 hours    | completed | [#104](https://github.com/bounswe/bounswe2024group2/issues/104)        |
+| Create class diagram          | design    | 1 hours    | completed | [#107](https://github.com/bounswe/bounswe2024group2/issues/107)        |
+| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#111](https://github.com/bounswe/bounswe2024group2/issues/111)        |
+| Create Droplet on Digital Ocean         | devops    | 1 hours    | completed | [#115](https://github.com/bounswe/bounswe2024group2/issues/115)        |
 
 </details>
 
