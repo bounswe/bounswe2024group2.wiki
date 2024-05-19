@@ -848,7 +848,7 @@ class TestGetFilmInfo(TestCase):
 
 ```
 
-
+### [Personal Page](https://github.com/bounswe/bounswe2024group2/wiki/İrem-Nur-Yıldırım-,-About)
 
 ### Challenges and Solutions
 
