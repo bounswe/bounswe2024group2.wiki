@@ -606,19 +606,24 @@ I have set up the DigitalOcean droplets and deployed the services to the droplet
     - #### Batching Sparql Queries
     Sending multiple sparql queries carelessly can cause rate limiting issues. To prevent it, I realized one should crefully engineer the queries to minimize the number of requests. For example in the case of getting a film details with cast members we were getting their id from one request and then sending for each of them to get their name to display them on the film details page under cast members section. Sending those queries for each cast member overwhemled the Wikidata API, making it throw 429 errors. Later on I have figured out, it is possible to batch those into a single query by using a subquery and also returning a name list in another column. 
 
-
-
-
-
-
 ### Mahmut Buğra Mert
-- **Contributions**: 
-  - Sequence diagrams creation, frontend development, project plan update, meeting notes, and demo presentation.
-  - Created post page ([commit](https://github.com/bounswe/bounswe2024group2/commit/58a3516)).
-  - Added profile page ([commit](https://github.com/bounswe/bounswe2024group2/commit/c927967)).
-  - Merged branches and reviewed frontend features ([commit](https://github.com/bounswe/bounswe2024group2/commit/5d43c2e)).
-- **Challenges**: 
-  - Getting used to React environment and connecting frontend with backend.
+- **Most Important Issues**:
+  - [Sequence Diagrams Creation](https://github.com/bounswe/bounswe2024group2/issues/106)
+  - [Add Profile Page](https://github.com/bounswe/bounswe2024group2/issues/169)
+  - [Add Posts Page](https://github.com/bounswe/bounswe2024group2/issues/218)
+
+- **Most Important Pull Requests**:
+  - [Add Posts Page](https://github.com/bounswe/bounswe2024group2/pull/211)
+  - [Add Forgot Password](https://github.com/bounswe/bounswe2024group2/pull/120)
+  - [Add Profile Page and E-mail Verification](https://github.com/bounswe/bounswe2024group2/pull/201)
+
+- [**Personal Wiki Page**](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert)
+
+- **API**
+  - I worked on the frontend development. So I have made a small contribution to APIs. I communicated with backend team to chose which responses the functions should return, and as the frontend team, we created the app according to the that decisions.
+- **Challanges Faced an their Solutions**
+  - I struggled a lot while linking frontend with backend. Swagger was not working with eduroam and I was forgetting this. So, most of the time my endpoint requests was not working. I was trying to debug the code until I realize I am connected to the eduroam. This situation most of the time demoralized me and slowed my progress.
+  - I think React is hard to learn for in a short time interval. Also, there were no person with former React experience in our frontend team. Therefore, understanding functuonality was hard most of the time. Especially, handling requests. I used online tools and asked for my teammates help for solution. 
 
 ### Furkan Şenkal
 - ### Introduction
