@@ -78,6 +78,7 @@ Descriptions and screenshots of the basic functionalities of our app are accessa
 
 ### Frontend
 - **Create Post**: Couldn't figured out authorization, we were just using the wrong token.
+- **Link to Backend**: Eduroam was blocking the swagger. So, sometimes we thought our previous work is not working. It slowed down our progress.
 
 ### Mobile
 - **Third-Party Library Compatibility**: Ensuring stability and compatibility with the latest React Native versions was challenging.
