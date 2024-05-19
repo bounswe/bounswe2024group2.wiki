@@ -17,6 +17,7 @@ We are developing a platform which you can rate movies and post your thoughts ab
 ## 📝 Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report)
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report)
+* [Milestone 3 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-3-Report)
 
 ## 📊 Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
