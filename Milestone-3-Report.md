@@ -694,7 +694,7 @@ Although this was not a game changer, I solved here some problems related to the
 
 ### Third-Party APIs and Implemented Functions
 
-- **OMDB API CALL FOR POSTER AND RATING**: 
+- [**OMDB API CALL FOR POSTER AND RATING**](https://github.com/bounswe/bounswe2024group2/tree/main/backend/project/app/scripts): 
 ```python
 import requests
 import os,dotenv 
