@@ -151,13 +151,13 @@ Spring Break
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 | Attended Meeting #11         | meeting    | 2 hours    | completed | --        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#116](https://github.com/bounswe/bounswe2024group2/issues/116)        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#117](https://github.com/bounswe/bounswe2024group2/issues/117)        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#124](https://github.com/bounswe/bounswe2024group2/issues/124)        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#130](https://github.com/bounswe/bounswe2024group2/issues/130)        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#131](https://github.com/bounswe/bounswe2024group2/issues/131)        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#132](https://github.com/bounswe/bounswe2024group2/issues/132)        |
-| Deploy sample app on Digital Ocean | devops    | 1 hours    | completed | [#133](https://github.com/bounswe/bounswe2024group2/issues/133)        |
+| Write docker compose file for backend and db | devops    | 3 hours    | completed | [#116](https://github.com/bounswe/bounswe2024group2/issues/116)        |
+| Create Wikidata Query Endpoint | devops    | 3 hours    | completed | [#117](https://github.com/bounswe/bounswe2024group2/issues/117)        |
+| Implement Film Searching With Sparql  | backend    | 3 hours    | completed | [#124](https://github.com/bounswe/bounswe2024group2/issues/124)        |
+| Add Recently Released Films Sparql Endpoint | backend    | 3 hours    | completed | [#130](https://github.com/bounswe/bounswe2024group2/issues/130)        |
+| Add Film Details Sparql Endpoint | backend    | 2 hours    | completed | [#131](https://github.com/bounswe/bounswe2024group2/issues/131)        |
+| Deploy web Application | devops    | 1 hours    | completed | [#132](https://github.com/bounswe/bounswe2024group2/issues/132)        |
+| Update Readme for Quickstart | wiki    | 1 hours    | completed | [#133](https://github.com/bounswe/bounswe2024group2/issues/133)        |
 | Add Container Settings For Web | devops    | 1 hours    | completed | [#135](https://github.com/bounswe/bounswe2024group2/issues/135)        |
 </details>
 
