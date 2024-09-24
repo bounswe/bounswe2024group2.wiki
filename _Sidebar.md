@@ -76,3 +76,6 @@
 * [Meeting Minutes Template](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-Minutes-Template)
 
 </details>
+
+## 📋 Lab Reports
+* [Lab Report #1,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%231)
