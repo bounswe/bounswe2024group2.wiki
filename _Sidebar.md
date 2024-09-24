@@ -77,5 +77,7 @@
 
 </details>
 
+## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan/012e7fc7bfa97bfe5b9bfdd23bf8733f4a238694)
+
 ## 📋 Lab Reports
 * [Lab Report #1,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%231)
