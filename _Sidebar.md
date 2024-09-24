@@ -1,4 +1,6 @@
-# CMPE352 Group 2
+<details>
+<summary>CMPE352 Archive</summary>
+
 ## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)
 ## 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
 
@@ -72,3 +74,5 @@
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
 * [Research Template](https://github.com/bounswe/bounswe2024group2/wiki/Research-Template)
 * [Meeting Minutes Template](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-Minutes-Template)
+
+</details>
