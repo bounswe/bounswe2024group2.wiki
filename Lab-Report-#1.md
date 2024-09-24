@@ -1,5 +1,4 @@
-# Lab Report #1 (24.09.2024)
-
+- **Date:** 24.09.2024
 - **Duration:** 2 hours 
 - **Meeting Place/Platform:** BM B4(?) 
 - **Report taken by:** Mahmut Buğra Mert
