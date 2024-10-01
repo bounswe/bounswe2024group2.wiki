@@ -35,7 +35,7 @@
 *	Following markets, currencies, coins etc.
 *	Badges for users which will unlock extra features like being able to draw lines on charts or prioritizing posts from such users on feed
 
-###	Talked about user badges which is defined above
+### 	Talked about user badges which is defined above
 *	About the age of account
 *	Like counts
 *	Follower counts
