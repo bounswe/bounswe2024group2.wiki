@@ -5,13 +5,13 @@
 *  ⁠*Author of the wiki page:* Kamil Deniz Coşkuner
 ## Attendees
 
-* ⁠ [x] Rukiye Aslan
-*  ⁠[x] Halil İbrahim Kasapoğlu
-*  ⁠[x] Mahmut Buğra Mert
-*  ⁠[ ] Muhammed Erkam Gökçepınar
-*  ⁠[x] Kamil Deniz Coşkuner
-*  ⁠[x] Furkan Şenkal
-*  ⁠[x] Cem Güngör
+- [x] **Rukiye Aslan**
+- [x] **Halil İbrahim Kasapoğlu**
+- [x] **Mahmut Buğra Mert**
+- [ ] **Muhammed Erkam Gökçepınar**
+- [x] **Kamil Deniz Coşkuner**
+- [x] **Furkan Şenkal**
+- [x] **Cem Güngör**
 
 ## Work Done
 
