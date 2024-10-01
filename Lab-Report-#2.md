@@ -15,9 +15,9 @@
 
 ## Work Done
 
-### ⁠Discussed about specifying the domain.
-### Talked about community specific features of the forum
-### ⁠Discussed the machine searchable fields and properties of the forum posts which are:
+#### 1. ⁠Discussed about specifying the domain.
+#### 2. Talked about community specific features of the forum
+#### 3. ⁠Discussed the machine searchable fields and properties of the forum posts which are:
 *	Market, can be crypto, currency, stocks etc.
 *	List of coins, stocks, currencies for the selected market
 *	Content specification, can be text, graph, picture or  combination
@@ -27,7 +27,7 @@
 *	If the post is active both changed by user or by a business rule, last interaction date
 
 	
-###	Wrote domain specific features for users, which will increase the connection with the community:
+#### 4. Wrote domain specific features for users, which will increase the connection with the community:
 *	Adding graphs to post
 *	Comparing graphs in posts
 *	Checking graphs from detailed pages for markets
@@ -35,13 +35,13 @@
 *	Following markets, currencies, coins etc.
 *	Badges for users which will unlock extra features like being able to draw lines on charts or prioritizing posts from such users on feed
 
-### 	Talked about user badges which is defined above
+#### 5. Talked about user badges which is defined above
 *	About the age of account
 *	Like counts
 *	Follower counts
 *	Also specific features for users with some badges, drawing lines or prioritizing 
 
-###	Better financial market experience and some features, some are mentioned above:
+#### 6. Better financial market experience and some features, some are mentioned above:
 *	Compare graphs
 *	Posting content with graphical representations and drawing on them
 *	Portfolio following
