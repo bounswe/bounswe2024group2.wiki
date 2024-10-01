@@ -1,3 +1,16 @@
+## 🗂️ About Project
+We are developing a platform which you can create interactive forums about financial markets. Additional features are in progress.
+* 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan/012e7fc7bfa97bfe5b9bfdd23bf8733f4a238694)
+
+## 📋 Lab Reports
+* [Lab Report #1,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%231)
+* [Lab Report #2,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%232)
+
+## 📆 Meeting Notes
+* [1st Meeting,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024)
+
+<details>
+<summary>CMPE352 Archive</summary>
 
 <img width="1440" alt="Icon (1)" src="https://github.com/bounswe/bounswe2024group2/assets/36034222/65273fe2-1746-4751-9cce-e46750b38361">
 
@@ -75,3 +88,4 @@ We are developing a platform which you can rate movies and post your thoughts ab
 * [Introduce Yourself Template](https://github.com/bounswe/bounswe2024group2/wiki/Introduce-Yourself-Template)
 * [Research Template](https://github.com/bounswe/bounswe2024group2/wiki/Research-Template)
 * [Meeting Minutes Template](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-Minutes-Template)
+</details>
