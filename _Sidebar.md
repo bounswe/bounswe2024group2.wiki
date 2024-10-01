@@ -5,7 +5,8 @@
 * [Lab Report #2,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%232)
 
 ## 📆 Meeting Notes
-* [1st Meeting,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024) 
+* [1st Meeting,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024)
+* [2nd Meeting,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024)
 
 ## 👥 Team
 * Halil İbrahim Kasapoğlu
