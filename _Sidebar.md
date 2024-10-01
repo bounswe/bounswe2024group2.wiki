@@ -7,6 +7,19 @@
 ## 📆 Meeting Notes
 * [1st Meeting,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024) 
 
+## 👥 Team
+* Halil İbrahim Kasapoğlu
+* Rukiye Aslan
+* Kamil Deniz Coşkuner
+* [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE452)
+* Furkan Şenkal
+* Muhammed Erkam Gökcepınar
+* Cem Güngör
+* ~~İrem Nur Yıldırım~~
+* ~~Osman Yasin Baştuğ~~
+* ~~Okay Demir~~
+* ~~Sait Hızlı~~
+
 <details>
 <summary>CMPE352 Archive</summary>
 
