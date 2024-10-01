@@ -12,6 +12,7 @@
 - [x] **Mahmut Buğra Mert**
 - [x] **Muhammed Erkam Gökçepınar**
 - [x] **Kamil Deniz Coşkuner**
+- [ ] **Furkan Şenkal**
 
 ## Agenda
 
