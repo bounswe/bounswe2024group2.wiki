@@ -12,7 +12,7 @@
 * Halil İbrahim Kasapoğlu
 * Rukiye Aslan
 * Kamil Deniz Coşkuner
-* [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE452)
+* [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE451)
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal-CmpE451)
 * Muhammed Erkam Gökcepınar
 * Cem Güngör
