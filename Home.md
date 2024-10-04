@@ -13,7 +13,7 @@ We are developing a platform which you can create interactive forums about finan
 ## 👥 Team
 * Halil İbrahim Kasapoğlu
 * Rukiye Aslan
-* Kamil Deniz Coşkuner
+* [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner-CMPE451)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE451)
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal-CmpE451)
 * Muhammed Erkam Gökcepınar
