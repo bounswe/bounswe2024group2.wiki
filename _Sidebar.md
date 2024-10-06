@@ -66,7 +66,7 @@
 ## 📊 Diagrams
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)
-* [Use Case Diagrams](https://github.com/bounswe/bounswe2024group2/blob/main/diagrams/USE_CASE_PDF_3004.pdf)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2024group2/blob/archive-352/diagrams/USE_CASE_PDF_3004.pdf)
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
