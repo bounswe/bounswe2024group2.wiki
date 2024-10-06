@@ -29,13 +29,13 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 <details>
 <summary>Week 1</summary>
 
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #1         | meeting    | 1 hour    | completed | --        |
-| Document Communication Plan | planning & wiki    | 30 min   | completed | [#1](https://github.com/bounswe/bounswe2024group2/issues/1)          |
-| Implement Wiki Sidebar      | wiki       | 30 min    | completed | [#2](https://github.com/bounswe/bounswe2024group2/issues/2)        |
-| Introduced Myself           | wiki       | 1 hour    | completed | [#3](https://github.com/bounswe/bounswe2024group2/issues/3)      |
-| Document Godot Repository   | research & wiki        | 1 hour    | completed | [#9](https://github.com/bounswe/bounswe2024group2/issues/9)        |
+| Task                                        | Subject       | Duration | Result    | Related Issue                                                 |
+| ------------------------------------------- | ------------- | -------- | --------- | ------------------------------------------------------------ |
+| Attended Lab Meeting #1                     | meeting       | 2 hours  | completed | --                                                           |
+| Created personal page of CMPE 451           | wiki          | 1 hour   | completed | [#232](https://github.com/bounswe/bounswe2024group2/issues/232) |
+| Archived CMPE 352 content                   | archiving     | 30 min   | completed | [#221](https://github.com/bounswe/bounswe2024group2/issues/221) |
+| Reviewed personal page of Muhammed Erkam Gökcepınar | review | 30 min   | completed | [#233](https://github.com/bounswe/bounswe2024group2/issues/233) |
+| Reviewed personal page of Mahmut Bugra Mert | review        | 30 min   | completed | [#228](https://github.com/bounswe/bounswe2024group2/issues/228#issuecomment-2391741355) |
 
 </details>
 
