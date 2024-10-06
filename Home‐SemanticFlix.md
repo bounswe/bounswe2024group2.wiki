@@ -1,4 +1,3 @@
-<summary>CMPE352 Archive</summary>
 
 <img width="1440" alt="Icon (1)" src="https://github.com/bounswe/bounswe2024group2/assets/36034222/65273fe2-1746-4751-9cce-e46750b38361">
 
