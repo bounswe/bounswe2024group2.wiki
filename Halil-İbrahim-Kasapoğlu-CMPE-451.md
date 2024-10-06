@@ -43,15 +43,16 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 <details>
 <summary>Week 2</summary>
 
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-| Attended Meeting #2         | meeting    | 1 hour 30 min    | completed | --        |
-| Take meeting #2 notes |documentation    | 1 hour 30 min   | completed | -- |
-| Update Communication Plan | planning & wiki    | 30 min   | completed | [#1](https://github.com/bounswe/bounswe2024group2/issues/1) |          
-| Create Issue Template For Repo   | planning| 3 hours | completed | [#26](https://github.com/bounswe/bounswe2024group2/issues/26)|
-| Study Git      | research       | 3 hours    | completed | [#31](https://github.com/bounswe/bounswe2024group2/issues/31)        |
-| Study YAML      | research       | 1 hour    | completed | [#36](https://github.com/bounswe/bounswe2024group2/issues/36)        |
-| Document YAML Issue Template Configuration     | research & wiki  | 1 hour    | completed | [#39](https://github.com/bounswe/bounswe2024group2/issues/39)        |
+| Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
+| --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ |
+| Attended Lab Meeting #1                       | meeting       | 2 hours   | completed  | --                                                           |
+| Attended General Meeting #1                   | meeting       | 1 hour    | completed  | --                                                           |
+| Create the First Draft of the Requirements - Glossary documentation | wiki          | 2 hours   | completed  | [#238](https://github.com/bounswe/bounswe2024group2/issues/238) |
+| Research W3C Standards                        | research      | 3 hours   | in progress| [#237](https://github.com/bounswe/bounswe2024group2/issues/237) |
+| Add Meeting Notes 1                           | documentation  | 1 hour    | in review  | [#236]                                                         |
+
+** REVIEWED ISSUES HERE **
+
 
 </details>
 
