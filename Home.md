@@ -20,7 +20,7 @@ We are developing a platform which you can create interactive forums about finan
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner-CMPE451)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE451)
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal-CmpE451)
-* Muhammed Erkam Gökcepınar
+* [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar-Cmpe451)
 * Cem Güngör
 * Oğuz Pançuk
 * ~~Orkun Mahir Kılıç~~
