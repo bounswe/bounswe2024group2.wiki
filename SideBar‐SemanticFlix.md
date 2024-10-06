@@ -1,4 +1,3 @@
-<summary>CMPE352 Archive</summary>
 
 ## 💬 [Communication Plan](https://github.com/bounswe/bounswe2024group2/wiki/%F0%9F%92%AC-Communication-Plan)
 ## 📊 [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix)
