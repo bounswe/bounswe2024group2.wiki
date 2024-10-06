@@ -7,8 +7,12 @@ We are developing a platform which you can create interactive forums about finan
 * [Lab Report #2,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%232)
 
 ## 📆 Meeting Notes
-* [1st Meeting,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024)
-* [2nd Meeting,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024)
+### 🧪 Lab Meetings
+* [1st Meeting, 24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024)
+* [2nd Meeting, 01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024)
+
+### 🗓️ General Meetings
+* [1st Meeting, 03.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
