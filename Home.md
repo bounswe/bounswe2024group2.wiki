@@ -11,7 +11,7 @@ We are developing a platform which you can create interactive forums about finan
 * [2nd Meeting,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024)
 
 ## 👥 Team
-* Halil İbrahim Kasapoğlu
+* [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
 * Rukiye Aslan
 * [Kamil Deniz Coşkuner](https://github.com/bounswe/bounswe2024group2/wiki/Kamil-Deniz-Co%C5%9Fkuner-CMPE451)
 * [Mahmut Buğra Mert](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE451)
