@@ -1,12 +1,14 @@
 ## 👋 About Me
 
-Hello! I am Muhammed Erkam Gökcepınar and 3rd year Computer Engineering student at Bogazici University. 
+Hello! I am Muhammed Erkam Gökcepınar and senior Computer Engineering student at Bogazici University. 
 
 ## 🔑 Skills
 
 * Python
 * C/C++
 * Java
+* Javascript
+* React/React Native
 
 ## 📫 Contact Information
 
