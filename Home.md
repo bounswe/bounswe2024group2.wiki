@@ -22,10 +22,8 @@ We are developing a platform which you can create interactive forums about finan
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal-CmpE451)
 * Muhammed Erkam Gökcepınar
 * Cem Güngör
-* ~~İrem Nur Yıldırım~~
-* ~~Osman Yasin Baştuğ~~
-* ~~Okay Demir~~
-* ~~Sait Hızlı~~
+* Oğuz Pançuk
+* ~~Orkun Mahir Kılıç~~
 
 <details>
 <summary>CMPE352 Archive</summary>
