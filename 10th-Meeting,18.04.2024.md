@@ -1,51 +1,61 @@
-# Meeting Minutes: Meeting #10 (18.04.2024)
+# Meeting Minutes: Meeting #1 (03.10.2024)
 
-- **Duration:** 1.5 hours
+- **Duration:** 2 hours
 - **Meeting Place/Platform:** Discord  
-- **Minutes taken by:** İrem Nur Yıldırım
+- **Minutes taken by:** Halil İbrahim Kasapoğlu
 - **Author of the wiki page:** Halil İbrahim Kasapoğlu
 
 ## Attendees
 
 - [x] **Rukiye Aslan**
-- [x] **İrem Nur Yıldırım**
+- [x] **Cem Güngör**
 - [x] **Halil İbrahim Kasapoğlu**
 - [x] **Mahmut Buğra Mert**
-- [x] **Yasin Baştuğ**
-- [x] **Muhammed Erkam Gökcepınar**
+- [x] **Muhammed Erkam Gökçepınar**
 - [x] **Kamil Deniz Coşkuner**
 - [x] **Furkan Şenkal**
+- [x] **Oğuz Pançuk** 
 
 ## Pre-Meeting
-* Searched for all types of diagrams to determine the precedence relation of them 
+* Review the timeline and deliverables for Customer Milestone 1.
 
 ## Agenda
-1. Diagram task partitioning
-2. Organization for implementation team groups
-3. Precedence discussion on design diagrams
-4. Diagram creation tool selection
+
+- Review of Current Wiki Status (Identify any gaps)
+- Discussion on Personal Wiki Pages
+- Planning for Customer Milestone 1
+- Defining Research Topics Needed
+
+
 
 ## Action Items
 
-- [ ] **Create Class Diagrams** (assignee: Erkam, Halil)
-- [ ] **Create Use Case Diagrams** (assignee: Irem, Furkan, Kamil)
-- [ ] **Create Sequence Diagrams** (assignee: Rukiye, Bugra, Yasin)
+| Action Item                                                                                     | Assignee(s)       | Issue Link   | Reviewer(s)  |
+|-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
+| Open issues for missing personal pages                                                          | Everyone          | [#issue-link](#) | Reviewer needed |
+| Research W3C standards (Annotation, Activity Stream 2.0)                                       | Everyone          | [#issue-link](#) | Reviewer needed |
+| Create W3C research page                                                                        | Kamil             | [#issue-link](#) | Reviewer needed |
+| Draft RAM page                                                                                  | Furkan            | [#issue-link](#) | Reviewer needed |
+| Draft project plan page                                                                          | Bugra             | [#issue-link](#) | Reviewer needed |
+| Prepare elicitation questions                                                                    | Oguz              | [#issue-link](#) | Reviewer needed |
+| Compile Requirements Glossary                                                                    | Halil             | [#issue-link](#) | Reviewer needed |
+| Define User Requirements                                                                         | Bugra             | [#issue-link](#) | Reviewer needed |
+| Define System Requirements                                                                       | Erkam             | [#issue-link](#) | Reviewer needed |
+| Define Non-functional Requirements                                                               | Rukiye            | [#issue-link](#) | Reviewer needed |
+| Develop user scenarios                                                                           | Furkan, Cem       | [#issue-link](#) | Reviewer needed |
+| Research tools for mobile graphics manipulation                                                  | Erkam             | [#issue-link](#) | Reviewer needed |
+| Research tools for web graphics manipulation                                                     | Kamil             | [#issue-link](#) | Reviewer needed |
+| Identify open-source financial data sources and assess access, tools, and rate limits          | Cem               | [#issue-link](#) | Reviewer needed |
+| Add meeting notes                                                                                | Halil             | [#issue-link](#) | Reviewer needed |
+
+
 
 ## Decisions made 
 
-### Design
-* Mermaid will be the platform we will use for diagrams 
-* For the use case diagram it should be noted not to implement it as a flow chart
-
-### Implementation
-
-| Team     | Members                               | Additional Tasks      |
-|----------|---------------------------------------|-----------------------|
-| Backend  | rukiye, halil, irem                   | Devops |
-| Frontend | yasin, kamil, buğra                   |                       |
-| Mobile   | furkan, erkam                         |                       |
-
-
-* Django rest framework will be searched by the backend team to decide on the backend framework 
-* React will be used for web development 
-* React Native will be used for mobile 
+- **Elicitation Questions**: 
+  - We will ask if there will be different user types.
+  - Explore whether symbolic badges will suffice for users.
+  - Ask if user types should always have different functionalities.
+  
+- **Additions to Domain**: 
+  - We realized that portfolios can be added to posts.
