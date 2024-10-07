@@ -19,7 +19,7 @@
 ### 📋 Requirements & Elicitation
 * [Requirements](#)
 * [Draft Requirements](#)
-* [Elicitation](#)
+* [Elicitation Questions](#)
 
 ### 📝 Scenarios & Mockups
 * [User Scenarios](#)
@@ -27,12 +27,12 @@
 
 ### 🗂 Plan & Roles
 * [Project Plan](#)
-* [Responsibility Matrix](#)
+* [Responsibility Assignment Matrix](#)
 
 ### 📊 Diagrams
 * [Class Diagram](#)
-* [Use Case](#)
-* [Sequence](#)
+* [Use Case Diagram](#)
+* [Sequence Diagram](#)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
