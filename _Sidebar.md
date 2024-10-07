@@ -22,7 +22,7 @@
 * [Elicitation Questions](#)
 
 ### 📝 Scenarios & Mockups
-* [User Scenarios](#)
+* [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)
 * [Mockups](#)
 
 ### 🗂 Plan & Roles
