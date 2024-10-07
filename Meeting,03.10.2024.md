@@ -42,9 +42,9 @@
 | Define User Requirements                                                                         | Bugra             | [#246](https://github.com/bounswe/bounswe2024group2/issues/246) | Kamil |
 | Define System Requirements                                                                       | Erkam             | [#242](https://github.com/bounswe/bounswe2024group2/issues/242) | Cem |
 | Define Non-functional Requirements                                                               | Rukiye            | [#240](https://github.com/bounswe/bounswe2024group2/issues/240) | Furkan |
-| Develop user scenarios                                                                           | Furkan, Cem       | [#issue-link](#) | Reviewer needed |
+| Develop user scenarios                                                                           | Furkan, Cem       | [#251](https://github.com/bounswe/bounswe2024group2/issues/251) | Erkam |
 | Research tools for mobile graphics manipulation                                                  | Erkam             | [#issue-link](#) | Reviewer needed |
-| Research tools for web graphics manipulation                                                     | Kamil             | [#issue-link](#) | Reviewer needed |
+| Research tools for web graphics manipulation                                                     | Kamil             | [#252](https://github.com/bounswe/bounswe2024group2/issues/252) | Bugra |
 | Identify open-source financial data sources and assess access, tools, and rate limits          | Cem               | [#issue-link](#) | Reviewer needed |
 | Add meeting note 1                                                                                | Halil             | [#236](https://github.com/bounswe/bounswe2024group2/issues/236) | Rukiye |
 
