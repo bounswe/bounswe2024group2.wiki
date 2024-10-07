@@ -32,21 +32,21 @@
 
 | Action Item                                                                                     | Assignee(s)       | Issue Link   | Reviewer(s)  |
 |-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
-| Open issues for missing personal pages                                                          | Everyone          | [#issue-link](#) | Reviewer needed |
-| Research W3C standards (Annotation, Activity Stream 2.0)                                       | Everyone          | [#issue-link](#) | Reviewer needed |
+| Open issues for missing personal pages                                                          | Everyone          | -- | -- |
+| Research W3C standards (Annotation, Activity Stream 2.0)                                       | Everyone          | -- | -- |
 | Create W3C research page                                                                        | Kamil             | [#issue-link](#) | Reviewer needed |
-| Draft RAM page                                                                                  | Furkan            | [#issue-link](#) | Reviewer needed |
-| Draft project plan page                                                                          | Bugra             | [#issue-link](#) | Reviewer needed |
+| Draft RAM page                                                                                  | Furkan            | [#245](https://github.com/bounswe/bounswe2024group2/issues/245) | Halil |
+| Draft project plan page                                                                          | Bugra             | [#247](https://github.com/bounswe/bounswe2024group2/issues/247) | Furkan |
 | Prepare elicitation questions                                                                    | Oguz              | [#issue-link](#) | Reviewer needed |
-| Compile Requirements Glossary                                                                    | Halil             | [#issue-link](#) | Reviewer needed |
-| Define User Requirements                                                                         | Bugra             | [#issue-link](#) | Reviewer needed |
-| Define System Requirements                                                                       | Erkam             | [#issue-link](#) | Reviewer needed |
-| Define Non-functional Requirements                                                               | Rukiye            | [#issue-link](#) | Reviewer needed |
+| Compile Requirements Glossary                                                                    | Halil             | [#238](https://github.com/bounswe/bounswe2024group2/issues/238) | Erkam |
+| Define User Requirements                                                                         | Bugra             | [#246](https://github.com/bounswe/bounswe2024group2/issues/246) | Kamil |
+| Define System Requirements                                                                       | Erkam             | [#242](https://github.com/bounswe/bounswe2024group2/issues/242) | Cem |
+| Define Non-functional Requirements                                                               | Rukiye            | [#240](https://github.com/bounswe/bounswe2024group2/issues/240) | Furkan |
 | Develop user scenarios                                                                           | Furkan, Cem       | [#issue-link](#) | Reviewer needed |
 | Research tools for mobile graphics manipulation                                                  | Erkam             | [#issue-link](#) | Reviewer needed |
 | Research tools for web graphics manipulation                                                     | Kamil             | [#issue-link](#) | Reviewer needed |
 | Identify open-source financial data sources and assess access, tools, and rate limits          | Cem               | [#issue-link](#) | Reviewer needed |
-| Add meeting notes                                                                                | Halil             | [#issue-link](#) | Reviewer needed |
+| Add meeting note 1                                                                                | Halil             | [#236](https://github.com/bounswe/bounswe2024group2/issues/236) | Rukiye |
 
 
 
