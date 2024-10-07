@@ -2,7 +2,13 @@
 <details>
 <summary> </summary>
 
+### Intents
+
+* 
+
 ### Preconditions
+
+* 
 
 ### Following Actions
 
@@ -22,7 +28,13 @@
 <details>
 <summary> </summary>
 
+### Intents
+
+* 
+
 ### Preconditions
+
+* 
 
 ### Following Actions
 
@@ -42,7 +54,13 @@
 <details>
 <summary> </summary>
 
+### Intents
+
+* 
+
 ### Preconditions
+
+* 
 
 ### Following Actions
 
@@ -62,7 +80,13 @@
 <details>
 <summary> </summary>
 
+### Intents
+
+* 
+
 ### Preconditions
+
+* 
 
 ### Following Actions
 
@@ -82,7 +106,13 @@
 <details>
 <summary> </summary>
 
+### Intents
+
+* 
+
 ### Preconditions
+
+* 
 
 ### Following Actions
 
