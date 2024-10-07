@@ -46,15 +46,12 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
 | --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ |
 | Attended Lab Meeting #1                       | meeting       | 2 hours   | completed  | --                                                           |
-| Attended General Meeting #1                   | meeting       | 1 hour    | completed  | --                                                           |
+| Attended General Meeting #1                   | meeting       | 2 hour    | completed  | --                                                           |
+| Take Meeting Notes of General Meeting #1                   | meeting       | 2 hour    | completed  | --                                                           |
 | Create the First Draft of the Requirements - Glossary | wiki          | 2 hours   | completed  | [#238](https://github.com/bounswe/bounswe2024group2/issues/238) |
 | Research W3C Standards                        | research      | 3 hours   | completed | [#237](https://github.com/bounswe/bounswe2024group2/issues/237) |
-| Add Meeting Notes 1                           | documentation  | 1 hour    | completed  | [#236](https://github.com/bounswe/bounswe2024group2/issues/236)                                                         |
+| Add Meeting Notes 1 to Wiki                           | documentation  | 1 hour    | completed  | [#236](https://github.com/bounswe/bounswe2024group2/issues/236)                                                         |
 | Reviewed the First Draft of the RAM Page | review | 30 min | completed | [#245](https://github.com/bounswe/bounswe2024group2/issues/245)
-|
-
-
-** REVIEWED ISSUES HERE **
 
 
 </details>
