@@ -14,7 +14,26 @@
 ### 🗓️ General Meetings
 * [1st Meeting, 03.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)
 
+## 📑 Project Documents
 
+### 📋 Requirements
+* [Requirements](#)
+* [Requirements (Draft)](#)
+
+### 🛠 Elicitation
+* [Elicitation Questions](#)
+
+### 📝 User Scenarios
+* [User Scenarios](#)
+
+### 🗂 Project Management
+* [Project Plan](#)
+* [Responsibility Assignment Matrix](#)
+
+### 🖼 Diagrams
+* [Class Diagram](#)
+* [Use Case Diagram](#)
+* [Sequence Diagram](#)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
