@@ -1,7 +1,11 @@
 ## Scenario 1
 <details>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/59ba0a69-42dc-40bf-9cc7-8f85385c39e7" width="300" height="300">
+</p>
+
 <summary>Tezcan Atik</summary>
- Tezcan Atik who is a 28-year-old graduate of Boğaziçi University, majoring in history and working as a research assistant. He has recently entered the investment world in order to ensure his financial freedom and hedge against inflation. In his free time, he is interested in history and economics and his hobbies include sports and reading books. However, he has never invested in stocks and doesn’t know who to trust. Tezcan Atik has lost money several times by buying stocks based on recommendations he heard from social media and friends. Just when he was about to lose hope, and return back to interest, he heard about our app from a friend. Since our app prevents inexperienced people from posting forum posts with edited market graphs it provides a reliable environment for people who are new to investing. Tezcan Atik now discovered a platform to learn chart analysis accurately without losing money. 
+     Tezcan Atik who is a 28-year-old graduate of Boğaziçi University, majoring in history and working as a research assistant. He has recently entered the investment world in order to ensure his financial freedom and hedge against inflation. In his free time, he is interested in history and economics and his hobbies include sports and reading books. However, he has never invested in stocks and doesn’t know who to trust. Tezcan Atik has lost money several times by buying stocks based on recommendations he heard from social media and friends. Just when he was about to lose hope, and return back to interest, he heard about our app from a friend. Since our app prevents inexperienced people from posting forum posts with edited market graphs it provides a reliable environment for people who are new to investing. Tezcan Atik now discovered a platform to learn chart analysis accurately without losing money. 
 
 ### Intents
 
