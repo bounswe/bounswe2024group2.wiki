@@ -32,7 +32,7 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 | Attended Lab #2       | meeting   | 2h    | completed | --        |
 | Attended Meeting #1       | meeting   | 2h   | completed | --        |
 | Reviewed Meeting Notes of Furkan Şenkal       | review   | 30m  | completed |[230](https://github.com/bounswe/bounswe2024group2/issues/230)|
-| Take Lab Report Notes       | documentation   | 30m  | completed |[225](https://github.com/bounswe/bounswe2024group2/issues/225)|
+| Take Lab Report Notes       | documentation   | 2h  | completed |[225](https://github.com/bounswe/bounswe2024group2/issues/225)|
 | Create Personal Page       | documentation   | 30m  | in progress |[223](https://github.com/bounswe/bounswe2024group2/issues/223)|
 
 </details>
