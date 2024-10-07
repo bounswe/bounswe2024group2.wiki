@@ -32,6 +32,9 @@
 
 ## Scenario 2
 <details>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/8f98ce13-6156-4c5f-8f19-7fbaa5c85a7a" width="300" height="300">
+</p>
 <summary> </summary>
 
 ### Intents
