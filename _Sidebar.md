@@ -27,7 +27,7 @@
 
 ### 🗂 Plan & Roles
 * [Project Plan](#)
-* [Responsibility Assignment Matrix](#)
+* [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451)
 
 ### 📊 Diagrams
 * [Class Diagram](#)
