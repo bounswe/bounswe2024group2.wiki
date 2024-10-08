@@ -3,7 +3,7 @@
 ## 📋 Lab Reports
 * [Lab Report #1,24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%231)
 * [Lab Report #2,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%232)
-
+* [Lab Report #3,08.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%233)
 
 ## 📆 Meeting Notes
 
