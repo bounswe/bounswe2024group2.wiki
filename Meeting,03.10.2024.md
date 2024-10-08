@@ -34,10 +34,10 @@
 |-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
 | Open issues for missing personal pages                                                          | Everyone          | -- | -- |
 | Research W3C standards (Annotation, Activity Stream 2.0)                                       | Everyone          | -- | -- |
-| Create W3C research page                                                                        | Kamil             | [#issue-link](#) | Reviewer needed |
+| Create W3C research page                                                                        | Kamil             | [#259](https://github.com/bounswe/bounswe2024group2/issues/259) | Bugra |
 | Draft RAM page                                                                                  | Furkan            | [#245](https://github.com/bounswe/bounswe2024group2/issues/245) | Halil |
 | Draft project plan page                                                                          | Bugra             | [#247](https://github.com/bounswe/bounswe2024group2/issues/247) | Furkan |
-| Prepare elicitation questions                                                                    | Oguz              | [#issue-link](#) | Reviewer needed |
+| Prepare elicitation questions                                                                    | Oguz              | [#253](https://github.com/bounswe/bounswe2024group2/issues/253) | Halil |
 | Compile Requirements Glossary                                                                    | Halil             | [#238](https://github.com/bounswe/bounswe2024group2/issues/238) | Erkam |
 | Define User Requirements                                                                         | Bugra             | [#246](https://github.com/bounswe/bounswe2024group2/issues/246) | Kamil |
 | Define System Requirements                                                                       | Erkam             | [#242](https://github.com/bounswe/bounswe2024group2/issues/242) | Cem |
@@ -45,7 +45,7 @@
 | Develop user scenarios                                                                           | Furkan, Cem       | [#251](https://github.com/bounswe/bounswe2024group2/issues/251) | Erkam |
 | Research tools for mobile graphics manipulation                                                  | Erkam             | [#241](https://github.com/bounswe/bounswe2024group2/issues/241) | Furkan |
 | Research tools for web graphics manipulation                                                     | Kamil             | [#252](https://github.com/bounswe/bounswe2024group2/issues/252) | Bugra |
-| Identify open-source financial data sources and assess access, tools, and rate limits          | Cem               | [#issue-link](#) | Reviewer needed |
+| Identify open-source financial data sources and assess access, tools, and rate limits          | Cem               | [#254](https://github.com/bounswe/bounswe2024group2/issues/254) | Kamil |
 | Add meeting note 1                                                                                | Halil             | [#236](https://github.com/bounswe/bounswe2024group2/issues/236) | Rukiye |
 
 
