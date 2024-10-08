@@ -22,5 +22,5 @@ We are developing a platform which you can create interactive forums about finan
 * [Furkan Şenkal](https://github.com/bounswe/bounswe2024group2/wiki/Furkan-Şenkal-CmpE451)
 * [Muhammed Erkam Gökcepınar](https://github.com/bounswe/bounswe2024group2/wiki/Muhammed-Erkam-G%C3%B6kcep%C4%B1nar-Cmpe451)
 * [Cem Güngör](https://github.com/bounswe/bounswe2024group2/wiki/Cem-Güngör-Cmpe451)
-* Oğuz Pançuk
+* [Oğuz Pançuk](https://github.com/bounswe/bounswe2024group2/wiki/Rafet-Oğuz-Pançuk-CMPE451)
 * ~~Orkun Mahir Kılıç~~
