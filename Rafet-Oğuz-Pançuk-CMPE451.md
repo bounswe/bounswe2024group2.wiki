@@ -29,7 +29,7 @@ Hello! I am Rafet Oğuz Pançuk, a senior Computer Engineering student at Bogazi
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #1       | meeting   | 2h   | completed | --        |
 | Create Personal Page       | documentation   | 30m  | waiting for review |[249](https://github.com/bounswe/bounswe2024group2/issues/249)|
-| Prepare the Elicitation Questions | documentation   | 3h  | in progress |[253](https://github.com/bounswe/bounswe2024group2/issues/253)|
+| Prepare the Elicitation Questions | documentation   | 3h  | waiting for review |[253](https://github.com/bounswe/bounswe2024group2/issues/253)|
 
 </details>
 
