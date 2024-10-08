@@ -3,7 +3,7 @@
 - **Duration:** 2 hours 
 - **Meeting Place/Platform:** Classroom  
 - **Minutes taken by:** Muhammed Erkam Gökcepınar
-- **Author of the wiki page:** Furkan Şenkal
+- **Author of the wiki page:** Muhammed Erkam Gökcepınar
 
 ## Attendees
 - [x] **Rukiye Aslan**
