@@ -19,7 +19,7 @@
 ### 📋 Requirements & Elicitation
 * [Requirements](#)
 * [Draft Requirements](#)
-* [Elicitation Questions](#)
+* [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions-(CMPE451))
 
 ### 📝 Scenarios & Mockups
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)
