@@ -17,7 +17,7 @@
 ## 📑 Project Documents
 
 ### 📋 Requirements & Elicitation
-* [Requirements](#)
+* [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 * [Draft Requirements](#)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions-(CMPE451))
 
