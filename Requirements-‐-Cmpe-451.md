@@ -69,10 +69,9 @@
 #### 1.1.3 Profile Preferences
 * 1.1.3.1 Users shall be able to view profile information.
 * 1.1.3.2 Users shall be able to update her/his profile information.
-* 1.1.3.3 Users shall be able to view films watched by him/her.
-* 1.1.3.4 Users should be able to add/remove a profile photo.
-* 1.1.3.5 Users should be able to change their username.
-* 1.1.3.6 Users should be able to have a badge.
+* 1.1.3.3 Users should be able to add/remove a profile photo.
+* 1.1.3.4 Users should be able to change their username.
+* 1.1.3.5 Users should be able to have a badge.
 
 
 ### 1.2 System Requirements
