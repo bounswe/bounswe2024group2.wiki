@@ -64,23 +64,32 @@ Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the
 
 ## Scenario 3
 <details>
-<summary> </summary>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/d8b19482-6dfe-4885-9a50-fc15a53d02fe" width="300" height="300">
+</p>
+
+<summary> Hakkı İşbilir</summary>
+
+Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He is married and has two children. He is interested in archery and camping and often goes camping on weekends with his wife. Since he uses both mathematics and analytical thinking skills frequently in his life, he invests using pair trading, a method of trading related stocks by selling one while buying the other. He is very skilled at this method and manages investments for himself, his wife, and his parents. However, ever since he was promoted, his work has started to take up more of his time. That’s why Hakkı began looking for an app with a comparative chart feature for posts. While browsing through different apps, he came across ours and realized he could search for posts with comparative charts. He then selects the stock he wants and reads the chart comparison posts about it. Impressed by the app's usability, he becomes a member and creates his own feed by following people who frequently share chart comparisons.
 
 ### Intents
 
-* 
+
+* seeing comparisons about stocks
+* Viewing expert's comments on finance
+* Having knowledge about the analysis of stock graphs
 
 ### Preconditions
 
-* 
+* Not a member
 
 ### Following Actions
 
-* 
-* 
-* 
-* 
-* 
+* User enters the application
+* Goes to the markets page to see the status and reviews of the market he/she is interested in.
+* Filters to see only the posts that include graphical comparison about the market he is looking for.
+* Signs up to follow the users whose posts he like
+* Now he has a specialized feed that includes mostly his followed accounts 
 
 ### Related requirements 
 
