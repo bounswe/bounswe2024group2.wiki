@@ -111,7 +111,7 @@
 * 2.1.6. The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
 
 ### **2.2 Supported Languages**
-* 2.1.1 Application shall be available in English Language
+* 2.2.1 Application shall be available in English Language
 
 ### **2.3 Security**
 * 2.3.1 User authorization credentials shall be encrypted using industry-standard encryption algorithms (e.g., AES-256) to ensure the confidentiality of user data.
