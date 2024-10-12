@@ -22,7 +22,8 @@
 ## Agenda
 
 - Review and update the requirements
-- Plan and distribute the diagram and mock up tasks
+- Plan and distribute the preparation of class, sequence and usemcase diagrams.
+- Plan and distribute the preparation of mobile and web mock ups.
 
 
 ## Action Items
