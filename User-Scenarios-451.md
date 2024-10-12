@@ -75,7 +75,7 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 ### Intents
 
 
-* seeing comparisons about stocks
+* Seeing comparisons about stocks
 * Viewing expert's comments on finance
 * Having knowledge about the analysis of stock graphs
 
