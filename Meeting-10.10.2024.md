@@ -29,7 +29,12 @@
 
 | Action Item                                                                                     | Assignee(s)       | Issue Link   | Reviewer(s)  |
 |-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
-|       | Everyone          | -- | -- |
+|Create Class Diagrams| Erkam and Halil         | -- | -- |
+|Create Sequence Diagrams| Rukiye and Buğra          | -- | -- |
+|Create Use Case Diagrams| Furkan and Cem          | -- | -- |
+|Create Mobile Mock Ups| Oğuz         | -- | -- |
+|Create Web Mock Ups| Kamil         | -- | -- |
+
 
 
 
