@@ -15,6 +15,8 @@ We are developing a platform which you can create interactive forums about finan
 
 ### 🗓️ General Meetings
 * [1st Meeting, 03.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)
+* [2nd Meeting, 10.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-10.10.2024)
+
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
