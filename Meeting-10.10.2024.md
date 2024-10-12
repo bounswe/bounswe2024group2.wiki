@@ -1,0 +1,45 @@
+# Meeting Minutes: Meeting #2 (10.10.2024)
+
+- **Duration:** 2 hours
+- **Meeting Place/Platform:** Jitsu  
+- **Minutes taken by:** Rafet Oğuz Pançuk
+- **Author of the wiki page:** Rafet Oğuz Pançuk
+
+## Attendees
+
+- [x] **Rukiye Aslan**
+- [ ] **Cem Güngör**
+- [x] **Halil İbrahim Kasapoğlu**
+- [x] **Mahmut Buğra Mert**
+- [x] **Muhammed Erkam Gökçepınar**
+- [x] **Kamil Deniz Coşkuner**
+- [x] **Furkan Şenkal**
+- [x] **Oğuz Pançuk** 
+
+## Pre-Meeting
+* Review and update the requirements.
+
+## Agenda
+
+- Review and update the requirements
+- Plan and distribute the diagram and mock up tasks
+
+
+## Action Items
+
+| Action Item                                                                                     | Assignee(s)       | Issue Link   | Reviewer(s)  |
+|-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
+|       | Everyone          | -- | -- |
+
+
+
+## Decisions made 
+
+- **Distribution of the diagrams**: 
+  - Class Diagrams: Erkam and Halil
+  - Sequence Diagrams: Rukiye and Buğra
+  - Use Case Diagram: Furkan and Cem
+  
+- **Distribution of mock ups**: 
+  - Mobile: Oğuz
+  - Web: Kamil
