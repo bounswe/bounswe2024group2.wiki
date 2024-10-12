@@ -1,7 +1,7 @@
 # Meeting Minutes: Meeting #2 (10.10.2024)
 
 - **Duration:** 2 hours
-- **Meeting Place/Platform:** Jitsu  
+- **Meeting Place/Platform:** Jitsi  
 - **Minutes taken by:** Rafet Oğuz Pançuk
 - **Author of the wiki page:** Rafet Oğuz Pançuk
 
