@@ -85,7 +85,7 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 
 ### Following Actions
 
-* User enters the application
+* User downloads and enters the application
 * Goes to the markets page to see the status and reviews of the market he/she is interested in.
 * Filters to see only the posts that include graphical comparison about the market he is looking for.
 * Signs up to follow the users whose posts he like
@@ -99,23 +99,30 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 
 ## Scenario 4
 <details>
-<summary> </summary>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/5f5f38df-d8ca-4c25-ad57-d210d4ab7518" width="300" height="300">
+</p>
+<summary> Bahar Sonmevsim </summary>
+
+Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a large retail company and lives alone in a modern apartment in Istanbul. Her job requires her to stay up-to-date with market trends, financial shifts and consumer behavior, which she incorporates into her marketing strategies. In her early thirties, Bahar enjoys her independence and has a stable career focused on self-development, career growth and exploring new experiences. Her hobbies include reading non-fiction books, following financial markets, attending yoga classes, and discovering new restaurants. Financial independence and knowledge are core beliefs for Bahar, who values self-care and personal development. One of her biggest challenges is finding accurate, reliable and up-to-date financial news that fits her busy schedule. Living in Istanbul, a fast-paced urban environment, she has access to a variety of news sources but often doesn't have time to read through them. Bahar is looking for a tool that compiles the most relevant financial information without overwhelming her, and she also wants access to comments on news articles by other users to gain different perspectives. She hears about our app from a colleague and downloads it, mostly to keep up with the news, but occasionally to read commentary on how the stocks she invests in are doing. Uses our app efficiently by scrolling through the News page for a short time a day and scanning the posts related to the news and the stocks she bought. 
 
 ### Intents
 
-* 
+* Staying ahead of market trends and maintain an edge in her marketing job.
+* Staying informed about the financial markets, economic shifts, and global trends relevant to her job and personal investments.
+* Getting diverse insights by finding out what people think about the latest news and the stocks she bought.
 
 ### Preconditions
 
-* 
+* Not a member
 
 ### Following Actions
 
-* 
-* 
-* 
-* 
-* 
+* User downloads and enters the application
+* Goes to the news page to see the latest and hottest news about the financial markets.
+* By clicking on the news that most interests her, she reads the full story and people's posts about it.
+* after analyzing the news, she goes to the page of a stock she has purchased and reads the most popular comments about that stock.
+* She signs up to follow a few users whose posts she like and post her own thoughts on the news, and continue to use the app regularly.
 
 ### Related requirements 
 
