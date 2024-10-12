@@ -32,7 +32,7 @@
 |Create Class Diagrams| Erkam and Halil | -- | -- |
 |Create Sequence Diagrams| Rukiye and Buğra | -- | -- |
 |Create Use Case Diagrams| Furkan and Cem  | -- | -- |
-|Create Mobile Mock Ups| Oğuz | [#277] (https://github.com/bounswe/bounswe2024group2/issues/277) | -- |
+|Create Mobile Mock Ups| Oğuz | [#277](https://github.com/bounswe/bounswe2024group2/issues/277) | -- |
 |Create Web Mock Ups| Kamil | -- | -- |
 
 
