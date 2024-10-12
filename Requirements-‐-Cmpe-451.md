@@ -91,14 +91,14 @@
 #### 1.2.3 News
 * 1.2.3.1 The system shall include news about currencies and stocks.
 
-#### 1.2.3 Posts
-* 1.2.3.1 Posts shall contain thoughts about a currency/stock.
-* 1.2.3.2 Posts should contain a portfolio of the author.
-* 1.2.3.3 Posts should contain a graph of a currency/stock.
-* 1.2.3.4 Each post shall be associated with a single currency/stock in a many-to-one relationship.
+#### 1.2.4 Posts
+* 1.2.4.1 Posts shall contain thoughts about a currency/stock.
+* 1.2.4.2 Posts should contain a portfolio of the author.
+* 1.2.4.3 Posts should contain a graph of a currency/stock.
+* 1.2.4.4 Each post shall be associated with a single currency/stock in a many-to-one relationship.
 
-#### 1.2.4 Badges
-* 1.2.4.1 The system shall include badges which gain new abilities to users.
+#### 1.2.5 Badges
+* 1.2.5.1 The system shall include badges which gain new abilities to users.
 
 
 ## **2 Non Functional Requirements**
