@@ -13,7 +13,7 @@ Hello! I am Muhammed Erkam Gökcepınar and senior Computer Engineering student 
 ## 📫 Contact Information
 
 * [Email](mailto:muhammed.gokcepinar@std.bogazici.edu.tr)
-* [Linkedin](www.linkedin.com/in/muhammed-erkam-gökcepinar-a34266255)
+* [Linkedin](https://www.linkedin.com/in/muhammed-erkam-g%C3%B6kcepinar/)
 * [Github](https://github.com/m-erkam)
 
 ## 🚀 Contributions
