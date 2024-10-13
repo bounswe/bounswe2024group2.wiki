@@ -121,7 +121,7 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 * User downloads and enters the application
 * Goes to the news page to see the latest and hottest news about the financial markets.
 * By clicking on the news that most interests her, she reads the full story and people's posts about it.
-* after analyzing the news, she goes to the page of a stock she has purchased and reads the most popular comments about that stock.
+* After analyzing the news, she goes to the page of a stock she has purchased and reads the most popular comments about that stock.
 * She signs up to follow a few users whose posts she like and post her own thoughts on the news, and continue to use the app regularly.
 
 ### Related requirements 
@@ -132,23 +132,30 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 
 ## Scenario 5
 <details>
-<summary> </summary>
+<p align="left">
+  <img src="https://github.com/user-attachments/assets/ea86c1b0-f325-4d14-8756-91727be572c7" width="300" height="300">
+</p>
+<summary> Roket Atar </summary>
+
+Roket Atar is a 25-year-old Business Administration graduate who is currently working at an FMCG firm. His usual day includes preparing some documents and slides that the management will analyze, and he tries to find the target audience for upcoming campaigns. After a regular workday, he goes to a fitness club and works out daily. Apart from working out, Roket likes painting and has been doing oil paintings ever since he was a child. He wants to share every little bit of information he learns, so he teaches painting on Sundays, usually close to his home. He is also following financial markets to trade stocks. He’s been trading for the last two years, so he can do his analyses himself. But he’s a lifelong learner, so he never stops reading. He’s been using our website for the last two months and commenting on posts about the stocks he has traded in the last couple of days. His comments usually get a lot of likes and attention. One day, he realizes that he finally earned the drawer badge, and from that day on, he’s been sharing his thoughts by drawing on the graphs.
 
 ### Intents
 
-* 
+* Read about others’ comments
+* Share ideas by commenting
+* Draw on charts and share 
 
 ### Preconditions
 
-* 
+* Has an account
+* Has comments that are liked by many
 
 ### Following Actions
 
-* 
-* 
-* 
-* 
-* 
+* Opens the website
+* Logins to his account
+* Read posts and comment on some
+* Share his ideas by drawing on charts
 
 ### Related requirements 
 
