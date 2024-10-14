@@ -1,4 +1,4 @@
-# Meeting Minutes: Meeting #2 (14.10.2024 and 15.10.2024)
+# Meeting Minutes: Meeting #2 (13.10.2024 and 14.10.2024)
 
 - **Duration:** 4 hours
 - **Meeting Place/Platform:** Google Meet
