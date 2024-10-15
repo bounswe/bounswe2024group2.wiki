@@ -1,4 +1,4 @@
-# Meeting Minutes: Lab Meeting #3 (15.10.2024)
+# Meeting Minutes: Lab Meeting #4 (15.10.2024)
 
 - **Duration:** 2 hours 
 - **Meeting Place/Platform:** Classroom  
