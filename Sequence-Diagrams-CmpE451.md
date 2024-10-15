@@ -1,3 +1,18 @@
+# Registered User
+<details>
+<summary>Registered User Diagrams</summary>
+
+### View Follower
+![](https://www.planttext.com/api/plantuml/png/RP51YiCm34NtEeN8lXSeP2WbqmCqpEmriL8CQZB8IajkFqgQZ4E95qROJ_z_sQTaf3RS1QYnNh6uyYqcO-M0NucrG4fp0TnPj16BUlJh-tp-AY6GqGybng9QglcsEWEK9Nv7VkAb5-cVh0dB4YOvF7mixNXyGwOayK76g_x2UKTrTlhAff4VZEs_g7ZatER69BPo95WFJSCfjOC0-dALmzQ-vYwyYqtSwkli7Fc8LKo_GcE6WSNdpauNYi9XroL3ROO2RrFlctwg-iVegprsjxse6vtbqNmcW9Flqz_-0G00)
+
+### Remove Follower
+![](https://www.planttext.com/api/plantuml/png/ZLBDQiCm3BxxAKGksmvvWK56ALcXrvOzW1OhnU34O2aTVVifZfsKx38VZ92_FmaVM33AD7Y3dOG8rOLkZeKYMVXYYXKWfyBGA4uUK5qV-Zoa_b8QYuBVo0HLcwlqsXwDQHguq13k1AVWVVYX24rZPZseFp8VtlzWNljIdTktEPcxer3nopGLQ8yRUQNqCGmmgSKBhqq6hrDjIfeDlInKz72TkewO-yaRqAEozNEyDLTCLZQ1IWe5fddsC9NbJPQyxgVOdT3vhBAtAf1-WrXwZlrFwuKFDNp667BRZRTr8Nlbl5eQhJdeDN-8Nm00)
+
+### View Content of Followed Accounts
+![](https://www.planttext.com/api/plantuml/png/VPB1ReCm38RlUGgBoqvzWKfCNSVw04NRtGkcYXH86vjMlFrCW89Kj1mYA_R_-NUI0mj6wHflq4g8a9tfubWeKWNVJ343v1GOQiL93rdPQxf9vsDeAXJyHIR8YYbAsU9eJ9x3ZwC7d8BtuQ7C3sj3rmg_mMTeHPcGvsRWm-vzui4UpdJhY0NgMOPFcHrbWrrtHw7PnAHLId5C18cExWJNmC9Gnz2yqXQ8UaKlJq-J6ZsKdRN4N7VUW2vbxzP6IsghBPUfQrBClbILnjn3uVZgiPzgoEl5lVOzeVDKRVPSYkgbgABrBDkDlsBK5uwZtBMN_uslYDCLwwp677GVliiV)
+
+</details>
+
 # Admin
 <details>
 <summary>Admin Diagrams</summary>
