@@ -34,7 +34,7 @@
 ### 📊 Diagrams
 * [Class Diagram](#)
 * [Use Case Diagram](#)
-* [Sequence Diagram](#)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
