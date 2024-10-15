@@ -32,7 +32,7 @@
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451)
 
 ### 📊 Diagrams
-* [Class Diagram](#)
+* [Class Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)
 * [Use Case Diagram](#)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)
 
