@@ -30,11 +30,11 @@
 
 | Action Item                                                                                     | Assignee(s)       | Issue Link   | Reviewer(s)  |
 |-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
-|Create Class Diagrams| Erkam and Halil | -- | -- |
-|Create Sequence Diagrams| Rukiye and Buğra | -- | -- |
-|Create Use Case Diagrams| Furkan and Cem  | -- | -- |
+|Create Class Diagrams| Erkam and Halil | [#275](https://github.com/bounswe/bounswe2024group2/issues/275) | -- |
+|Create Sequence Diagrams| Rukiye and Buğra | [#274](https://github.com/bounswe/bounswe2024group2/issues/274) | -- |
+|Create Use Case Diagrams| Furkan and Cem  | [#279](https://github.com/bounswe/bounswe2024group2/issues/279) | -- |
 |Create Mobile Mock Ups| Oğuz | [#277](https://github.com/bounswe/bounswe2024group2/issues/277) | -- |
-|Create Web Mock Ups| Kamil | -- | -- |
+|Create Web Mock Ups| Kamil | [#283](https://github.com/bounswe/bounswe2024group2/issues/283) | -- |
 
 
 
