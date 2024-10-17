@@ -180,7 +180,7 @@ See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirement
 </p>
 <summary> Roket Atar </summary>
 
-Roket Atar is a 25-year-old Business Administration graduate who is currently working at an FMCG firm. His usual day includes preparing some documents and slides that the management will analyze, and he tries to find the target audience for upcoming campaigns. After a regular workday, he goes to a fitness club and works out daily. Apart from working out, Roket likes painting and has been doing oil paintings ever since he was a child. He wants to share every little bit of information he learns, so he teaches painting on Sundays, usually close to his home. He is also following financial markets to trade stocks. He’s been trading for the last two years, so he can do his analyses himself. But he’s a lifelong learner, so he never stops reading. He’s been using our website for the last two months and commenting on posts about the stocks he has traded in the last couple of days. His comments usually get a lot of likes and attention. One day, he realizes that he finally earned the drawer badge, and from that day on, he’s been sharing his thoughts by drawing on the graphs.
+Roket Atar is a 25-year-old Business Administration graduate who is currently working at an FMCG firm. His usual day includes preparing some documents and slides that the management will analyze, and he tries to find the target audience for upcoming campaigns. After a regular workday, he goes to a fitness club and works out daily. Apart from working out, Roket likes painting and has been doing oil paintings ever since he was a child. He wants to share every little bit of information he learns, so he teaches painting on Sundays, usually close to his home. He is also following financial markets to trade stocks. He’s been trading for the last two years, so he can do his analyses himself. But he’s a lifelong learner, so he never stops reading. He’s been using our website for the last two months and commenting on posts about the stocks he has traded in the last couple of days. His comments usually get a lot of likes and attention. One day, he realizes that he finally earned the drawer badge, and from that day on, he’s been sharing his thoughts by creating posts with graphs that have drawings.
 
 ### Intents
 
@@ -202,6 +202,15 @@ Roket Atar is a 25-year-old Business Administration graduate who is currently wo
 
 ### Related requirements 
 
-* 
+* 1.1.2.2.1 Registered users shall be able to create posts.
+* 1.1.2.2.3 Registered users shall be able to write comments to posts.
+* 1.1.2.2.10 Registered users should be able to add graphs to their posts.
+* 1.1.3.5 Users should be able to have a badge.
+* 1.2.4.1 Posts shall contain thoughts about a currency/stock.
+* 1.2.4.3 Posts should contain a graph of a currency/stock.
+* 1.2.4.4 Each post shall be associated with a single currency/stock in a many-to-one relationship.
+* 1.2.5.1 The system shall include badges which gain new abilities to users.
+
+See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
 </details>
