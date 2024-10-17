@@ -85,7 +85,7 @@
 
 #### 1.2.2 Portfolio
 * 1.2.2.1 Portfolios should be created by the users by entering purchase price of currency or stock.
-* 1.2.2.2 Protfolios shall include one or more currency/stock.
+* 1.2.2.2 Portfolios shall include one or more currency/stock.
 
 
 #### 1.2.3 News
