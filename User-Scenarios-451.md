@@ -157,7 +157,19 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 
 ### Related requirements 
 
-* 
+* 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
+* 1.1.1.2 User passwords shall meet safety criteria (min length, uppercase-lowercase letters, special symbols).
+* 1.1.1.3 Users shall be able to log in using their registered credentials.
+* 1.1.2.1.1 Global user shall be able to view posts.
+* 1.1.2.1.6 Global user shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.7 Global user shall be able to view recent news about financial markets.
+* 1.1.2.2.3 Registered users shall be able to write comments to posts.
+* 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
+* 1.1.2.2.8 Registered users shall be able to view the content posted by followed accounts.
+* 1.2.1.2.1 The application shall allow users to filter the stocks and currencies as increasing and decreasing.
+* 1.2.3.1 The system shall include news about currencies and stocks.
+
+See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
 </details>
 
