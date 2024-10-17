@@ -74,6 +74,7 @@ Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the
 * 1.1.2.1.1 Global user shall be able to view posts.
 * 1.1.2.1.3 Global user shall be able to view user profiles.
 * 1.1.2.1.5 Global user shall be able to semantic search for posts.
+* 1.1.2.1.6 Global user shall accept the Terms of Use and Privacy Policy in order to register.
 * 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
 * 1.2.1.2.2 The application shall allow users to filter for posts according to the post's currency, portfolio, author and author's badges.
 * 1.2.2.1 Portfolios should be created by the users by entering purchase price of currency or stock.
@@ -113,7 +114,17 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 
 ### Related requirements 
 
-* 
+* 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
+* 1.1.1.2 User passwords shall meet safety criteria (min length, uppercase-lowercase letters, special symbols).
+* 1.1.1.3 Users shall be able to log in using their registered credentials.
+* 1.1.2.1.1 Global user shall be able to view posts.
+* 1.1.2.1.5 Global user shall be able to semantic search for posts.
+* 1.1.2.1.6 Global user shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
+* 1.1.2.2.8 Registered users shall be able to view the content posted by followed accounts.
+* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's currency, portfolio, author and author's badges.
+
+See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
 </details>
 
