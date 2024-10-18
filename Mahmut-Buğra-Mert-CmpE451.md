@@ -24,7 +24,13 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 | Task                                        | Subject       | Duration | Result    | Related Issue                                                 |
 | ------------------------------------------- | ------------- | -------- | --------- | ------------------------------------------------------------ |
-
+| Attend Lab Meeting #1                     | meeting       | 2 hours  | completed | --                                                           |
+| Created personal page            | wiki          | 30 mins   | completed | [#228](https://github.com/bounswe/bounswe2024group2/issues/228) |
+| Take Lab Report                  | document    | 2 hours | completed | [#222](https://github.com/bounswe/bounswe2024group2/issues/222) |
+| Archive CMPE 352 wiki home page                  | archiving     | 30 mins   | completed | [#227](https://github.com/bounswe/bounswe2024group2/issues/227) |
+| Review personal page of Cem Güngör | review | 10 mins  | completed | [#223](https://github.com/bounswe/bounswe2024group2/issues/223) |
+| Review personal page of Rukiye Aslan | review        | 10 mins   | completed | [#231](https://github.com/bounswe/bounswe2024group2/issues/231) |
+| Review Update Communication Plan Issue | review        | 15 mins   | completed | [#220](https://github.com/bounswe/bounswe2024group2/issues/220) |
 </details>
 
 
