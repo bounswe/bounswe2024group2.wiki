@@ -24,7 +24,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 | Task                                        | Subject       | Duration | Result    | Related Issue                                                 |
 | ------------------------------------------- | ------------- | -------- | --------- | ------------------------------------------------------------ |
-| Attend Lab Meeting #1                     | meeting       | 2 hours  | completed | --                                                           |
+| Attend Lab #1                     | meeting       | 2 hours  | completed | --                                                           |
 | Created personal page            | wiki          | 30 mins   | completed | [#228](https://github.com/bounswe/bounswe2024group2/issues/228) |
 | Take Lab Report                  | document    | 2 hours | completed | [#222](https://github.com/bounswe/bounswe2024group2/issues/222) |
 | Archive CMPE 352 wiki home page                  | archiving     | 30 mins   | completed | [#227](https://github.com/bounswe/bounswe2024group2/issues/227) |
@@ -39,7 +39,8 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 | Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
 | --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ 
-
+| Attend Lab #2                     | meeting       | 2 hours  | completed | --    |
+| Review personal page of Halil İbrahim Kasapoğlu | review        | 10 mins   | completed | [#232](https://github.com/bounswe/bounswe2024group2/issues/232) |
 
 </details>
 
