@@ -21,7 +21,7 @@
 - Update requirements to final version
 - Update user scenarios' related requirements section
 - Create remaining mock ups
-- Create pages for mobile
+- Implement login/registration pages for mobile
 - Implement register, login, logout and forgot password for backend
 - Dockerize web
 
