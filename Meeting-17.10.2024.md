@@ -1,4 +1,4 @@
-# Meeting Minutes: Meeting #2 (10.10.2024)
+# Meeting Minutes: Meeting #3 (17.10.2024)
 
 - **Duration:** 1.5 hours
 - **Meeting Place/Platform:** Jitsi  
