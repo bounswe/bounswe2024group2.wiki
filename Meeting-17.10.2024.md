@@ -37,11 +37,8 @@
 |Implement Email verification| rukiye & cem | [#297](https://github.com/bounswe/bounswe2024group2/issues/297) | oguzpancuk |
 |Implement the Login Endpoint| rukiye & cem | [#296](https://github.com/bounswe/bounswe2024group2/issues/296) | oguzpancuk |
 |Implement the Registration Endpoint| rukiye & cem | [#295](https://github.com/bounswe/bounswe2024group2/issues/295) | oguzpancuk |
+|Implement Forgot Password endpoint | oguz | [#300](https://github.com/bounswe/bounswe2024group2/issues/300) | cemgungor1 |
 |Dockerize web application| halil | [#287](https://github.com/bounswe/bounswe2024group2/issues/287) | rukiyeaslan |
-
-
-
-
 
 ## Decisions made 
 
