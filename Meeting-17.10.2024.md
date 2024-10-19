@@ -30,7 +30,13 @@
 
 | Action Item                                                                                     | Assignee(s)       | Issue Link   | Reviewer(s)  |
 |-------------------------------------------------------------------------------------------------|-------------------|--------------|--------------|
-|| |  | -- |
+|Update Requirements to final version| erkam | [#293](https://github.com/bounswe/bounswe2024group2/issues/293) | cemgungor1 |
+|Update User Scenarios| cem | [#294](https://github.com/bounswe/bounswe2024group2/issues/294) | furkansenkal |
+|Implement Email verification| rukiye & cem | [#297](https://github.com/bounswe/bounswe2024group2/issues/297) | oguzpancuk |
+|Implement the Login Endpoint| rukiye & cem | [#296](https://github.com/bounswe/bounswe2024group2/issues/296) | oguzpancuk |
+|Implement the Registration Endpoint| rukiye & cem | [#295](https://github.com/bounswe/bounswe2024group2/issues/295) | oguzpancuk |
+|Dockerize web application| halil | [#287](https://github.com/bounswe/bounswe2024group2/issues/287) | rukiyeaslan |
+
 
 
 
