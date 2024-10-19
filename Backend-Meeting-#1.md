@@ -2,7 +2,7 @@
 
 - **Duration:** 4 hours
 - **Meeting Place/Platform:** Google Meet
-- **Note taker:** Rafet Oğuz Pançuk
+- **Report Taken By:** Rafet Oğuz Pançuk
 
 ## Attendees
 
