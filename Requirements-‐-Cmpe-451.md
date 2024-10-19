@@ -85,36 +85,36 @@
 * 1.2.3.1 The system shall include news about stocks.
 
 #### 1.2.3 Posts
-* 1.2.3.1 The system shall require registered users to add title to posts.
-* 1.2.3.2 The system shall allow registered users to add tags to posts.
-* 1.2.3.3 The system shall allow registered users to add their portfolios to posts.
-* 1.2.3.4 The system shall allow registered users to add news to posts.
-* 1.2.3.5 The system shall allow registered users to add ideas in the form of text to posts.
-* 1.2.3.6 The system shall allow registered users to add line charts of stocks to posts.
-* 1.2.3.7 The system shall store author of posts.
-* 1.2.3.8 The system shall store creation date of posts.
-* 1.2.3.9 The system shall store last edit date of posts.
-* 1.2.3.10 The system shall store like count of posts.
-* 1.2.3.11 The system shall be able to list comments related to a post.
+* 1.2.4.1 The system shall require registered users to add title to posts.
+* 1.2.4.2 The system shall allow registered users to add tags to posts.
+* 1.2.4.3 The system shall allow registered users to add their portfolios to posts.
+* 1.2.4.4 The system shall allow registered users to add news to posts.
+* 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
+* 1.2.4.6 The system shall allow registered users to add line charts of stocks to posts.
+* 1.2.4.7 The system shall store author of posts.
+* 1.2.4.8 The system shall store creation date of posts.
+* 1.2.4.9 The system shall store last edit date of posts.
+* 1.2.4.10 The system shall store like count of posts.
+* 1.2.4.11 The system shall be able to list comments related to a post.
 
-#### 1.2.4 Badges
-* 1.2.4.1 The system shall include badges which gain new abilities to users.
-* 1.2.4.2 The system shall have a badge type called "High-liked".
-    * 1.2.4.2.1 High-liked badge shall be given if a user has a post liked by 100 users.
-    * 1.2.4.2.2 Users with this badge shall be suggested in the feed over others.
+#### 1.2.5 Badges
+* 1.2.5.1 The system shall include badges which gain new abilities to users.
+* 1.2.5.2 The system shall have a badge type called "High-liked".
+    * 1.2.5.2.1 High-liked badge shall be given if a user has a post liked by 100 users.
+    * 1.2.5.2.2 Users with this badge shall be suggested in the feed over others.
 
-* 1.2.4.3 The system shall have a badge type called "Cretager".
-    * 1.2.4.3.1 Cretager badge shall be given if a user has 50 post.
-    * 1.2.4.3.2 Users with this badge shall be able to create new tags.
+* 1.2.5.3 The system shall have a badge type called "Cretager".
+    * 1.2.5.3.1 Cretager badge shall be given if a user has 50 post.
+    * 1.2.5.3.2 Users with this badge shall be able to create new tags.
 
-#### 1.2.5 Tags
-* 1.2.5.1 The system shall limit tag lenght to 40 chars.
-* 1.2.5.2 The system shall limit the tags to be lowercase and unique.
+#### 1.2.6 Tags
+* 1.2.6.1 The system shall limit tag lenght to 40 chars.
+* 1.2.6.2 The system shall limit the tags to be lowercase and unique.
 
-#### 1.2.6 Annotations
-* 1.2.6.1 The system shall use annotations that comply with the W3C Web Annotation Data Model.
-* 1.2.6.2 The system shall use annotations appearing in the form of a highlighted text.
-* 1.2.6.3 The system shall allow annotations only in post bodies.
+#### 1.2.7 Annotations
+* 1.2.7.1 The system shall use annotations that comply with the W3C Web Annotation Data Model.
+* 1.2.7.2 The system shall use annotations appearing in the form of a highlighted text.
+* 1.2.7.3 The system shall allow annotations only in post bodies.
 
 ## **2 Non Functional Requirements**
 ### **2.1 Platforms & Compatibility**
