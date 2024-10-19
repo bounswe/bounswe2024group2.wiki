@@ -29,12 +29,12 @@
 * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
 * 1.1.1.2 User shall be registered with a secure password.
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
-* 1.1.2.1.1 Guest user shall be able to view posts.
-* 1.1.2.1.5 Guest user shall be able to semantic search for posts.
-* 1.1.2.1.6 Guest user shall accept the Terms of Use and Privacy Policy in order to register.
-* 1.1.2.2.2 Registered users shall be able to like posts.
-* 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
-* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's currency, portfolio, author and author's badges.
+* 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.1 Global user shall be able to view posts.
+* 1.1.2.1.5 Global user shall be able to semantic search for posts.
+* 1.1.2.2.2 Registered users shall be able to like and unlike posts.
+* 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
+* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's portfolio, author and author's badges.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
@@ -69,14 +69,14 @@ Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the
 ### Related requirements 
 
 * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
-* 1.1.1.2 User passwords shall meet safety criteria (min length, uppercase-lowercase letters, special symbols).
+* 1.1.1.2 User shall be registered with a secure password.
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
-* 1.1.2.1.1 Global user shall be able to view posts.
-* 1.1.2.1.3 Global user shall be able to view user profiles.
-* 1.1.2.1.5 Global user shall be able to semantic search for posts.
-* 1.1.2.1.6 Global user shall accept the Terms of Use and Privacy Policy in order to register.
-* 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
-* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's currency, portfolio, author and author's badges.
+* 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.1 Guest user shall be able to view posts.
+* 1.1.2.1.3 Guest user shall be able to view user profiles.
+* 1.1.2.1.5 Guest user shall be able to semantic search for posts.
+* 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
+* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's portfolio, author and author's badges.
 * 1.2.2.1 Portfolios should be created by the users by entering purchase price of currency or stock.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
@@ -115,14 +115,13 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 ### Related requirements 
 
 * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
-* 1.1.1.2 User passwords shall meet safety criteria (min length, uppercase-lowercase letters, special symbols).
+* 1.1.1.2 User shall be registered with a secure password.
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
-* 1.1.2.1.1 Global user shall be able to view posts.
-* 1.1.2.1.5 Global user shall be able to semantic search for posts.
-* 1.1.2.1.6 Global user shall accept the Terms of Use and Privacy Policy in order to register.
-* 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
-* 1.1.2.2.8 Registered users shall be able to view the content posted by followed accounts.
-* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's currency, portfolio, author and author's badges.
+* 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.1 Guest user shall be able to view posts.
+* 1.1.2.1.5 Guest user shall be able to semantic search for posts.
+* 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
+* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's portfolio, author and author's badges.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
@@ -158,15 +157,14 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 ### Related requirements 
 
 * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
-* 1.1.1.2 User passwords shall meet safety criteria (min length, uppercase-lowercase letters, special symbols).
+* 1.1.1.2 User shall be registered with a secure password.
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
-* 1.1.2.1.1 Global user shall be able to view posts.
-* 1.1.2.1.6 Global user shall accept the Terms of Use and Privacy Policy in order to register.
-* 1.1.2.1.7 Global user shall be able to view recent news about financial markets.
+* 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
+* 1.1.2.1.1 Guest user shall be able to view posts.
+* 1.1.2.1.7 Guest user shall be able to view recent news about financial markets.
 * 1.1.2.2.3 Registered users shall be able to write comments to posts.
-* 1.1.2.2.5 Registered users shall be able to follow other users on the platform.
-* 1.1.2.2.8 Registered users shall be able to view the content posted by followed accounts.
-* 1.2.1.2.1 The application shall allow users to filter the stocks and currencies as increasing and decreasing.
+* 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
+* 1.2.1.2.1 The application shall allow users to filter the stocks as increasing and decreasing.
 * 1.2.3.1 The system shall include news about currencies and stocks.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
@@ -202,14 +200,12 @@ Roket Atar is a 25-year-old Business Administration graduate who is currently wo
 
 ### Related requirements 
 
-* 1.1.2.2.1 Registered users shall be able to create posts.
+* 1.1.2.2.1 Registered users shall be able to create and edit posts.
 * 1.1.2.2.3 Registered users shall be able to write comments to posts.
-* 1.1.2.2.10 Registered users should be able to add graphs to their posts.
-* 1.1.3.5 Users should be able to have a badge.
-* 1.2.4.1 Posts shall contain thoughts about a currency/stock.
-* 1.2.4.3 Posts should contain a graph of a currency/stock.
-* 1.2.4.4 Each post shall be associated with a single currency/stock in a many-to-one relationship.
-* 1.2.5.1 The system shall include badges which gain new abilities to users.
+* 1.1.2.2.6 Registered users should be able to add graphs to their posts.
+* 1.2.4.1 The system shall include badges which gain new abilities to users.
+* 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
+* 1.2.4.6 The system shall allow registered users to add line charts of stocks to posts.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
