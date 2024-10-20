@@ -5,13 +5,13 @@
 </p>
 
 <summary>Tezcan Atik</summary>
-     Tezcan Atik who is a 28-year-old graduate of Boğaziçi University, majoring in history and working as a research assistant. He has recently entered the investment world in order to ensure his financial freedom and hedge against inflation. In his free time, he is interested in history and economics and his hobbies include sports and reading books. However, he has never invested in stocks and doesn’t know who to trust. Tezcan Atik has lost money several times by buying stocks based on recommendations he heard from social media and friends. Just when he was about to lose hope, and return back to interest, he heard about our app from a friend. Since our app prevents inexperienced people from posting forum posts with edited market graphs it provides a reliable environment for people who are new to investing. Tezcan Atik now discovered a platform to learn chart analysis accurately without losing money. 
+     Tezcan Atik who is a 28-year-old graduate of Boğaziçi University, majoring in history and working as a research assistant. He has recently entered the investment world in order to ensure his financial freedom and hedge against inflation. In his free time, he is interested in history and economics and his hobbies include sports and reading books. However, he has never invested in stocks and doesn’t know who to trust. Tezcan Atik has lost money several times by buying stocks based on recommendations he heard from social media and friends. Just when he was about to lose hope, and return back to interest, he heard about our app from a friend. Since in our app you can check the profile of people to have a sense of their reliability, Tezcan Atik now discovered a platform which he can check and follow users he trusts.
 
 ### Intents
 
-* Read trustworthy posts about graphs
-* Learn how to understand stock graphs
-* Stop losing money
+* Read trustworthy posts about stocks
+* Learn how to understand stock graphs and follow those he trust
+* Stop losing more money
 
 ### Preconditions
 
@@ -19,9 +19,10 @@
 
 ### Following Actions
 
-* Opens the website
-* Heads to forum
-* Searches for the stocks he had lost money on and filters the posts with edited graphs
+* Opens the app
+* Heads to community
+* Searches for the stocks he had lost money on and filters the posts with graphs
+* Checks the profile of users whose comments were liked a lot.
 * To like the posts and follow users which he likes the ideas of, he will register to the website
 
 ### Related requirements 
@@ -30,11 +31,13 @@
 * 1.1.1.2 User shall be registered with a secure password.
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
 * 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
-* 1.1.2.1.1 Global user shall be able to view posts.
-* 1.1.2.1.5 Global user shall be able to semantic search for posts.
+* 1.1.2.1.1 Guest user shall be able to view posts.
+* 1.1.2.1.3 Guest user shall be able to view user profiles.
+* 1.1.2.1.5 Guest user shall be able to semantic search for posts.
 * 1.1.2.2.2 Registered users shall be able to like and unlike posts.
 * 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
-* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's portfolio, author and author's badges.
+* 1.2.1.1.1 The system shall allow users to search for users.
+* 1.2.1.1.2 The system shall allow users to search for posts through tags, titles, author.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
@@ -47,12 +50,13 @@ See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirement
 </p>
 <summary>Temel Kazıcı</summary>
 
-Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the field, has been interested in investing for the past two years. Since his job require him to spend long periods at sea, Temel  can’t frequently adjust his portfolio. Also since he doesn’t have the necessary experience in investing to feel confident about himself he often consults his friends, asking questions like, "How many stocks should I hold? Which sectors should be bought together?” in an effort to shape his own strategy. Temel is on the lookout for an app that allows him to both manage his portfolio and gain insights from other investors' portfolios. In his search, he comes across our app and realizes it is exactly what he's been looking for a while. With the search feature provided by our app, he starts searching for the portfolios of investors who hold the stock of the firm his working. After examining several portfolios and gaining a solid understanding about how many stocks he should hold, and what are other investors buying together with his sector, he decides to sign up for the app to be able to create his own portfolio and follow others. He then creates his own portfolio based on the strategies that align with his ideas, allowing him to track and manage his investments more effectively.
+Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the field, has been interested in investing for the past two years. Since his job require him to spend long periods at sea, Temel  can’t frequently adjust his portfolio. Also since he doesn’t have the necessary experience in investing to feel confident about himself he often consults his friends, asking questions like, "How many stocks should I hold? Which sectors should be bought together?” in an effort to shape his own strategy. Temel is on the lookout for an app that allows him to both manage his portfolio and gain insights from other investors' portfolios. In his search, he comes across our app and realizes it is exactly what he's been looking for a while. With the search feature provided by our app, he starts searching for the portfolios of investors who hold the stock of the firm his working. After examining several portfolios and gaining a solid understanding about how many stocks he should hold, and what are other investors buying together with his sector, he decides to sign up for the app to be able to create his own portfolio and follow others. He then creates his own portfolio based on the strategies that align with his ideas, allowing him to track and manage his investments more effectively. And starts to share his portfolio so that other users can make use of it.
 
 ### Intents
 
 * Portfolio monitoring
 * New ideas about portfolio construction
+* Sharing investing ideas
 
 ### Preconditions
 
@@ -60,11 +64,12 @@ Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the
 
 ### Following Actions
 
-* Opens the website
+* Opens the app
 * Searches for portfolios that include a specific stock
 * Decides to be a member and registers
 * Follows some of the users whose portfolios he liked before
 * Creates his own portfolio
+* Shares his portfolio
 
 ### Related requirements 
 
@@ -75,9 +80,19 @@ Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the
 * 1.1.2.1.1 Guest user shall be able to view posts.
 * 1.1.2.1.3 Guest user shall be able to view user profiles.
 * 1.1.2.1.5 Guest user shall be able to semantic search for posts.
+* 1.1.2.2.1 Registered users shall be able to create and edit posts.
 * 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
-* 1.2.1.2.2 The application shall allow users to filter for posts according to the post's portfolio, author and author's badges.
-* 1.2.2.1 Portfolios should be created by the users by entering purchase price of currency or stock.
+* 1.2.1.2.2 The system shall allow users to filter for posts according to the post's portfolio, author and author's badges.
+* 1.2.2.1 Portfolios should be created by the users by entering purchase price and quantity of stock.
+* 1.2.2.2 Portfolios shall include one or more stock.
+* 1.2.4.1 The system shall require registered users to add title to posts.
+* 1.2.4.3 The system shall allow registered users to add their portfolios to posts.
+* 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
+* 1.2.4.7 The system shall store author of posts.
+* 1.2.4.8 The system shall store creation date of posts.
+* 1.2.4.9 The system shall store last edit date of posts.
+* 1.2.4.10 The system shall store like count of posts.
+
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
