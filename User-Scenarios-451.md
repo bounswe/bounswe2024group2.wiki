@@ -106,14 +106,14 @@ See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirement
 
 <summary> Hakkı İşbilir</summary>
 
-Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He is married and has two children. He is interested in archery and camping and often goes camping on weekends with his wife. Since he uses both mathematics and analytical thinking skills frequently in his life, he invests using pair trading, a method of trading related stocks by selling one while buying the other. He is very skilled at this method and manages investments for himself, his wife, and his parents. However, ever since he was promoted, his work has started to take up more of his time. That’s why Hakkı began looking for an app with a comparative chart feature for posts. While browsing through different apps, he came across ours and realized he could search for posts with comparative charts. He then selects the stock he wants and reads the chart comparison posts about it. Impressed by the app's usability, he becomes a member and creates his own feed by following people who frequently share chart comparisons.
+Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He is married and has two children. He is interested in archery and camping and often goes camping on weekends with his wife. Since he uses both mathematics and analytical thinking skills frequently in his life, he invests using pair trading, a method of trading related stocks by selling one while buying the other. He is very skilled at this method and manages investments for himself, his wife, and his parents. However, ever since he was promoted, his work has started to take up more of his time. That’s why Hakkı began looking for a website with a filtering for charts in the posts. While browsing through different apps, he came across ours and realized he could search for posts with charts and by using tags. He then searches for posts that has charts and tags about the stocks he is interested in. Impressed by the app's usability, he becomes a member and creates his own feed by following people who frequently share chart comparisons.
 
 ### Intents
 
 
-* Seeing comparisons about stocks
+* Reading posts that have charts about stocks
 * Viewing expert's comments on finance
-* Having knowledge about the analysis of stock graphs
+* Learning new ideas about the analysis of stock graphs
 
 ### Preconditions
 
@@ -121,10 +121,10 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 
 ### Following Actions
 
-* User downloads and enters the application
-* Goes to the markets page to see the status and reviews of the market he/she is interested in.
-* Filters to see only the posts that include graphical comparison about the market he is looking for.
-* Signs up to follow the users whose posts he like
+* User enters the website
+* Heads to the markets page to select a stock.
+* Filters posts in forum to see only the posts that include graphs and has a tag corresponding to his stock.
+* Signs up to follow the users whose share more chart comparisons
 * Now he has a specialized feed that includes mostly his followed accounts 
 
 ### Related requirements 
@@ -134,8 +134,11 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
 * 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
 * 1.1.2.1.1 Guest user shall be able to view posts.
+* 1.1.2.1.2 Guest user shall be able to view stocks.
 * 1.1.2.1.5 Guest user shall be able to semantic search for posts.
 * 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
+* 1.2.1.1.1 The system shall allow users to search for users.
+* 1.2.1.1.2 The system shall allow users to search for posts through tags, titles, author.
 * 1.2.1.2.2 The application shall allow users to filter for posts according to the post's portfolio, author and author's badges.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
