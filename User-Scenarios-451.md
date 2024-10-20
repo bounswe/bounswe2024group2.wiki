@@ -169,7 +169,8 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 * User downloads and enters the application
 * Goes to the news page to see the latest and hottest news about the financial markets.
 * By clicking on the news that most interests her, she reads the full story and people's posts about it.
-* After analyzing the news, she goes to the page of a stock she has purchased and reads the most popular comments about that stock.
+* After analyzing the news, she goes to the page of a stock she has purchased and reads the details 
+* Searches for posts that has tags of the stocks she owns and skims them.
 * She signs up to follow a few users whose posts she like and post her own thoughts on the news, and continue to use the app regularly.
 
 ### Related requirements 
@@ -179,11 +180,23 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 * 1.1.1.3 Users shall be able to log in using their registered credentials.
 * 1.1.1.6 Users shall accept the Terms of Use and Privacy Policy in order to register.
 * 1.1.2.1.1 Guest user shall be able to view posts.
-* 1.1.2.1.7 Guest user shall be able to view recent news about financial markets.
+* 1.1.2.1.2 Guest user shall be able to view stocks.
+* 1.1.2.1.5 Guest user shall be able to semantic search for posts.
+* 1.1.2.1.6 Guest user shall be able to view recent news about financial markets.
+* 1.1.2.2.1 Registered users shall be able to create and edit posts.
 * 1.1.2.2.3 Registered users shall be able to write comments to posts.
 * 1.1.2.2.4 Registered users shall be able to follow and unfollow other users on the platform.
-* 1.2.1.2.1 The application shall allow users to filter the stocks as increasing and decreasing.
-* 1.2.3.1 The system shall include news about currencies and stocks.
+* 1.2.1.1.2 The system shall allow users to search for posts through tags, titles, author.
+* 1.2.1.1.3 The system shall allow users to search for stocks .
+* 1.2.3.1 The system shall include news about stocks.
+* 1.2.4.1 The system shall require registered users to add title to posts.
+* 1.2.4.4 The system shall allow registered users to add news to posts.
+* 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
+* 1.2.4.7 The system shall store author of posts.
+* 1.2.4.8 The system shall store creation date of posts.
+* 1.2.4.9 The system shall store last edit date of posts.
+* 1.2.4.10 The system shall store like count of posts.
+* 1.2.4.11 The system shall be able to list comments related to a post.
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
