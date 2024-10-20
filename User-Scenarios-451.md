@@ -209,34 +209,43 @@ See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirement
 </p>
 <summary> Roket Atar </summary>
 
-Roket Atar is a 25-year-old Business Administration graduate who is currently working at an FMCG firm. His usual day includes preparing some documents and slides that the management will analyze, and he tries to find the target audience for upcoming campaigns. After a regular workday, he goes to a fitness club and works out daily. Apart from working out, Roket likes painting and has been doing oil paintings ever since he was a child. He wants to share every little bit of information he learns, so he teaches painting on Sundays, usually close to his home. He is also following financial markets to trade stocks. He’s been trading for the last two years, so he can do his analyses himself. But he’s a lifelong learner, so he never stops reading. He’s been using our website for the last two months and commenting on posts about the stocks he has traded in the last couple of days. His comments usually get a lot of likes and attention. One day, he realizes that he finally earned the drawer badge, and from that day on, he’s been sharing his thoughts by creating posts with graphs that have drawings.
+Roket Atar is a 25-year-old Business Administration graduate who is currently working at an FMCG firm. His usual day includes preparing some documents and slides that the management will analyze, and he tries to find the target audience for upcoming campaigns. After a regular workday, he goes to a fitness club and works out daily. Apart from working out, Roket likes painting and has been doing oil paintings ever since he was a child. He wants to share every little bit of information he learns, so he teaches painting on Sundays, usually close to his home. He is also following financial markets to trade stocks. He’s been trading for the last two years, so he can do his analyses himself. But he’s a lifelong learner, so he never stops reading. He’s been using our website for the last two months and sharing charts of the stocks he has traded in the last couple of days. His posts usually get a lot of likes and attention. One day, he realizes that he finally earned the Cretager badge, he then creates his own tag "TeamRocket" so that other users can also share posts with his tags.
 
 ### Intents
 
 * Read about others’ comments
-* Share ideas by commenting
-* Draw on charts and share 
+* Share charts 
+* Create a new tag
 
 ### Preconditions
 
 * Has an account
-* Has comments that are liked by many
+* Has many posts that are quite popular
 
 ### Following Actions
 
 * Opens the website
 * Logins to his account
-* Read posts and comment on some
-* Share his ideas by drawing on charts
+* Read posts and share his last analysis 
+* Earns Creatager badge and creates a new tag
 
 ### Related requirements 
 
 * 1.1.2.2.1 Registered users shall be able to create and edit posts.
-* 1.1.2.2.3 Registered users shall be able to write comments to posts.
 * 1.1.2.2.6 Registered users should be able to add graphs to their posts.
-* 1.2.4.1 The system shall include badges which gain new abilities to users.
+* 1.1.2.2.7 Registered users shall be able to perform the same actions as guest users.
+* 1.2.4.1 The system shall require registered users to add title to posts.
+* 1.2.4.2 The system shall allow registered users to add tags to posts.
 * 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
 * 1.2.4.6 The system shall allow registered users to add line charts of stocks to posts.
+* 1.2.4.7 The system shall store author of posts.
+* 1.2.4.8 The system shall store creation date of posts.
+* 1.2.4.9 The system shall store last edit date of posts.
+* 1.2.4.10 The system shall store like count of posts.
+* 1.2.5.1 The system shall include badges which gain new abilities to users.
+* 1.2.5.3.1 Cretager badge shall be given if a user has 50 post.
+* 1.2.5.3.2 Users with this badge shall be able to create new tags.
+
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
