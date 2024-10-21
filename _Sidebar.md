@@ -39,7 +39,7 @@
 
 ### 📊 Diagrams
 * [Class Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)
-* [Use Case Diagram](#)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)
 
 ## 👥 Team
