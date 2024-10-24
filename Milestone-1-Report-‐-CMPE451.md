@@ -1,1 +1,311 @@
-Mileston 1 Report
+# CMPE451 Group 2 Milestone 1 Report
+
+## Contributors
+
+* **Cem Güngör**
+* **Oğuz Pançuk**
+* **Rukiye Aslan**
+* **Furkan Şenkal**
+* **Mahmut Buğra Mert**
+* **Kamil Deniz Coşkuner**
+* **Halil İbrahim Kasapoğlu**
+* **Muhammed Erkam Gökcepınar**
+
+
+## Table of contents
+   * 1. **Introduction**
+   * 2. **Project Status**
+   * 3. **Customer Feedback & Reflections**
+   * 4. **Deliverables**
+   * 5. **Evaluations**
+     
+      * 5.1 Evaluation of Tools
+      * 5.2 Evaluation of Processes
+      * 5.3 Evaluation of Status of Deliverables
+
+   * 6. **Requirements Addressed**
+               
+   * 7. **Individual Contributions**
+
+### Executive Summary
+
+## 1 Introduction
+In the first week lab of the course, we started to discuss domains that we could select for a forum that would be enchanted with our creativity. After hours of discussions, we decided to implement a web and mobile app for a forum related to the financial market. Choosing a domain was not the only task at first; we needed to conduct research on where to get data for stocks, index prices, how to create charts, etc. After addressing a few different data sources and ways to build an interactive and distinct forum for financial market users, we decided to move forward with other steps of building a project. First, we named our application **Bull&Bear**. 
+
+**Project Objectives:**
+
+* Develop a functional web and mobile application for a financial forum.
+* Provide users with tools for tracking portfolios, analyzing market data, and engaging in discussions.
+* Build a user-friendly and intuitive interface.
+* Ensure secure user authentication and data management.
+
+**Technical Challenges:**
+
+* Implementing real-time stock data updates and market analysis.
+* Integrating third-party API's for data fetching and chart visualization.
+* Ensuring seamless communication between the frontend, backend, and mobile app.
+
+## 2 Project Status
+Currently, all project requirements are completed. Mockups and scenarios are created. UML diagrams such as class, sequence, and use case diagrams are created. 
+
+Web app is built and deployed [here](http://159.223.28.163:30001/home). Web application has community, market, news, portfolio, login, registration, and logout functionalities displayed. Among these functionalities, login, registration, and logout are connected to backend and database.
+
+
+Mobile app is built with home page, user profile page with badges, login, registration, and logout functionalities. Among these functionalities, login, registration, and logout are connected to backend and database.
+
+As mentioned above, login, registration, email verification and logout endpoints are implemented in the backend. Backend application is connected to database and deployed. Swagger documentation for backend application can be found [here](http://159.223.28.163:30002/docs/).
+
+Frontend, backend, and database are containerized using docker and deployed on DigitalOcean.
+
+Also, a deployment pipeline was implemented for an aoutomated deployment on our development branch called `dev`. Anytime a new pull request is merged into branch dev, the changes are aoutomatically deployed to droplet.
+
+## 3 Customer Feedbacks & Reflections
+We presented our work for milestone 1 to the customer on October 22nd, 2024. Here are the feedbacks and our reflections on the customer presentation:
+
+* **Badge name revision:** On the mobile application, we named one of our user badges as "High-liked" which can be obtained by users whose at least one post gets more than 100 likes.
+    * The customer suggested this badge to be named something like "Popular."
+    * We believe that giving unique and unusual names to badges will make them appealing for users, and they will interact with the app more.
+    * **Action Plan:** We will re-evaluate the badge names and explore alternative options that are more engaging and user-friendly.
+    * **Impact:** The change in badge names is expected to be a minor adjustment that will not significantly affect the project's timeline or resources.
+* **Including all stocks in the app:** We planned to focus only on the US and TR markets.
+    * After a question from the audience, the customer suggested not to focus on specific markets like US or TR but to include all markets in the world.
+    * We preferred to be able to provide more features for users within specific markets than putting more effort into finding data for all markets in the world.
+    * **Action Plan:**  We will conduct further research and explore the feasibility of including data for all global markets. We will analyze the impact of this expansion on development time and resources.
+    * **Impact:**  Including data for all markets will require additional research, data integration, and potentially adjustments to our application architecture. This may impact the project's scope and timeline.
+* **Usage of Wikidata**: We currently do not use Wikidata to fetch stock data.
+    * The customer suggested using Wikidata to get stock-related data as it is compatible for querying.
+    * We will elaborate on this as a team and try to fetch stock details from Wikidata. If we ensure that we can fetch all necessary fields for each stock, we will use Wikidata.
+    * **Action Plan:** We will investigate using Wikidata as a source for stock data. We will compare the data availability and quality of Wikidata with our existing data sources. 
+    * **Impact:**  Using Wikidata might require adjustments to our data fetching logic and data validation processes. This could impact the development timeline but potentially enhance the accuracy and comprehensiveness of our data.
+
+## 4 List of Deliverable and Work Links 
+
+| Deliverable/Work                       | Related Link |
+| ------------------------- | ------------- | 
+| Github Code Repository        | [Repository](https://github.com/bounswe/bounswe2024group2)        |
+| URL to the Deployed Application      | [Bull&Bear](http://159.223.28.163:30001/home)        |
+| Instruction to build Deployed Application       | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart-451)        |
+| Release Tag    | [0.1.0-alpha](https://github.com/bounswe/bounswe2024group2/releases/tag/customer-milestone-1)       |
+| Requirements       | [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)        |
+| Scenarios      | [Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)        |
+| Mockups       | [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)        |
+| Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)        |
+| Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)        |
+| Use-Case Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)  |
+|  Project Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)        |
+|  Communication Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)        |
+| RAM        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451) |
+| Meeting Notes (1st)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)        |
+| Meeting Notes (2nd)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-10.10.2024)        |
+| Meeting Notes (3rd)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-17.10.2024)        |
+| Meeting Notes (4th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%234)        |
+| Meeting Notes (5th)    | [TBA](https://github.com/bounswe/bounswe2024group2/wiki/12th-Meeting,02.05.2024)        |
+| Milestone 1 Report    | [TBA](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)        |
+
+
+## 5 Evaluations
+
+### 5.1 Evaluation of Tools
+
+#### 5.1.1 VSCode
+VSCode has supported our development across both the front-end and back-end, providing a consistent and reliable environment for writing, testing, and debugging our code. Its cross-platform capability has also been crucial, as our team members use a mix of operating systems.
+
+#### 5.1.2 Github Desktop
+Github Desktop was useful at first since it allowed some of us to handle branches and commits easily. 
+
+#### 5.1.3 React 
+Since React is widely used for frontend applications and we were familiar with it from a previous course, we had a relatively easy time with it. Also, there were lots of tutorials that we could utilize. Additionally, packages like NPM helped us utilize hot reloads on local which was again an advantage of using React and JS.
+
+#### 5.1.4 React Native
+When creating the mobile application, we used React Native. Despite the complicated installation and clean-up process, the language's simplicity and speed gave us an advantage when writing. One of the things that motivated us to use it was the fact that people who specialize in the mobile side are accustomed to it.
+
+The only problem we faced was the decision of using expo. It had a trade-off for easy compatibility with the usage of some packages. To be able to use some graph-related packages, we decided not to use expo.
+
+#### 5.1.5 Django
+For the backend development of our app, we used Django, a high-level Python web framework. Django's MVC architecture enhanced code readability and maintainability for our app. Additionally, Django's built-in ORM facilitated seamless integration with our chosen database management system, MySQL. Finally, its clear documentation provided access to a wealth of tutorials, forums, and third-party packages that have helped us throughout our implementation.
+
+One downside of Django was, however, its migration dependency which caused us to manually delete some migrations to implement our custom models on built-in ones.
+
+#### 5.1.6 Mermaid 
+We used Mermaid when writing the use case and class diagrams. The most functional feature for us was that we did not need to download or pay anything to use the site's free live editor, and the editor also allowed us to instantly see the effect of the code we wrote on the diagram.
+
+#### 5.1.7 PlantUml
+In order to create sequence diagrams, we used Plant UML. As programmers, it was delightful to only code and not draw anything for our diagram.
+
+#### 5.1.8 Docker
+Docker has played a crucial role in our deployment strategy, providing a consistent environment for our application across different stages of development and production. We dockerized our app and could easily test on our computers without encountering system compatibility issues.
+
+#### 5.1.9 Digital Ocean 
+Digital Ocean has served as our hosting platform, offering scalable and reliable infrastructure to deploy and manage our application in a production environment. There was a 200$ free starter pack for 1 year that we benefited from using the Github Student Developer Pack. It enabled us to connect it with SSH so that we had full control (seeing logs etc.).
+
+#### 5.1.10 Discord
+In the first weeks, we used Discord for our weekly meetings and as we defined development teams like frontend, backend, and mobile, we opened different channels to communicate and hold records separately. This feature helped us organize the development process.
+
+#### 5.1.11 WhatsApp
+We used WhatsApp for urgent things and meeting reminders. This helped us prioritize the messages from the WhatsApp group.
+After Discord was unreachable, we created WhatsApp groups for sub-groups like backend, frontend, and mobile.
+
+#### 5.1.12 Jitsi
+After Discord was restricted in Turkey, we switched to Jitsi for our weekly meetings as it has provided us with unlimited meeting time.
+
+### 5.2 Evaluation of Processes
+
+#### 5.2.1 Pull-request and naming
+We paid close attention to having reviewers on each pull-request and having distinct branch names. We defined commit conventions and PR title and description conventions. This rigorous process ensured code quality and maintainability.
+
+#### 5.2.2 Teaming
+For the preparation and development of the application, we gave importance to always distribute the load evenly and have a reviewer for all work. Hence, we created teams ensuring this. We will continue the distribution of work this way.
+
+#### 5.2.3 Notes
+We had moderators, note takers, and wiki editors for every meeting; hence there was a reviewing mechanism inherently, and they were neatly recorded. We will continue this method.
+
+#### 5.2.4 Issues
+Issues allowed us to record and review all work we need to do and did. We also created new templates for issues which made issue opening easier and have a more general look. We agree that continuing this procedure will ensure that no work will lack documentation.
+
+#### 5.2.5 Presentation
+After preparing the development part of customer milestone 1, we presented the current state and details of further implementations of the project to the customer. During the preparation process, we planned who would present which part, which was nice.
+
+However, we could prepare a more structured presentation plan, like going over some user scenarios and providing each feature in those scenario flows. This way, the customer could better understand the impact of each feature on the user.
+
+### 5.3 Evaluation of Status of Deliverables
+
+#### 5.3.1 Software Requirements Specification
+This deliverable is completed and will not need a revision unless the customer strongly addresses a change mid-project.
+
+#### 5.3.2 Software Design (UML Diagrams)
+Class, use case, and sequence diagrams are completed and again, as long as the customer doesn't want a change that causes a change in requirements, the design part will not need a revision.
+
+#### 5.3.3 Scenarios and Mockups
+Detailed 5 scenarios are written incorporating different requirements and providing a broad image of our application. 
+
+Mockups, again, are created in detail to reflect the features we addressed in requirements. Also, since the code implementation has started, mockups will be used as a reference. So, mockups should have been completed before the milestone deadline, and they are.
+
+#### 5.3.4 Project Plan and RAM
+The project plan is created to give a broad roadmap for our project. However, we believe there might be small shifts in the dates in the future.
+
+The RAM is created, and responsibilities for everyone are addressed clearly. However, during the project, there might be small changes in the details, but we do not expect huge changes here.
+
+#### 5.3.4 Weekly Reports and Meetings
+We regularly documented all lab reports and meetings. We have three different meeting notes as lab meeting notes, weekly meeting notes, and sub-group meeting notes like backend meeting notes.
+
+Each kind of these meeting notes and reports can be found on our wiki page [here](https://github.com/bounswe/bounswe2024group2/wiki).
+
+
+## 6 Requirements Addressed
+The addressed requirements in the first milestone are listed below:
+
+* **User Requirements**
+    * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
+    * 1.1.1.2 User shall be registered with a secure password.
+    * 1.1.1.3 Users shall be able to log in using their registered credentials.
+    * 1.1.1.5 Users shall be able to log out from the system.
+    * 1.1.2.1.1 Guest user shall be able to view posts.
+    * 1.1.2.1.2 Guest user shall be able to view stocks.
+    * 1.1.3.1 Users shall be able to view profile information.
+
+* **System Requirements**
+    * 1.2.2.1 Portfolios should be created by the users by entering purchase price and quantity of stock. 
+    * 1.2.2.2 Portfolios shall include one or more stock.
+    * 1.2.3.1 The system shall include news about stocks.
+    * 1.2.4.1 The system shall require registered users to add title to posts.
+    * 1.2.4.2 The system shall allow registered users to add tags to posts.
+    * 1.2.4.4 The system shall allow registered users to add news to posts.
+    * 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
+    * 1.2.4.6 The system shall allow registered users to add line charts of stocks to posts.
+    * 1.2.4.11 The system shall be able to list comments related to a post.
+    * 1.2.5.1 The system shall include badges which gain new abilities to users.
+    * 1.2.5.2 The system shall have a badge type called "High-liked".
+    * 1.2.5.3 The system shall have a badge type called "Cretager".
+
+* **Non Functional Requirements**
+    * 2.1.1 The application shall be available for Web and Mobile platforms.
+    * 2.1.2 The web application shall be available for web browsers supporting ES6.
+    * 2.1.3. The web application shall support FHD (1920x1080) or higher resolutions, ensuring that all charts and graphs are rendered at a minimum resolution of 1080p for clarity and detail.
+    * 2.1.4 The mobile application shall be available for Android(API 33 or higher) operating systems.
+    * 2.1.5 The mobile application shall support portrait orientation on mobile devices.
+    * 2.1.6 The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
+    * 2.1.1 Application shall be available in English Language.
+    * 2.3.3 User shall verify their email addresses after signing up to ensure the validity of accounts before logging into the system.
+    * 2.6.1 The application shall load within 3 seconds under normal network conditions.
+
+For the complete list of requirements, refer [here](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451) please.
+
+## 7 Individual Contribution Report
+
+### Cem Güngör
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
+
+### Oğuz Pançuk
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
+
+### Rukiye Aslan
+
+* **Responsibilities:** I was in the backend team and mainly responsible for Dockerization of the project, managing database connections, and implementing the endpoints needed. Also, usually setting time for meetings.
+* **Main contributions:**
+    * Developed and implemented the backend API endpoints for user authentication (login, registration, email verification).
+    * Designed and implemented the database schema for user accounts and other essential data.
+    * Containerized the backend application and database using Docker for consistent deployment.
+    * Configured and managed the database connection within the Dockerized environment.
+    * Containerized the frontend application and database using Docker for consistent deployment and tests on local machine.
+    
+* **Code-related significant issues:**
+    * **Resolved Issue #257:**  Dockerize the backend application. ([PR](https://github.com/bounswe/bounswe2024group2/pull/278))
+    * **Resolved Issue #295:**  Add registration endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
+    * **Resolved Issue #296:**  Add login endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
+    * **Resolved Issue #297:**  Added email verification endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
+* **Non-code-related significant issues:**
+    * **Organized and documented the lab reports, meeting notes for the whole and backend team.**
+    * **Assisted in the creation and updating of the non functional requirements, sequence diagrams, ensuring accurate representation of responsibilities.**
+* **Pull requests:** Pull requests apart from mentioned above
+    * [PR #307](https://github.com/bounswe/bounswe2024group2/pull/307) - Fixed migration inconsistency caused by Django migration dependency.
+    * [PR #333](https://github.com/bounswe/bounswe2024group2/pull/333) - Containerized frontend along with backend application and database for tests on local machine.
+    * [PR #343](https://github.com/bounswe/bounswe2024group2/pull/343) - Fixed registration flow to direct user to verify her/his email.
+    * [PR #344](https://github.com/bounswe/bounswe2024group2/pull/344) - Reflected implementations on  development branch onto main branch after testing on development branch for release.
+
+* **Additional information:** In addition to the tasks I have provided above, I also presented our first customer milestone presentation.
+
+### Furkan Şenkal
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
+### Mahmut Buğra Mert
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
+### Kamil Deniz Coşkuner
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
+### Halil İbrahim Kasapoğlu
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
+### Muhammed Erkam Gökcepınar
+* **Responsibilities:**
+* **Main contributions:**
+* **Code-related significant issues:**
+* **Non-code-related significant issues:**
+* **Pull requests:**
+* **Additional information:**
