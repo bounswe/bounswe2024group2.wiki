@@ -13,19 +13,19 @@
 
 
 ## Table of contents
-   * 1. **Introduction**
-   * 2. **Project Status**
-   * 3. **Customer Feedback & Reflections**
-   * 4. **Deliverables**
-   * 5. **Evaluations**
+   * 1 **Introduction**
+   * 2 **Project Status**
+   * 3 **Customer Feedback & Reflections**
+   * 4 **Deliverables**
+   * 5 **Evaluations**
      
       * 5.1 Evaluation of Tools
       * 5.2 Evaluation of Processes
       * 5.3 Evaluation of Status of Deliverables
 
-   * 6. **Requirements Addressed**
+   * 6 **Requirements Addressed**
                
-   * 7. **Individual Contributions**
+   * 7 **Individual Contributions**
 
 ### Executive Summary
 
