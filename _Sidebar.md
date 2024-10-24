@@ -23,14 +23,16 @@
 ### ⚙️ Backend Meetings
 * [1st Meeting, 13.10.2024-14.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Meeting-%231)
 
-## 📑 Project Documents
+## 📝 Milestone Reports
+* [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)
 
+## 📑 Project Documents
 ### 📋 Requirements & Elicitation
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 * [Draft Requirements](#)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions-(CMPE451))
 
-### 📝 Scenarios & Mockups
+### ✏️  Scenarios & Mockups
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)
 * [Mockups](#)
 
