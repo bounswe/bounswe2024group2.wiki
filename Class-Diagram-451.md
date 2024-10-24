@@ -1,4 +1,5 @@
 ```mermaid
+
 classDiagram
     class User {
         -int id
@@ -161,4 +162,6 @@ classDiagram
     RegisteredUser <|-- Admin : extends
     User <|-- RegisteredUser : extends
     User <|-- GuestUser : extends
+    RegisteredUser "1" --> "0..*" Portfolio :has 
+    RegisteredUser "1" --> "0..*" Comment :has 
 ```
