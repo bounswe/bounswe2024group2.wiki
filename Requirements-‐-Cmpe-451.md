@@ -79,7 +79,7 @@
 
 #### 1.2.2 Portfolio
 * 1.2.2.1 Portfolios should be created by the users by entering purchase price and quantity of stock. 
-* 1.2.2.2 Protfolios shall include one or more stock.
+* 1.2.2.2 Portfolios shall include one or more stock.
 
 #### 1.2.3 News
 * 1.2.3.1 The system shall include news about stocks.
