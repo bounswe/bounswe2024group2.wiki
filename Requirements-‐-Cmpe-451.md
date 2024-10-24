@@ -123,7 +123,7 @@
 * 2.1.3. The web application shall support FHD (1920x1080) or higher resolutions, ensuring that all charts and graphs are rendered at a minimum resolution of 1080p for clarity and detail.
 * 2.1.4 The mobile application shall be available for Android(API 33 or higher) operating systems.
 * 2.1.5 The mobile application shall support portrait orientation on mobile devices.
-* 2.1.6. The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
+* 2.1.6 The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
 
 ### **2.2 Supported Languages**
 * 2.1.1 Application shall be available in English Language
