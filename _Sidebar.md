@@ -37,7 +37,7 @@
 * [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)
 
 ### 🗂 Plan & Roles
-* [Project Plan](#)
+* [Project Plan](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451)
 
 ### 📊 Diagrams
