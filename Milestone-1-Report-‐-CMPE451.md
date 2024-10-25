@@ -242,12 +242,21 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 ## 7 Individual Contribution Report
 
 ### Cem Güngör
-* **Responsibilities:**
+* **Responsibilities:** I was in the backend team and mainly responsible for onboarding processes, and swagger. Also I've designed user scenarios and use case diagrams
 * **Main contributions:**
+    * Developed and implemented backend Logout endpoint and swagger documentation
+    * Using scenarios and requirements draw use case diagrams
+    * Created user scenarios 
 * **Code-related significant issues:**
-* **Non-code-related significant issues:**
-* **Pull requests:**
-* **Additional information:**
+    * **Resolved Issue #295:**  Add registration endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
+    * **Resolved Issue #296:**  Add login endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
+    * **Resolved Issue #297:**  Added email verification endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
+    * **Resolved Issue #256:**  Add swagger. ([PR](https://github.com/bounswe/bounswe2024group2/pull/280))
+    * **Resolved Issue #298:**  Add logout endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/331))
+**Non-code-related significant issues:**
+    * **Documented meeting notes for both labs and backend meetings**
+    * **Assisted in the creation and updating of the use case diagrams, user scenarios and mobile mockups**
+
 
 ### Rukiye Aslan
 
