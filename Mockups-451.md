@@ -40,4 +40,14 @@
 ### News Page
 <img width="362" alt="News" src="https://github.com/user-attachments/assets/6f20ff7b-aebd-4fca-a513-f846b3c8eac9">
 
+### Portfolio Page
+<img width="324" alt="mobile portfolio mockup" src="https://github.com/user-attachments/assets/78364660-73be-421f-a6b9-be089857e2a9">
+
+### Portfolio Add Stock Page
+<img width="339" alt="mobile portfolio add mockup" src="https://github.com/user-attachments/assets/2fb56e86-cf48-4458-ba2c-6adafeb12100">
+
+### Markets Page
+<img width="313" alt="mobile markets mockup" src="https://github.com/user-attachments/assets/10b8eb93-231b-425d-8d91-ff164b47d5b6">
+
+
 </details>
