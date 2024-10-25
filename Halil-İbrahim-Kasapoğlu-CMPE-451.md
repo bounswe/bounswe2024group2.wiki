@@ -45,7 +45,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 | Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
 | --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ |
-| Attended Lab Meeting #1                       | meeting       | 2 hours   | completed  | --                                                           |
+| Attended Lab Meeting #2                      | meeting       | 2 hours   | completed  | --                                                           |
 | Attended General Meeting #1                   | meeting       | 2 hour    | completed  | --                                                           |
 | Take Meeting Notes of General Meeting #1                   | meeting       | 2 hour    | completed  | --                                                           |
 | Create the First Draft of the Requirements - Glossary | wiki          | 2 hours   | completed  | [#238](https://github.com/bounswe/bounswe2024group2/issues/238) |
@@ -59,16 +59,23 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 <details>
 <summary>Week 3</summary>
 
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+| Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
+| --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ |
+| Attended Lab Meeting #3                      | meeting       | 2 hours   | completed  | --                                                           |
+| Attended General Meeting #2                   | meeting       | 2 hour    | completed  | --                                                           |
+| Create Class Diagrams | design          | 2 hours   | completed  | [#275](https://github.com/bounswe/bounswe2024group2/issues/275) |
+| Configure K8s Environment For Droplets                     | research & devops     | 8 hours   | completed | [#270](https://github.com/bounswe/bounswe2024group2/issues/270) |
+| Configure Droplets On Digital Ocean                          | devops  | 4 hour    | completed  | [#260](https://github.com/bounswe/bounswe2024group2/issues/260)                                                         |
+| Create a Public Registry for Images                          | devops  | 4 hour    | completed  | [#292](https://github.com/bounswe/bounswe2024group2/issues/292)       
+|
+  
+
 
 </details>
 
 <details>
 <summary>Week 4</summary>
-
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
+a
 
 </details>
 
