@@ -15,7 +15,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 ||||||||||
 | 🚀  **Repository**    ||||||||||
 | ☑️ Milestones | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
-| ☑️ CmpE 352 Archive | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
+| ☑️ CmpE 352 Archive | 🟩 C | ⬜ N | ⬜ N | 🟩 C | 🟦 R | ⬜ N | ⬜ N | ⬜ N |
 | ☑️ Readme | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟩 C | ⬜ N | ⬜ N |
 | ☑️ Personal Pages| 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I | 🟨 I |
 | ☑️ Meeting Note Documentation | 🟩 C | 🟩 C | ⬜ N | ⬜ N | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
@@ -67,9 +67,9 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ General Design | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C |
 ||||||||||
 | 🚀  **Mobile Implementation**    ||||||||||
-| ☑️ React-Native Framework Research | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N |
-| ☑️ Api Connection | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N |
-| ☑️ Mock Data | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N |
+| ☑️ React-Native Framework Research | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N |
+| ☑️ Api Connection | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
+| ☑️ Mock Data | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N | ⬜ N |
 | ☑️ Login Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟩 C | ⬜ N | ⬜ N |
 | ☑️ Forgot Password Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
 | ☑️ Home Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N | ⬜ N |
