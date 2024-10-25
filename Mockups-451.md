@@ -7,13 +7,19 @@
 ![Login Web](https://github.com/user-attachments/assets/cbe5f9d1-0400-477f-ae7b-0d295dcc18dd)
 
 ### Profile Page
+![Profile Page](https://github.com/user-attachments/assets/949d22ab-a740-4b55-b9bc-64d267c52633)
+
 
 ### Home Page
+![Home Page](https://github.com/user-attachments/assets/87ad0bd9-a74c-405b-abc7-ec2a332d3f69)
+
 
 ### Community Page
 ![Community Web](https://github.com/user-attachments/assets/26ba0127-cf2d-4138-8feb-4e0219e1bfc2)
 
 ### Post Modal
+![Post Modal](https://github.com/user-attachments/assets/97f17c0b-615d-4b3d-81d0-5f34c6c655a3)
+
 
 ### News Page
 ![News Web](https://github.com/user-attachments/assets/c890b876-c7da-4608-8cda-d1bead393c50)
