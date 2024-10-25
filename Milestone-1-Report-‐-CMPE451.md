@@ -308,12 +308,28 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
   * I contributed to the preparation of the requirements, and I prepared and documented the [lab report 4](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%234) and [lab meeting note 2](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024).
 
 ### Mahmut Buğra Mert
-* **Responsibilities:**
+* **Responsibilities:** I am in the frontend team. My responsibility was creating mock markets page for demo to explain futures of our web page to customers. Additionally, I created the Project Plan. Took part in creating Sequence Diagrams, writing User Requirements, taking some of the meeting notes, researching and reviewing issues.
 * **Main contributions:**
+
+    * Created mock Markets and Stocks page.
+    * Created Project Plan.
+    * Created first draft of User Requirements.
+    * Created half of the Sequence Diagrams.
+    * Created initial mock page for Login.
 * **Code-related significant issues:**
+
+    * Issue [#269](https://github.com/bounswe/bounswe2024group2/issues/269). Initial mock Login page.
+    * Issue [#316](https://github.com/bounswe/bounswe2024group2/issues/316). Market and Stocks page.
 * **Non-code-related significant issues:**
+
+    * Issue [#246](https://github.com/bounswe/bounswe2024group2/issues/246). First draft of User Requirements.
+    * Issue [#247](https://github.com/bounswe/bounswe2024group2/issues/247). Project Plan.
+    * Issue [#274](https://github.com/bounswe/bounswe2024group2/issues/274). Sequence Diagrams.
 * **Pull requests:**
-* **Additional information:**
+
+    * PR [#286](https://github.com/bounswe/bounswe2024group2/pull/286). Mock Login page.
+    * PR [#336](https://github.com/bounswe/bounswe2024group2/pull/336). Market and Stocks page.
+* **Additional information:** I attended nearly all of the labs and meetings. I took one lab report and one meeting notes. Made W3C researchs, and reviewed issues. For my weekly efforts, see my [personal page](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE451).
 ### Kamil Deniz Coşkuner
 * **Responsibilities:** I am a member of the frontend team. My duties involve developing and configuring the frontend part of our project repository.
 * **Main contributions:**
