@@ -40,6 +40,8 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 | --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ 
 | Attend Lab #2                     | meeting       | 2 hours  | completed | --    |
 | Review personal page of Halil İbrahim Kasapoğlu | review        | 10 mins   | completed | [#232](https://github.com/bounswe/bounswe2024group2/issues/232) |
+| Archieve 352 wiki home page | wiki | 10 mins | completed | [#227](https://github.com/bounswe/bounswe2024group2/issues/227) | 
+| Creat personal page | wiki | 10 mins | completed | [#228](https://github.com/bounswe/bounswe2024group2/issues/228) | 
 
 </details>
 
@@ -48,6 +50,8 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+| Create User Reqirements| requirement    | 2 hour | completed | [#246](https://github.com/bounswe/bounswe2024group2/issues/246) |
+| Create W3C standards| research| 2 hour | completed | [#248](https://github.com/bounswe/bounswe2024group2/issues/248)
 
 </details>
 
@@ -56,6 +60,8 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+| Implement mock Login  | frontend   | 1 hour | completed | [#269](https://github.com/bounswe/bounswe2024group2/issues/269) | 
+|Create Sequence Diagrams|design|2 hours|completed|[#274](https://github.com/bounswe/bounswe2024group2/issues/274)|
 
 </details>
 
@@ -64,6 +70,8 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
+|Document weekly efforts| wiki| 2 hours| completed| [#284](https://github.com/bounswe/bounswe2024group2/issues/284)|
+|Implement Market and Stocks Page| frontend| 6 hours|completed|[#316](https://github.com/bounswe/bounswe2024group2/issues/316)|
 
 </details>
 
