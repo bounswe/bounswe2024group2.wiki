@@ -98,7 +98,7 @@ We presented our work for milestone 1 to the customer on October 22nd, 2024. Her
 | Meeting Notes (1st)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)        |
 | Meeting Notes (2nd)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-10.10.2024)        |
 | Meeting Notes (3rd)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-17.10.2024)        |
-| Meeting Notes (4th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%234)        |
+| Meeting Notes (4th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-19.10.2024)        |
 | Meeting Notes (5th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%235)        |
 | Milestone 1 Report    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)        |
 
