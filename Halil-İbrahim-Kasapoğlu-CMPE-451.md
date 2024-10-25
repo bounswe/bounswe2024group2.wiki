@@ -66,8 +66,7 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Create Class Diagrams | design          | 2 hours   | completed  | [#275](https://github.com/bounswe/bounswe2024group2/issues/275) |
 | Configure K8s Environment For Droplets                     | research & devops     | 8 hours   | completed | [#270](https://github.com/bounswe/bounswe2024group2/issues/270) |
 | Configure Droplets On Digital Ocean                          | devops  | 4 hour    | completed  | [#260](https://github.com/bounswe/bounswe2024group2/issues/260)                                                         |
-| Create a Public Registry for Images                          | devops  | 4 hour    | completed  | [#292](https://github.com/bounswe/bounswe2024group2/issues/292)       
-|
+| Create a Public Registry for Images                          | devops  | 4 hour    | completed  | [#292](https://github.com/bounswe/bounswe2024group2/issues/292)       |
   
 
 
@@ -75,7 +74,24 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 
 <details>
 <summary>Week 4</summary>
-a
+
+
+| Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
+| --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ |
+| Attended Lab Meeting #4                      | meeting       | 2 hours   | completed  | --                                                           |
+| Attended General Meeting #3                   | meeting       | 2 hour    | completed  | --                                                           |
+| Attended General Meeting #4                   | meeting       | 2 hour    | completed  | --                                                           |
+| Created Web Mockups for Home, Post Creation and Profile View  | design & web      | 4 hours   | completed  | [#358](https://github.com/bounswe/bounswe2024group2/issues/358) |
+| Created Web Community Page Components & Mock Data                   | web     | 12 hours   | completed | [#338](https://github.com/bounswe/bounswe2024group2/issues/338) |
+| Created Web Portfolio Page Components & Mock Data                          | web  | 12 hour    | completed  | [#302](https://github.com/bounswe/bounswe2024group2/issues/302)                                                         |
+| Created Web News Page Components & Mock Data                         | web  | 8 hour    | completed  | [#290](https://github.com/bounswe/bounswe2024group2/issues/290)       |
+| Created the Navbar and organized tabs under them | web | 4 hour | completed | [#289](https://github.com/bounswe/bounswe2024group2/issues/289) |
+| Restyled the Navbar with Logo | web | 2 hour | completed | [#311](https://github.com/bounswe/bounswe2024group2/issues/311) |
+| Created a Dockerfile for Web | web & devops | 2 hour | completed | [#287](https://github.com/bounswe/bounswe2024group2/issues/287) |
+| Created a Quickstart documentation for WEB and API on local and stated remote addresses | wiki | 2 hour | completed | [#287](https://github.com/bounswe/bounswe2024group2/issues/287)| 
+| Created auto deploy yaml files using Github Actions | devops | 4 hour | completed | [#268](https://github.com/bounswe/bounswe2024group2/issues/268) |
+| Deployed the actual app | devops | 1 hour | completed | [#266](https://github.com/bounswe/bounswe2024group2/issues/266) |
+|
 
 </details>
 
