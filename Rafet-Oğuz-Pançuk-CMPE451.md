@@ -41,6 +41,8 @@ Hello! I am Rafet Oğuz Pançuk, a senior Computer Engineering student at Bogazi
 | Attended Lab #3 | meeting | 2h | completed |  | 
 | Attended Meeting #2       | meeting   | 2h   | completed |  |
 | Add General Meeting #2 Notes | documentation   | 1h  | completed |[276](https://github.com/bounswe/bounswe2024group2/issues/276)|
+| Attended Backend Meeting #1       | meeting   | 2h   | completed |  |
+| Add Backend Meeting #1 Notes | documentation   | 1h  | completed |[281](https://github.com/bounswe/bounswe2024group2/issues/281)|
 
 
 </details>
@@ -52,8 +54,7 @@ Hello! I am Rafet Oğuz Pançuk, a senior Computer Engineering student at Bogazi
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Lab #4 | meeting | 2h | completed |  | 
 | Attended Meeting #3       | meeting   | 2h   | completed |  |
-| Attended Backend Meeting #1       | meeting   | 2h   | completed |  |
-| Add Backend Meeting #1 Notes | documentation   | 1h  | completed |[281](https://github.com/bounswe/bounswe2024group2/issues/281)|
+| Attended Meeting #4       | meeting   | 2h   | completed |  |
 | Create Mobile Onboarding Mockups | documentation   | 1h  | in progress |[277](https://github.com/bounswe/bounswe2024group2/issues/277)|
 | Create Missing Mobile Mockups | documentation   | 1h  | in progress |[359](https://github.com/bounswe/bounswe2024group2/issues/359)|
 
