@@ -36,7 +36,7 @@ I am Furkan Şenkal, a senior computer engineering student at Boğaziçi Univers
 | Documented Lab #2 meeting notes | wiki   | 30m | completed |[230](https://github.com/bounswe/bounswe2024group2/issues/230)|
 | Created Personal Page       | documentation   | 30m  | in progress |[229](https://github.com/bounswe/bounswe2024group2/issues/229)|
 | Researched on W3C Standards       | research   | 1h  | in progress |[244](https://github.com/bounswe/bounswe2024group2/issues/244)|
-| Created RAM Page      | planning   | 1h  | in progress |[245](https://github.com/bounswe/bounswe2024group2/issues/245)|
+| Created RAM Page      | planning   | 30m  | in progress |[245](https://github.com/bounswe/bounswe2024group2/issues/245)|
 
 </details>
 
@@ -50,7 +50,7 @@ I am Furkan Şenkal, a senior computer engineering student at Boğaziçi Univers
 | Created user scenarios | wiki   | 4h | completed |[251](https://github.com/bounswe/bounswe2024group2/issues/251)|
 | Initialized Mobile Development Environment | mobile   | 4h | completed |[263](https://github.com/bounswe/bounswe2024group2/issues/263)|
 | Initialized Git Environment for Mobile | mobile   | 1h | completed |[267](https://github.com/bounswe/bounswe2024group2/issues/267)|
-| Created use case diagrams | design  | 1h | completed |[279](https://github.com/bounswe/bounswe2024group2/issues/279)|
+| Created use case diagrams | design  | 5h | completed |[279](https://github.com/bounswe/bounswe2024group2/issues/279)|
 </details>
 
 <details>
