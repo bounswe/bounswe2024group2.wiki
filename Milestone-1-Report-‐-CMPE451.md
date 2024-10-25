@@ -3,9 +3,9 @@
 ## Contributors
 
 * **Cem Güngör**
-* **Oğuz Pançuk**
 * **Rukiye Aslan**
 * **Furkan Şenkal**
+* **Rafet Oğuz Pançuk**
 * **Mahmut Buğra Mert**
 * **Kamil Deniz Coşkuner**
 * **Halil İbrahim Kasapoğlu**
