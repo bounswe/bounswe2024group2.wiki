@@ -93,7 +93,16 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Created a Quickstart documentation for WEB and API on local and stated remote addresses | wiki | 2 hour | completed | [#287](https://github.com/bounswe/bounswe2024group2/issues/287)| 
 | Created auto deploy yaml files using Github Actions | devops | 4 hour | completed | [#268](https://github.com/bounswe/bounswe2024group2/issues/268) |
 | Deployed the actual app | devops | 1 hour | completed | [#266](https://github.com/bounswe/bounswe2024group2/issues/266) |
-|
+
+Reviewed following PRs
+| Reviewed Change                                          | Platform | Time  | Status     | Pull Request                                        |
+|---------------------------------------------------------|----------|-------|------------|-----------------------------------------------------|
+| Registration flow fix                                   | frontend | 30 min| completed  | [#343](https://github.com/bounswe/bounswe2024group2/pull/343) |
+| Markets section added                                   | web      | 30 min| completed  | [#336](https://github.com/bounswe/bounswe2024group2/pull/336) |
+| Signout and register error messages added               | frontend | 30 min| completed  | [#327](https://github.com/bounswe/bounswe2024group2/pull/327) |
+| Login functionality requests added                      | frontend | 30 min| completed  | [#323](https://github.com/bounswe/bounswe2024group2/pull/323) |
+| Login layout feature added                              | frontend | 30 min| completed  | [#315](https://github.com/bounswe/bounswe2024group2/pull/315) |
+| Admin import removal for migration inconsistency fix    | backend  | 30 min| completed  | [#307](https://github.com/bounswe/bounswe2024group2/pull/307) |
 
 </details>
 
