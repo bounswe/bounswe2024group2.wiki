@@ -55,7 +55,7 @@ Hello! I am Rafet Oğuz Pançuk, a senior Computer Engineering student at Bogazi
 | Attended Lab #4 | meeting | 2h | completed |  | 
 | Attended Meeting #3       | meeting   | 2h   | completed |  |
 | Attended Meeting #4       | meeting   | 2h   | completed |  |
-| Connect Database to API.  | backend   | 2h  | waiting for review |[255](https://github.com/bounswe/bounswe2024group2/issues/255)|
+| Connect Database to API   | backend   | 2h  | waiting for review |[255](https://github.com/bounswe/bounswe2024group2/issues/255)|
 | Create Mobile Onboarding Mockups | documentation   | 1h  | waiting for review |[277](https://github.com/bounswe/bounswe2024group2/issues/277)|
 | Create Missing Mobile Mockups | documentation   | 1h  | completed |[359](https://github.com/bounswe/bounswe2024group2/issues/359)|
 
