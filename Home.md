@@ -23,6 +23,8 @@ We are developing a platform which you can create interactive forums about finan
 
 ### ⚙️ Backend Meetings
 * [1st Meeting, 13.10.2024-14.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Meeting-%231)
+* [2nd Meeting, 18.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Meeting-%232)
+
 
 
 ## 👥 Team
