@@ -41,6 +41,16 @@
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
+### Related Mockups
+#### Community Page
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/0dc5d56c-ac6b-4e56-a378-d8549b239d5c">
+
+#### User Profile Page
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/f69d1cfb-7b66-45a5-8527-0bba8cc51d6f">
+
+#### Register
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/9c393644-a11d-41f8-8464-cfb92a4b3bd5">
+
 </details>
 
 ## Scenario 2
@@ -95,6 +105,17 @@ Temel Kazıcı, a 54 year old ship captain who has 30 years of experience in the
 
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
+
+### Related Mockups
+#### Registers 
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/4c1c0736-37f9-4dd2-b24e-aa758a232ea1">
+
+#### User Profile
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/ccbff8f6-8434-4a7f-ad1a-eb41b000cffb">
+
+#### Create portfolio
+<img width="324" alt="image" src="https://github.com/user-attachments/assets/987f64ef-496f-4562-bb97-b9b2f9413a49">
+
 
 </details>
 
