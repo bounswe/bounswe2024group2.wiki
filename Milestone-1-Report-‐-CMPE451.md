@@ -92,7 +92,7 @@ We presented our work for milestone 1 to the customer on October 22nd, 2024. Her
 | Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)        |
 | Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)        |
 | Use-Case Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)  |
-|  Project Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan)        |
+|  Project Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451)        |
 |  Communication Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)        |
 | RAM        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451) |
 | Meeting Notes (1st)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)        |
