@@ -1,7 +1,7 @@
-### WEB
+# Web Mockups
 
-
-### Mobile
+<details>
+<summary>Mockup List</summary>
 
 # Mobile Mockups
 
