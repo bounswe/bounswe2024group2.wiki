@@ -49,7 +49,11 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Django Framework Research | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I |
 | ☑️ Authentication | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
 | ☑️ Swagger Implementation | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R |
-| ☑️ Database Connection | ⬜ N | 🟥 L | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R|
+| ☑️ Database Connection | ⬜ N | 🟩 C  | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
+| ☑️ Post Implementation | ⬜ N | 🟩 C  | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
+| ☑️ User Implementation | ⬜ N | 🟩 C  | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
+| ☑️ Portfolio Implementation | ⬜ N | 🟩 C  | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C|
+| ☑️ Fetching Data | ⬜ N | 🟩 C  | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
 ||||||||||
 | 🚀  **Web Implementation**    ||||||||||
 | ☑️ React Framework Research | 🟨 I | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
