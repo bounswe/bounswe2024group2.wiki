@@ -342,15 +342,57 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 
 * **Additional information:**
   * I have created the wiki documentation of the lab report 2: (related [issue](https://github.com/bounswe/bounswe2024group2/issues/226)
+
 ### Halil İbrahim Kasapoğlu
-* **Responsibilities:**
+* **Responsibilities:** I was in the frontend team and also managed DevOps/deployment-related issues. I was mainly responsible for portfolio, news, and community pages, and mock data creation for those. In the DevOps part, I was responsible for the deployment, configuration of remote VMs, setting up a k8s environment and auto deploys via GitHub Actions. I also took responsibility for creating the requirements glossary, web mockups, and class diagram preparation.
 * **Main contributions:**
+    * Set up the web community page content: 
+        * Created a community page to list active posts
+        * Created a post view page that can display post content(graphs, text, news) and comments made on them.
+        * Created related mock data
+    * Set up the web news page content:
+        * Created the news page to list recent news
+        * Created related mock data
+    * Set up the web portfolio page content:
+        * Created portfolio/assets creation modals
+        * Created portfolio/assets view page(charts, assets list, portfolio metadata)
+        * Added asset add/remove/update functionalities
+        * Created related mock data
+    * Set up the navbar for web application, enabled routing over pages
+    * Configured Digital Ocean Droplets
+        * Create 2 VMs (master and worker) and set up k8s environment there. 
+    * Configured Github Action Yamls
+        * Created a Public Docker Hub registry
+        * Automated deploys with action yamls that build and push the images to registry and rollouts pods with new ones on commits.
+    * Deployed the application
 * **Code-related significant issues:**
+  
+    - [**Created Community Page Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/338) - *Issue #338*
+    - [**Created Navbar Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/289) - *Issue #289* 
+    - [**Created News Page Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/290) - *Issue #290* 
+    - [**Created Portfolio Page Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/302) - *Issue #302*
+    - [**Created Github Action Yaml Files**](https://github.com/bounswe/bounswe2024group2/issues/268) Issue #268
+
 * **Non-code-related significant issues:**
+    - [**Create Requirements Glossary**](https://github.com/bounswe/bounswe2024group2/issues/238) Issue 238
+    - [**Create Class Diagram**](https://github.com/bounswe/bounswe2024group2/issues/268) Issue 268
+    - [**Create Web Mockups For Profile, Home and Post Creation Pages**](https://github.com/bounswe/bounswe2024group2/issues/358)  Issue #358 
+    - [**Configuration of Deployment Environment utilizing K8s**](https://github.com/bounswe/bounswe2024group2/issues/270) Issue 270
+    - [**Create Quickstart Documentation**](https://github.com/bounswe/bounswe2024group2/issues/272) Issue 272
+
 * **Pull requests:**
-* **Additional information:**
+    - [**Added community page skeleton**](https://github.com/bounswe/bounswe2024group2/pull/339) - *PR #339* 
+    - [**Added portfolio page**](https://github.com/bounswe/bounswe2024group2/pull/309) - *PR #309* 
+    - [**Added news page skeleton**](https://github.com/bounswe/bounswe2024group2/pull/303) - *PR #303*
+    - [**Added navbar skeleton**](https://github.com/bounswe/bounswe2024group2/pull/291) - *PR #291* 
+    - [**Added navbar styles**](https://github.com/bounswe/bounswe2024group2/pull/312) - *PR #312* 
+    - [**Added not found page**](https://github.com/bounswe/bounswe2024group2/pull/321) - *PR #321* 
+
+* **Additional information:** I have taken part in some other misc stuff like adding some meeting notes or reviewing other issues. Some fixing PRs and other issues have also not been added here since they are not significant. To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
+
+
 ### Muhammed Erkam Gökcepınar
-* **Responsibilities:** I am part of the mobile team and responsible for configuration and implementation of the mobile application and designing general structure of the project. 
+* **Responsibilities:** I am part of the mobile team and responsible for the configuration and implementation of the mobile application and designing the general structure of the project. 
 
 * **Main contributions:** 
 
