@@ -22,6 +22,7 @@
 
 ### ⚙️ Backend Meetings
 * [1st Meeting, 13.10.2024-14.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Meeting-%231)
+* [2nd Meeting, 18.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Meeting-%232)
 
 ## 📝 Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)
