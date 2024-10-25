@@ -33,7 +33,7 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 | Attended Meeting #1       | meeting   | 2h   | completed | --        |
 | Reviewed Meeting Notes of Furkan Şenkal       | review   | 30m  | completed |[230](https://github.com/bounswe/bounswe2024group2/issues/230)|
 | Take Lab Report Notes       | documentation   | 2h  | completed |[225](https://github.com/bounswe/bounswe2024group2/issues/225)|
-| Create Personal Page       | documentation   | 30m  | in progress |[223](https://github.com/bounswe/bounswe2024group2/issues/223)|
+| Create Personal Page       | documentation   | 30m  | completed |[223](https://github.com/bounswe/bounswe2024group2/issues/223)|
 
 </details>
 
@@ -42,6 +42,13 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Lab #3      | meeting   | 2h    | completed | --        |
+| Research W3 Standards       | research   | 2h  | completed |[250](https://github.com/bounswe/bounswe2024group2/issues/250)|
+| Create User Scenarios      | design   | 4h  | completed |[251](https://github.com/bounswe/bounswe2024group2/issues/251)|
+| Financial API Research     | research   | 2h  | completed |[254](https://github.com/bounswe/bounswe2024group2/issues/254)|
+| Attended Backend Meeting #1      | meeting   | 4h    | completed | --        |
+| Initialize Swagger Documentation     | backend   | 2h  | completed |[256](https://github.com/bounswe/bounswe2024group2/issues/256)|
+
 
 </details>
 
@@ -50,6 +57,19 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #3       | meeting   | 2h   | completed | --        |
+| Attended Meeting #4       | meeting   | 2h   | completed | --        |
+| Take Meeting Notes #3      | documentation   | 1h  | completed |[285](https://github.com/bounswe/bounswe2024group2/issues/285)|
+| Attended Backend Meeting #2       | meeting   | 4h   | completed | --        |
+| Take Backend Meeting Notes #2     | documentation   | 1h   | completed | [299](https://github.com/bounswe/bounswe2024group2/issues/299)|
+| Create Use Case Diagrams      | design   | 6h  | completed |[279](https://github.com/bounswe/bounswe2024group2/issues/279)|
+| Implement Registration Endpoint     | backend   | 1.5h  | completed |[295](https://github.com/bounswe/bounswe2024group2/issues/295)|
+| Implement Login Endpoint     | backend   | 1.5h  | completed |[296](https://github.com/bounswe/bounswe2024group2/issues/296)|
+| Implement Email Verification     | backend   | 1.5h  | completed |[297](https://github.com/bounswe/bounswe2024group2/issues/297)|
+| Update User Scenarios      | design   | 1h  | completed |[294](https://github.com/bounswe/bounswe2024group2/issues/294)|
+
+
+
 
 </details>
 
@@ -60,6 +80,9 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 
 </details>
+
+<details>
+<summary>Upcoming Weeks</summary>
 
 <details>
 <summary>Week 6</summary>
@@ -98,4 +121,5 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 
 
+</details>
 </details>
