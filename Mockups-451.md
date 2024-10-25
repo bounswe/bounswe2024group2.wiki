@@ -2,6 +2,7 @@
 
 <details>
 <summary>Mockup List</summary>
+</details>
 
 ### Log In Page
 
