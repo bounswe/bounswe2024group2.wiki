@@ -64,11 +64,12 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 | Take Backend Meeting Notes #2     | documentation   | 1h   | completed | [299](https://github.com/bounswe/bounswe2024group2/issues/299)|
 | Create Use Case Diagrams      | design   | 6h  | completed |[279](https://github.com/bounswe/bounswe2024group2/issues/279)|
 | Implement Registration Endpoint     | backend   | 1.5h  | completed |[295](https://github.com/bounswe/bounswe2024group2/issues/295)|
+| Implement Logout Endpoint     | backend   | 1.5h  | completed |[298](https://github.com/bounswe/bounswe2024group2/issues/298)|
 | Implement Login Endpoint     | backend   | 1.5h  | completed |[296](https://github.com/bounswe/bounswe2024group2/issues/296)|
 | Implement Email Verification     | backend   | 1.5h  | completed |[297](https://github.com/bounswe/bounswe2024group2/issues/297)|
 | Update User Scenarios      | design   | 1h  | completed |[294](https://github.com/bounswe/bounswe2024group2/issues/294)|
-
-
+| Reviewed Research of Rukiye Aslan       | review   | 30m  | completed |[239](https://github.com/bounswe/bounswe2024group2/issues/239)|
+| Reviewed Draft of Requirements       | review   | 30m  | completed |[242](https://github.com/bounswe/bounswe2024group2/issues/242)|
 
 
 </details>
@@ -78,6 +79,11 @@ Hello! I am Cem Güngör, a senior Computer Engineering student at Bogazici Univ
 
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
+| Attended Meeting #4       | meeting   | 2h   | completed | --        |
+| Update User Scenarios with Mockups      | design   | 1h  | in progress |[357](https://github.com/bounswe/bounswe2024group2/issues/357)|
+| Add remaining Mockups      | design   | 2h  | in review |[362](https://github.com/bounswe/bounswe2024group2/issues/362)|
+| Create remaining Mockups      | design   | 3h  | done |[360](https://github.com/bounswe/bounswe2024group2/issues/360)|
+| Reviewed Meeting Notes of Rukiye Aslan       | review   | 30m  | completed |[349](https://github.com/bounswe/bounswe2024group2/issues/349)|
 
 </details>
 
