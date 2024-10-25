@@ -22,7 +22,7 @@
 ![Markets Web](https://github.com/user-attachments/assets/30e4eb73-b2cf-45b0-b7c0-e103b40a1049)
 
 ### Portfolio Page
-![Portfolio Web](https://github.com/user-attachments/assets/c34f5dbf-950e-45b9-8cd4-44075285e4b6)
+![Portfolio Web](https://github.com/user-attachments/assets/a0c3fead-1098-4532-bded-afa5c7e38ac4)
 
 </details>
 
