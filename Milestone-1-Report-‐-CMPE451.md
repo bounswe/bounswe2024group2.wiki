@@ -275,12 +275,37 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 * **Additional information:** In addition to the tasks I have provided above, I also presented our first customer milestone presentation.
 
 ### Furkan Şenkal
-* **Responsibilities:**
+* **Responsibilities:** I am a member of the mobile team, my duties involve developing the overall project structure and configuring and implementing the mobile application. 
 * **Main contributions:**
+   
+  * Contributed to user scenarios and usecase diagrams.
+  * Designed and implemented login, register and forgot password page of mobile application.
+  * Made backend connection of login and register pages.
+  * Initialized the git environment for mobile project.
+
 * **Code-related significant issues:**
+
+  * Issue [#267](https://github.com/bounswe/bounswe2024group2/issues/267) : Initialize git environment
+  * Issue [#351](https://github.com/bounswe/bounswe2024group2/issues/351) : Create login page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/317))
+  * Issue [#352](https://github.com/bounswe/bounswe2024group2/issues/352) : Create register page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/319))
+  * Issue [#353](https://github.com/bounswe/bounswe2024group2/issues/353) : Create forgot password page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/318))
+
 * **Non-code-related significant issues:**
-* **Pull requests:**
+
+  * I made a research about W3C standarts. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/244))
+  * I created the user scenarios with my team member @cemgungor1. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/251))
+  * I created and updated the RAM Page. (related issues [1](https://github.com/bounswe/bounswe2024group2/issues/245), [2](https://github.com/bounswe/bounswe2024group2/issues/356),
+  * I created the usecase diagrams with my team member @cemgungor1. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/279))
+  
+* **Pull requests:** PRs apart from above
+
+  * [#334](https://github.com/bounswe/bounswe2024group2/pull/334): Bug fix about flatlist error that comes from mock data.
+  * [#335](https://github.com/bounswe/bounswe2024group2/pull/335): Bug fixes and enhancement of header alignment.
+  * [#337](https://github.com/bounswe/bounswe2024group2/pull/337): Bug fix about navigation stack.
+
 * **Additional information:**
+  * I contributed to the preparation of the requirements, and I prepared and documented the [lab report 4](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%234) and [lab meeting note 2](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024).
+
 ### Mahmut Buğra Mert
 * **Responsibilities:**
 * **Main contributions:**
