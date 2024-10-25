@@ -17,10 +17,9 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 ## Weekly Contributions
 
-### Milestone 1 1️⃣
 
 <details>
-<summary>Week 1</summary>
+<summary>Week 1 (23.09.2024-29.09.2024)</summary>
 
 | Task                                        | Subject       | Duration | Result    | Related Issue                                                 |
 | ------------------------------------------- | ------------- | -------- | --------- | ------------------------------------------------------------ |
@@ -35,7 +34,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 
 
 <details>
-<summary>Week 2</summary>
+<summary>Week 2 (30.09.2024-06.10.2024)</summary>
 
 | Task                                          | Subject       | Duration  | Result     | Related Issue                                                 |
 | --------------------------------------------- | ------------- | --------- | ---------- | ------------------------------------------------------------ 
@@ -45,7 +44,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 </details>
 
 <details>
-<summary>Week 3</summary>
+<summary>Week 3 (07.10.2024-13.10.2024)</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
@@ -53,7 +52,7 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 </details>
 
 <details>
-<summary>Week 4</summary>
+<summary>Week 4 (14.10.2024-20.10.2024)</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
@@ -61,7 +60,46 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 </details>
 
 <details>
-<summary>Week 5</summary>
+<summary>Week 5 (21.10.2024-27.10.2024)</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+
+</details>
+
+#### Milestone 1️⃣
+
+<details>
+<summary>Week 6 (28.10.2024-03.11.2024)</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+
+</details>
+
+<details>
+<summary>Week 7 (04.11.2024-10.11.2024)</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+
+</details>
+
+<details>
+<summary>Week 8 (11.11.2024-17.11.2024)</summary>
+
+</details>
+
+<details>
+<summary>Week 9 (18.11.2024-24.11.2024)</summary>
+
+| Task                        | Subject    | Duration  | Result    | Related Issue |
+| --------------------------  | -------    | --------- | --------- | ------------- | 
+
+</details>
+
+<details>
+<summary>Week 10 (25.11.2024-01.12.2024)</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
@@ -71,36 +109,25 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 #### Milestone 2️⃣
 
 <details>
-<summary>Week 6</summary>
+<summary>Week 11 (02.12.2024-08.12.2024)</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 
 </details>
 
+
 <details>
-<summary>Week 7</summary>
+<summary>Week 12 (09.12.2024-15.12.2024)</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 
 </details>
 
-<details>
-<summary>Week 8</summary>
-
-</details>
 
 <details>
-<summary>Week 9</summary>
-
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-
-</details>
-
-<details>
-<summary>Week 10</summary>
+<summary>Week 13 (16.12.2024-22.12.2024)</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
@@ -108,29 +135,3 @@ Hello there! My name is Mahmut Buğra Mert. I am a senior student at Bogazici Un
 </details>
 
 #### Milestone 3️⃣
-
-<details>
-<summary>Week 11</summary>
-
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-
-</details>
-
-
-<details>
-<summary>Week 12</summary>
-
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-
-</details>
-
-
-<details>
-<summary>Week 13</summary>
-
-| Task                        | Subject    | Duration  | Result    | Related Issue |
-| --------------------------  | -------    | --------- | --------- | ------------- | 
-
-</details>
