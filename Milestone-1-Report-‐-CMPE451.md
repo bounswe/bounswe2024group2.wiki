@@ -249,14 +249,6 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 * **Pull requests:**
 * **Additional information:**
 
-### Oğuz Pançuk
-* **Responsibilities:**
-* **Main contributions:**
-* **Code-related significant issues:**
-* **Non-code-related significant issues:**
-* **Pull requests:**
-* **Additional information:**
-
 ### Rukiye Aslan
 
 * **Responsibilities:** I was in the backend team and mainly responsible for Dockerization of the project, managing database connections, and implementing the endpoints needed. Also, usually setting time for meetings.
