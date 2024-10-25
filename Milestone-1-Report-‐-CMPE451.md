@@ -46,18 +46,18 @@ In the first week lab of the course, we started to discuss domains that we could
 * Ensuring seamless communication between the frontend, backend, and mobile app.
 
 ## 2 Project Status
-Currently, all project requirements are completed. Mockups and scenarios are created. UML diagrams such as class, sequence, and use case diagrams are created. 
+Currently, all project requirements are written. Mockups and scenarios are created. UML diagrams such as class, sequence, and use case diagrams are created. 
 
 Web app is built and deployed [here](http://159.223.28.163:30001/home). Web application has community, market, news, portfolio, login, registration, and logout functionalities displayed. Among these functionalities, login, registration, and logout are connected to backend and database.
 
 
-Mobile app is built with home page, user profile page with badges, login, registration, and logout functionalities. Among these functionalities, login, registration, and logout are connected to backend and database.
+Mobile app is built with home page, user profile page with badges, login, and registration functionalities. Among these functionalities, login, registration, and logout are connected to backend and database.
 
 As mentioned above, login, registration, email verification and logout endpoints are implemented in the backend. Backend application is connected to database and deployed. Swagger documentation for backend application can be found [here](http://159.223.28.163:30002/docs/).
 
 Frontend, backend, and database are containerized using docker and deployed on DigitalOcean.
 
-Also, a deployment pipeline was implemented for an aoutomated deployment on our development branch called `dev`. Anytime a new pull request is merged into branch dev, the changes are aoutomatically deployed to droplet.
+Also, a deployment pipeline was implemented for an automated deployment on our development branch called `dev`. Anytime a new pull request is merged into branch dev, the changes are automatically deployed to droplet.
 
 ## 3 Customer Feedbacks & Reflections
 We presented our work for milestone 1 to the customer on October 22nd, 2024. Here are the feedbacks and our reflections on the customer presentation:
