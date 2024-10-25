@@ -2,6 +2,28 @@
 
 <details>
 <summary>Mockup List</summary>
+
+### Log In Page
+![Login Web](https://github.com/user-attachments/assets/cbe5f9d1-0400-477f-ae7b-0d295dcc18dd)
+
+### Profile Page
+
+### Home Page
+
+### Community Page
+![Community Web](https://github.com/user-attachments/assets/26ba0127-cf2d-4138-8feb-4e0219e1bfc2)
+
+### Post Modal
+
+### News Page
+![News Web](https://github.com/user-attachments/assets/c890b876-c7da-4608-8cda-d1bead393c50)
+
+### Markets Page
+![Markets Web](https://github.com/user-attachments/assets/30e4eb73-b2cf-45b0-b7c0-e103b40a1049)
+
+### Portfolio Page
+![Portfolio Web](https://github.com/user-attachments/assets/c34f5dbf-950e-45b9-8cd4-44075285e4b6)
+
 </details>
 
 # Mobile Mockups
