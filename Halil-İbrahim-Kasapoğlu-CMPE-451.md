@@ -73,6 +73,8 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 </details>
 
 <details>
+<summary> UPCOMING </summary>
+<details>
 <summary>Week 5</summary>
 
 | Task                        | Subject    | Duration  | Result    | Related Issue |
@@ -145,4 +147,5 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Task                        | Subject    | Duration  | Result    | Related Issue |
 | --------------------------  | -------    | --------- | --------- | ------------- | 
 
+</details>
 </details>
