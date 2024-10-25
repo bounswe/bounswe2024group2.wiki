@@ -66,6 +66,7 @@ I am Furkan Şenkal, a senior computer engineering student at Boğaziçi Univers
 | Created Mobile Register Page       | mobile   | 4h   | completed |[352](https://github.com/bounswe/bounswe2024group2/issues/352)|
 | Created Mobile Forgot Password Page       | mobile   | 2h   | in progress |[353](https://github.com/bounswe/bounswe2024group2/issues/353)|
 | Fixed Bugs in Mobile App       | mobile   | 2h   | completed |[354](https://github.com/bounswe/bounswe2024group2/issues/354)|
+| Updated the RAM Page       | planning   | 3h   | completed |[356](https://github.com/bounswe/bounswe2024group2/issues/356)|
 
 
 </details>
