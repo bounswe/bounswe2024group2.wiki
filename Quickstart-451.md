@@ -57,5 +57,5 @@ After taking the first build and execution, if you want to start the application
 ```
 npm start
 ```
-Then you can start the application in android, following the instructions in the command line.
+Then you can start the application on android in your local, following the instructions in the command line.
 
