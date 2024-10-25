@@ -314,12 +314,34 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 * **Pull requests:**
 * **Additional information:**
 ### Kamil Deniz Coşkuner
-* **Responsibilities:**
+* **Responsibilities:** I am a member of the frontend team. My duties involve developing and configuring the frontend part of our project repository.
 * **Main contributions:**
+   
+  * Created login, register and forgot password mockups for web.
+  * Implemented login, register and forgot password pages of web application.
+  * Implemented backend connection of login and register pages in the web application.
+  * Implemented the access token storing and refreshing logic in the web application.
+  * Initialized the git environment for the frontend project.
+
 * **Code-related significant issues:**
+
+  * Issue [#265](https://github.com/bounswe/bounswe2024group2/issues/265) : Initialize git environment for web development
+  * Issue [#314](https://github.com/bounswe/bounswe2024group2/issues/314) : Create the layout of login, register and forgot password pages of the web app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/315))
+  * Issue [#322](https://github.com/bounswe/bounswe2024group2/issues/322) : Implement login, register and token refresh functionalities (related [PR](https://github.com/bounswe/bounswe2024group2/pull/323))
+
 * **Non-code-related significant issues:**
-* **Pull requests:**
+
+  * I made a research about W3C standarts. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/259))
+  * I made a research about possible graph libraries we can use to show stock data, and created demos for them and shared the demos with other team members. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/252)
+  * I created the login, register, forgot password mockups for the web application. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/283))
+  
+* **Pull requests:** PRs apart from above
+
+  * [#324](https://github.com/bounswe/bounswe2024group2/pull/324): Bug fix about axios library missing from package.json file.
+  * [#327](https://github.com/bounswe/bounswe2024group2/pull/327): Adds success and errors toast messages for login and register.
+
 * **Additional information:**
+  * I have created the wiki documentation of the lab report 2: (related [issue](https://github.com/bounswe/bounswe2024group2/issues/226)
 ### Halil İbrahim Kasapoğlu
 * **Responsibilities:**
 * **Main contributions:**
