@@ -335,3 +335,25 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
   * I generated the apk of our mobile application.
   * I presented the mobile part in the first milestone presentation.
   * I worked on the integration of graphics library in our mobile app, but I can not integrate graphics until the first milestone.
+
+### Rafet Oğuz Pançuk
+* **Responsibilities:** I am part of the backend team and responsible for preparation of elicitation questions and mobile mock up pages.
+
+* **Main contributions:** 
+
+  * Prepared elicitation questions
+  * Designed and created login, register, forgot password, profile, home, community, post, news mobile mock up pages
+  * Connected database to API
+
+* **Non-code-related significant issues:**
+  * Issue [#255](https://github.com/bounswe/bounswe2024group2/issues/255) : Connect Database to API (related [PR](https://github.com/bounswe/bounswe2024group2/pull/278))
+
+* **Non-code-related significant issues:**
+
+  * I designed and created onboarding mobile mock up pages. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/277))
+  * I designed and created home, profile, community, post and news mobile mock up pages. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/359))
+
+* **Additional information:**
+
+  * I designed the general visual structure (colors, mobile layouts) of the application.
+  * I took notes of a general meeting and a backend meeting.
