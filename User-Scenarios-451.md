@@ -164,6 +164,16 @@ Hakkı İşbilir is a 40-year-old engineer working in the defense industry. He i
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
+### Related Mockups
+#### Markets Page
+![image](https://github.com/user-attachments/assets/e1255ad9-8f2e-4747-b198-21ddc8c9a3d3)
+
+#### Community Page
+![image](https://github.com/user-attachments/assets/d012b2e6-1073-40e6-b1eb-185c096800e6)
+
+#### Register Page
+<img width="899" alt="image" src="https://github.com/user-attachments/assets/cd148038-43bb-4f71-8b73-e00b35df2039">
+
 </details>
 
 ## Scenario 4
@@ -221,6 +231,16 @@ Bahar Sonmevsim is 32 years old, works as a mid-level marketing manager for a la
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 
+### Related Mockups
+#### News Page
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/e205dc70-3d2b-41c1-a4e0-ea4966e53d31">
+
+#### Community Page
+<img width="362" alt="image" src="https://github.com/user-attachments/assets/fc84f63f-25f5-4ec5-92c9-ce90758a0f4e">
+
+#### Markets Page 
+<img width="313" alt="image" src="https://github.com/user-attachments/assets/fd7215d6-15b3-4a95-aa1c-c95cf9aaa00c">
+
 </details>
 
 ## Scenario 5
@@ -228,6 +248,7 @@ See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirement
 <p align="left">
   <img src="https://github.com/user-attachments/assets/ea86c1b0-f325-4d14-8756-91727be572c7" width="300" height="300">
 </p>
+
 <summary> Roket Atar </summary>
 
 Roket Atar is a 25-year-old Business Administration graduate who is currently working at an FMCG firm. His usual day includes preparing some documents and slides that the management will analyze, and he tries to find the target audience for upcoming campaigns. After a regular workday, he goes to a fitness club and works out daily. Apart from working out, Roket likes painting and has been doing oil paintings ever since he was a child. He wants to share every little bit of information he learns, so he teaches painting on Sundays, usually close to his home. He is also following financial markets to trade stocks. He’s been trading for the last two years, so he can do his analyses himself. But he’s a lifelong learner, so he never stops reading. He’s been using our website for the last two months and sharing charts of the stocks he has traded in the last couple of days. His posts usually get a lot of likes and attention. One day, he realizes that he finally earned the Cretager badge, he then creates his own tag "TeamRocket" so that other users can also share posts with his tags.
@@ -269,5 +290,18 @@ Roket Atar is a 25-year-old Business Administration graduate who is currently wo
 
 
 See [requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
+
+### Related Mockups
+#### Login Page
+<img width="984" alt="image" src="https://github.com/user-attachments/assets/6e66e84b-4878-44dd-be0e-d9af52828124">
+
+#### Community Page
+![image](https://github.com/user-attachments/assets/bdc9dfbb-a4c5-4e13-84fe-1650869074e8)
+
+#### Post Modal
+![image](https://github.com/user-attachments/assets/810df6e1-0c48-46c7-aaeb-e44ca9f6df8f)
+
+#### Profile Page
+![image](https://github.com/user-attachments/assets/27ac8087-a465-4b54-ab73-7cc87a2c981b)
 
 </details>
