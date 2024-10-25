@@ -4,7 +4,7 @@
 <summary>Mockup List</summary>
 
 ### Log In Page
-![Login Web](https://github.com/user-attachments/assets/cbe5f9d1-0400-477f-ae7b-0d295dcc18dd)
+![Login Web](https://github.com/user-attachments/assets/d9646c49-52ac-41e7-bb9f-58ef169d5cfc)
 
 ### Register Page
 ![Register Web](https://github.com/user-attachments/assets/c7318e44-a08e-4c27-ba9d-8759ce954d05)
