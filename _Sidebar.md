@@ -29,12 +29,11 @@
 ## 📑 Project Documents
 ### 📋 Requirements & Elicitation
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
-* [Draft Requirements](#)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions-(CMPE451))
 
 ### ✏️  Scenarios & Mockups
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)
-* [Mockups](#)
+* [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)
 
 ### 🗂 Plan & Roles
 * [Project Plan](#)
