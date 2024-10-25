@@ -49,7 +49,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Django Framework Research | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I |
 | ☑️ Authentication | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
 | ☑️ Swagger Implementation | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R |
-| ☑️ Database Connection | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L |
+| ☑️ Database Connection | ⬜ N | 🟥 L | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟦 R|
 ||||||||||
 | 🚀  **Web Implementation**    ||||||||||
 | ☑️ React Framework Research | 🟨 I | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
