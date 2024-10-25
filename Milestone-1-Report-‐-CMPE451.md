@@ -345,11 +345,12 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
   * Designed and created login, register, forgot password, profile, home, community, post, news mobile mock up pages
   * Connected database to API
 
-* **Non-code-related significant issues:**
+* **Code-related significant issues:**
   * Issue [#255](https://github.com/bounswe/bounswe2024group2/issues/255) : Connect Database to API (related [PR](https://github.com/bounswe/bounswe2024group2/pull/278))
 
 * **Non-code-related significant issues:**
 
+  * I prepared elicitation questions. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/253))
   * I designed and created onboarding mobile mock up pages. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/277))
   * I designed and created home, profile, community, post and news mobile mock up pages. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/359))
 
