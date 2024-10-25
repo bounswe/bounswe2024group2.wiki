@@ -69,6 +69,7 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | 🚀  **Mobile Implementation**    ||||||||||
 | ☑️ React-Native Framework Research | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N |
 | ☑️ Api Connection | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
+| ☑️ React-Native Structure Change (expo to cli) | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N | ⬜ N |
 | ☑️ Mock Data | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N | ⬜ N |
 | ☑️ Login Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟩 C | ⬜ N | ⬜ N |
 | ☑️ Forgot Password Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
