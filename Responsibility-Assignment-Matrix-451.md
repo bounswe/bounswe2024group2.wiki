@@ -46,28 +46,27 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Use Case Diagrams | ⬜ N | ⬜ N | 🟦 R | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N |
 ||||||||||
 | 🚀  **Backend Implementation**    ||||||||||
-| ☑️ Django Framework Research | 🟨 I | 🟨 I | ⬜ N | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Authentication | 🟦 R | 🟥 L | ⬜ N | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Swagger Implementation | 🟦 R | 🟩 C | ⬜ N | ⬜ N | 🟥 L | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Entity Creations | 🟦 R | 🟥 L | ⬜ N | ⬜ N |  🟩 C | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Database Connection | 🟦 R | 🟦 R | ⬜ N | ⬜ N | 🟥 L | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ SMTP Config | 🟦 R | 🟥 L | ⬜ N | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Semantic Integration | 🟥 L | 🟩 C | ⬜ N | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Django Framework Research | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I |
+| ☑️ Authentication | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | 🟩 C |
+| ☑️ Swagger Implementation | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R |
+| ☑️ Database Connection | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L |
 ||||||||||
 | 🚀  **Web Implementation**    ||||||||||
-| ☑️ React Framework Research | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
-| ☑️ Api Connection | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟥 L |
-| ☑️ Search Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
-| ☑️ Mock Data | ⬜ N | ⬜ N | 🟦 R | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟦 R |
-| ☑️ Authentication UI | ⬜ N | ⬜ N | 🟩 C | 🟥 L | ⬜ N | ⬜ N | ⬜ N | 🟩 C |
-| ☑️ Film List | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
-| ☑️ Navigation Bar | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟥 L |
-| ☑️ Recent Posts | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
-| ☑️ Search Bar | ⬜ N | ⬜ N | 🟦 R | 🟦 R | ⬜ N | ⬜ N | ⬜ N | 🟨 I |
-| ☑️ General Design | ⬜ N | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C |
+| ☑️ React Framework Research | 🟨 I | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Git Environment Initialization | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Api Connection | 🟩 C | ⬜ N | 🟥 L | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Mock Data | 🟥 L | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Authentication UI | 🟦 R | ⬜ N | 🟥 L | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Navigation Bar | 🟥 L | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Markets Page | 🟦 R | ⬜ N | ⬜ N | 🟥 L | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Portfolio Page | 🟥 L | ⬜ N | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ News Page | 🟥 L | ⬜ N | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Community Page | 🟥 L | ⬜ N | 🟦 R | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ General Design | 🟩 C | ⬜ N | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
 ||||||||||
 | 🚀  **Mobile Implementation**    ||||||||||
 | ☑️ React-Native Framework Research | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟨 I | 🟨 I | ⬜ N | ⬜ N |
+| ☑️ Git Environment Initialization | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
 | ☑️ Api Connection | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
 | ☑️ React-Native Structure Change (expo to cli) | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N | ⬜ N |
 | ☑️ Mock Data | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟦 R | 🟥 L | ⬜ N | ⬜ N |
@@ -78,10 +77,9 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 | ☑️ Register Page | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟥 L | 🟦 R | ⬜ N | ⬜ N |
 ||||||||||
 | 🚀  **Deployment**    ||||||||||
-| ☑️ Docker Research | 🟨 I | ⬜ N | ⬜ N | ⬜ N | 🟨 I | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Containarization | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C | ⬜ N | ⬜ N | ⬜ N |
-| ☑️ Deployment To Digital Ocean | 🟥 L | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | 🟩 C | ⬜ N |
-| ☑️ Configure Environment | 🟩 C | 🟩 C | 🟩 C | ⬜ N | 🟩 C | ⬜ N | 🟩 C | ⬜ N |
+| ☑️ Containerization | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
+| ☑️ Deployment To Digital Ocean | 🟥 L | ⬜ N | ⬜ N | ⬜ N | ⬜ N | 🟩 C | ⬜ N | ⬜ N |
+| ☑️ Configure Environment | 🟩 C | 🟩 C | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N | ⬜ N |
 ||||||||||
 | 🚀  **Milestone Reports**    ||||||||||
 | ☑️ Milestone Report #1 | 🟩 C | 🟥 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
