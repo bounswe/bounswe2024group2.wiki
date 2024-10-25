@@ -88,7 +88,7 @@ We presented our work for milestone 1 to the customer on October 22nd, 2024. Her
 | Release Tag    | [0.1.0-alpha](https://github.com/bounswe/bounswe2024group2/releases/tag/customer-milestone-1)       |
 | Requirements       | [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)        |
 | Scenarios      | [Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)        |
-| Mockups       | [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart)        |
+| Mockups       | [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)        |
 | Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)        |
 | Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)        |
 | Use-Case Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)  |
