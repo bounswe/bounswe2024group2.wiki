@@ -148,6 +148,15 @@ After Discord was unreachable, we created WhatsApp groups for sub-groups like ba
 #### 5.1.12 Jitsi
 After Discord was restricted in Turkey, we switched to Jitsi for our weekly meetings as it has provided us with unlimited meeting time.
 
+#### 5.1.13 Kubernetes
+We have used Kubernetes on our deployment VMs as container orchestrators. It allowed us to easily monitor via its dashboard and also provided us with many benefits like DNS through service names, always on pods, and also allowed us to distribute resources as we wished.
+
+#### 5.1.14 GitHub Actions
+We have used GitHub actions as one of our CI/CD tools. It allowed us to automatically deploy dev environment without any additional concerns. It really faster our development process. 
+
+#### 5.1.15 Docker Hub
+We have pushed our images on the public docker hub registry. It allowed us to quickly change the images on dev servers, rollback in need, etc.  Also It helped us to create automated deployment workflows.
+
 ### 5.2 Evaluation of Processes
 
 #### 5.2.1 Pull-request and naming
