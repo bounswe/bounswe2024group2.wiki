@@ -84,5 +84,4 @@ This page contains the Responsibility Assignment Matrix (RAM) for our project. I
 ||||||||||
 | 🚀  **Milestone Reports**    ||||||||||
 | ☑️ Milestone Report #1 | 🟩 C | 🟥 L | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C | 🟩 C |
-
 ||||||||||
