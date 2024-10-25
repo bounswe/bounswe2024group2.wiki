@@ -303,9 +303,35 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 * **Pull requests:**
 * **Additional information:**
 ### Muhammed Erkam Gökcepınar
-* **Responsibilities:**
-* **Main contributions:**
+* **Responsibilities:** I am part of the mobile team and responsible for configuration and implementation of the mobile application and designing general structure of the project. 
+
+* **Main contributions:** 
+
+  * Contributed to system requirements and class diagrams 
+  * Helped to design of the page structure of the app and implementation of the functionalities
+  * Configured the mobile project and solved the initialization errors
+  * Designed and implemented home and profile page of mobile application
+
 * **Code-related significant issues:**
+
+  * Issue [#261](https://github.com/bounswe/bounswe2024group2/issues/261) : Initialize mobile application (related [PR](https://github.com/bounswe/bounswe2024group2/pull/308))
+  * Issue [#305](https://github.com/bounswe/bounswe2024group2/issues/305) : Create home page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/328))
+  * Issue [#325](https://github.com/bounswe/bounswe2024group2/issues/325) : Create profile page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/329))
+
 * **Non-code-related significant issues:**
-* **Pull requests:**
+
+  * I made a research about graphics manipulation tools for web and mobile app. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/241))
+  * I significantly contributed to write requirements in general and wrote the system requirements. (related issues [1](https://github.com/bounswe/bounswe2024group2/issues/242), [2](https://github.com/bounswe/bounswe2024group2/issues/273), [3](https://github.com/bounswe/bounswe2024group2/issues/293))
+  * I have created the account on DigitalOcean. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/258))
+  * I created the class diagrams with my team member @Halil-Ibrahim-Kasapoglu. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/258))
+
+* **Pull requests:** PRs apart from above
+
+  * [#310](https://github.com/bounswe/bounswe2024group2/pull/310): Moving the project structure from Expo to React Native cli
+  * [#341](https://github.com/bounswe/bounswe2024group2/pull/341): Last bug fixes including header and navigation problems
+
 * **Additional information:**
+
+  * I generated the apk of our mobile application.
+  * I presented the mobile part in the first milestone presentation.
+  * I worked on the integration of graphics library in our mobile app, but I can not integrate graphics until the first milestone.
