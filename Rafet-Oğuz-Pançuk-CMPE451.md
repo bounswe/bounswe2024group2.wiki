@@ -28,8 +28,8 @@ Hello! I am Rafet Oğuz Pançuk, a senior Computer Engineering student at Bogazi
 | Task                      | Subject | Duration  | Result | Related Issue |
 | ------------------------- | ------- | --------- | ------ | ------------- | 
 | Attended Meeting #1       | meeting   | 2h   | completed | --        |
-| Create Personal Page       | documentation   | 30m  | waiting for review |[249](https://github.com/bounswe/bounswe2024group2/issues/249)|
-| Prepare the Elicitation Questions | documentation   | 3h  | waiting for review |[253](https://github.com/bounswe/bounswe2024group2/issues/253)|
+| Create Personal Page       | documentation   | 30m  | completed |[249](https://github.com/bounswe/bounswe2024group2/issues/249)|
+| Prepare the Elicitation Questions | documentation   | 3h  | completed |[253](https://github.com/bounswe/bounswe2024group2/issues/253)|
 
 </details>
 
@@ -56,8 +56,8 @@ Hello! I am Rafet Oğuz Pançuk, a senior Computer Engineering student at Bogazi
 | Attended Meeting #3       | meeting   | 2h   | completed |  |
 | Attended Meeting #4       | meeting   | 2h   | completed |  |
 | Connect Database to API.  | backend   | 2h  | waiting for review |[255](https://github.com/bounswe/bounswe2024group2/issues/255)|
-| Create Mobile Onboarding Mockups | documentation   | 1h  | in waiting for review |[277](https://github.com/bounswe/bounswe2024group2/issues/277)|
-| Create Missing Mobile Mockups | documentation   | 1h  | in progress |[359](https://github.com/bounswe/bounswe2024group2/issues/359)|
+| Create Mobile Onboarding Mockups | documentation   | 1h  | waiting for review |[277](https://github.com/bounswe/bounswe2024group2/issues/277)|
+| Create Missing Mobile Mockups | documentation   | 1h  | completed |[359](https://github.com/bounswe/bounswe2024group2/issues/359)|
 
 </details>
 
