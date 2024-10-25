@@ -67,6 +67,8 @@ You can locate me on any of the following platforms, and don't hesitate to reach
 | Configure K8s Environment For Droplets                     | research & devops     | 8 hours   | completed | [#270](https://github.com/bounswe/bounswe2024group2/issues/270) |
 | Configure Droplets On Digital Ocean                          | devops  | 4 hour    | completed  | [#260](https://github.com/bounswe/bounswe2024group2/issues/260)                                                         |
 | Create a Public Registry for Images                          | devops  | 4 hour    | completed  | [#292](https://github.com/bounswe/bounswe2024group2/issues/292)       |
+| Reviewed "new account created on Digital Ocean" | devops | 30 min | completed | [#258](https://github.com/bounswe/bounswe2024group2/issues/258)|
+| Reviewed "Initialize Git Environment for Web Development" | web | 30 min | completed | [#265](https://github.com/bounswe/bounswe2024group2/issues/265) |
   
 
 
