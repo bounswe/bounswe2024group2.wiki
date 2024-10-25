@@ -6,6 +6,9 @@
 ### Log In Page
 ![Login Web](https://github.com/user-attachments/assets/cbe5f9d1-0400-477f-ae7b-0d295dcc18dd)
 
+### Register Page
+![Register Web](https://github.com/user-attachments/assets/c7318e44-a08e-4c27-ba9d-8759ce954d05)
+
 ### Profile Page
 ![Profile Page](https://github.com/user-attachments/assets/949d22ab-a740-4b55-b9bc-64d267c52633)
 
