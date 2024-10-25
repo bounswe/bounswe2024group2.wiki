@@ -4,41 +4,40 @@
 <summary>Mockup List</summary>
 </details>
 
-### Log In Page
-
 # Mobile Mockups
 
 <details>
 <summary>Mockup List</summary>
 
 ### Log In Page
-![Login Mobile](https://github.com/user-attachments/assets/9d1a8b54-a615-4c40-aeb3-37c0484c5146)
+<img width="362" alt="Login" src="https://github.com/user-attachments/assets/043f6084-3db2-44fc-80c6-ce780e157cb0">
 
 ### Sign Up Page
-![Register Mobile](https://github.com/user-attachments/assets/43c1bd23-0da3-46fc-8d66-bbbe8c3189af)
+<img width="362" alt="Register" src="https://github.com/user-attachments/assets/e218ab06-929a-4fac-beab-65166c7c6624">
 
 ### Reset Password Page
-![Forgot Password Mobile](https://github.com/user-attachments/assets/264dd298-1974-4d23-bc68-423b990399d0)
+<img width="362" alt="Forgot" src="https://github.com/user-attachments/assets/a3f202ae-a900-43de-9dbf-6597939f0b5b">
 
 ### Home Page (1st Tab)
-![Home Page Mobile #1](https://github.com/user-attachments/assets/668e4b3f-4d2f-4f41-b183-8edc3dabdb2f)
+<img width="362" alt="Home1" src="https://github.com/user-attachments/assets/6894b9ee-747d-4054-935a-2ef5b22e7505">
 
 ### Home Page (2nd Tab)
-![Home Page Mobile #2](https://github.com/user-attachments/assets/ede54a2f-c7bb-49ce-8241-84cefc496c06)
+<img width="362" alt="Home2" src="https://github.com/user-attachments/assets/9361d2c6-2edf-43e1-9c5e-dd77a23d45b9">
 
 ### Home Page (3rd Tab)
-![Home Page Mobile #3](https://github.com/user-attachments/assets/0658b9df-6d61-43ec-949a-d24c88c44ece)
+<img width="362" alt="Home3" src="https://github.com/user-attachments/assets/78ed18ce-58fb-438a-a7e1-175501237775">
+
 
 ### User Profile Page
-![Profile Mobile](https://github.com/user-attachments/assets/bc975538-8dc1-4fe2-9a01-d44629f22d28)
+<img width="362" alt="Profile" src="https://github.com/user-attachments/assets/e20d4f76-90c6-468b-9d8d-6c82e2c54d7f">
 
 ### Community Page
-![Community Mobile](https://github.com/user-attachments/assets/c4eab2b7-0a2e-4518-aa9e-3e00b8807cbf)
+<img width="362" alt="Community" src="https://github.com/user-attachments/assets/7010ad50-22dc-4ba9-a161-5129fadead57">
 
 ### Create Community Post Form Page
-![Post Mobile](https://github.com/user-attachments/assets/e6ac176e-4b2f-4889-94d2-916fb210b633)
+<img width="362" alt="Post" src="https://github.com/user-attachments/assets/9bd67023-8b9f-4db3-91dc-63b74eb44c24">
 
 ### News Page
-![News Mobile](https://github.com/user-attachments/assets/636ba7f9-46df-4ca3-913f-7787bae8da47)
+<img width="362" alt="News" src="https://github.com/user-attachments/assets/6f20ff7b-aebd-4fca-a513-f846b3c8eac9">
 
 </details>
