@@ -28,6 +28,7 @@
 - Project plan will be uploaded - [Issue](https://github.com/bounswe/bounswe2024group2/issues/247)
 - RAM will be updated - [Issue](https://github.com/bounswe/bounswe2024group2/issues/356)
 - Milestone report will be written - [Issue](https://github.com/bounswe/bounswe2024group2/issues/355)
+- Scenarios will be updated - [Issue](https://github.com/bounswe/bounswe2024group2/issues/357)
 
 
 ## Decisions made 
