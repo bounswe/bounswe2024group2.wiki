@@ -25,7 +25,7 @@ Related issues are as follows:
 * [Mobile](https://github.com/bounswe/bounswe2024group2/issues/373)
 * [Frontend](https://github.com/bounswe/bounswe2024group2/issues/374)
 
-We divided the parts of our W3C standard documentation among teams and prepared our W3C document in a PR.
+We divided the parts of our W3C standard documentation among teams and prepared our W3C document in [this PR](https://github.com/bounswe/bounswe2024group2/pull/372).
 
  Division of responsibilities were as follows:
 * Introduction, Benefits, Requirements: Backend Team (Rukiye, Cem, Oğuz)
