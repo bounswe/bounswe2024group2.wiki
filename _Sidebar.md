@@ -28,6 +28,10 @@
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)
 
 ## 📑 Project Documents
+
+### 📜 Docs
+* [W3C Standard](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation)
+
 ### 📋 Requirements & Elicitation
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions-(CMPE451))
