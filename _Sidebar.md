@@ -5,6 +5,9 @@
 * [Lab Report #2,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%232)
 * [Lab Report #3,08.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%233)
 * [Lab Report #4,15.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%234)
+* [Lab Report #5,05.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%235)
+
+
 
 ## 📆 Meeting Notes
 
