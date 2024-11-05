@@ -29,7 +29,7 @@ We divided the parts of our W3C standard documentation among teams and prepared 
 
  Division of responsibilities were as follows:
 * Introduction, Benefits, Requirements: Backend Team (Rukiye, Cem, Oğuz)
-* How it will be enforced in practice | Frontend:Frontend Team (Halil, Buğra, Deniz)
+* How it will be enforced in practice | Frontend: Frontend Team (Halil, Buğra, Deniz)
 * How it will be enforced in practice | Mobile: Mobile Team (Erkam, Furkan)
 
 
