@@ -15,7 +15,7 @@
 * [1st Meeting, 24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024)
 * [2nd Meeting, 01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024)
 * [3rd Meeting, 08.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/3rd-Lab-Meeting-Report,-08.10.2024)
-* [5th Meeting, 06.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Lab-Meeting-Report,-06.11.2024)
+* [4th Meeting, 06.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/4th-Lab-Meeting-Report,-06.11.2024)
 
 ### 🗓️ General Meetings
 * [1st Meeting, 03.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)
