@@ -11,3 +11,13 @@ Impatient upper class executives who are used to see their actions have immediat
 
 
 ## Scenario 2
+
+### Scenario 2
+### Functionality: Forum & Feed
+### Location: US
+### Time: Night
+### Duration: ~30 minutes
+
+### Demographics:
+
+Upper-middle class Mid-Western people who want to see analysis of current day's stock market and hot topics in US. They use the application at night because they have limited time during day. Since its night, the white light emitted by the phone strain the eyes, hence effect user experience. They require night mode in the app, which can easily be turned on by the press of a button.
