@@ -42,6 +42,7 @@
 
 ### ✏️  Scenarios & Mockups
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)
+* [User Group Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenario-Groups)
 * [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)
 
 ### 🗂 Plan & Roles
