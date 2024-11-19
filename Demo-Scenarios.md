@@ -1,6 +1,6 @@
 ## Scenario 1 - Web User 
 
-
+Market Tiger, who is an executive at MallStreet, has a very fast paced life, where he works 24/7. He's going through lots of reports everyday, and doesn't have time for waiting, he multitasks in every aspect. Since his work stress is high enough, he doesn't check his portfolio through the day. He checks just before the stock market close. But since he's been waiting to check it throughout the day, he can't bear the feeling that his click made nothing. He starts the app checking his portfolio, where sometimes the website shows a loading sign. He then posts his portfolio as a post, with his ideas about stocks so that other users can take advantage of it.
 
 ## Scenario 2 - Mobile User
 
