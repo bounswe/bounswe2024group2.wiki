@@ -1065,28 +1065,38 @@ For our second milestone, we presented the current progress and plans for the pr
   * I presented a part of the milestone 2 demo. I also significantly contributed to the preparation of the milestone 2 report and created related wiki page for it, and I prepared and documented the [meeting notes 9](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%239-(28.11.2024)).
 
 ### Mahmut Buğra Mert
-* **Responsibilities:** I am in the frontend team. My responsibility was creating mock markets page for demo to explain futures of our web page to customers. Additionally, I created the Project Plan. Took part in creating Sequence Diagrams, writing User Requirements, taking some of the meeting notes, researching and reviewing issues.
+
+* **Responsibilities:**
+I was a member of the frontend team for web development. I was responsible for creating Create Post Page, connecting Create Post Page, Post View Page, and Community Page to backend. Also, I was responsible for displaying posts from database. I enhanced Markets page UI a little bit. Added a spinner to login page. Created a unit test for Community Page. Upgraded Project Plan. Attended Lab sessions regularly and actively.  
+
+
 * **Main contributions:**
+  * Created Creat Post Page. Connected it with backend.
+  * Connected Community Page with backend.
+  * Connected Post View with backend.
+  * Created unit test for Community Page.
+  * Upgraded Project Plan
 
-    * Created mock Markets and Stocks page.
-    * Created Project Plan.
-    * Created first draft of User Requirements.
-    * Created half of the Sequence Diagrams.
-    * Created initial mock page for Login.
 * **Code-related significant issues:**
+  * Issue [#392](https://github.com/bounswe/bounswe2024group2/issues/392), [#391](https://github.com/bounswe/bounswe2024group2/issues/391). Create Post Page and its connection.
+  * Issue [#393](https://github.com/bounswe/bounswe2024group2/issues/393). Post retrieval for Community Page.
+  * Issue [#433](https://github.com/bounswe/bounswe2024group2/issues/433). Post View connection.
+  * Issue [#384](https://github.com/bounswe/bounswe2024group2/issues/384). Spinner for login page.
 
-    * Issue [#269](https://github.com/bounswe/bounswe2024group2/issues/269). Initial mock Login page.
-    * Issue [#316](https://github.com/bounswe/bounswe2024group2/issues/316). Market and Stocks page.
+
 * **Non-code-related significant issues:**
+  * Issue [#432](https://github.com/bounswe/bounswe2024group2/issues/432). Update Project Plan.
+  * Issue [#374](https://github.com/bounswe/bounswe2024group2/issues/374). Annotation standards planning.
+  * Issue [#377](https://github.com/bounswe/bounswe2024group2/issues/377). Document Lab Meeting Notes 4
 
-    * Issue [#246](https://github.com/bounswe/bounswe2024group2/issues/246). First draft of User Requirements.
-    * Issue [#247](https://github.com/bounswe/bounswe2024group2/issues/247). Project Plan.
-    * Issue [#274](https://github.com/bounswe/bounswe2024group2/issues/274). Sequence Diagrams.
-* **Pull requests:**
+* **Pull Requests:**
+  * PR [#411](https://github.com/bounswe/bounswe2024group2/pull/411). Create Post Page, Post retrieval for Community Page, Post View connection
+  * PR [#428](https://github.com/bounswe/bounswe2024group2/pull/428). Creating test for Community Page and inital comment box.
+  * PR [#385](https://github.com/bounswe/bounswe2024group2/pull/385). Lab 6. Spinner for login page.
+  * PR [#372](https://github.com/bounswe/bounswe2024group2/pull/372). Lab 5. Annotation Planning.
 
-    * PR [#286](https://github.com/bounswe/bounswe2024group2/pull/286). Mock Login page.
-    * PR [#336](https://github.com/bounswe/bounswe2024group2/pull/336). Market and Stocks page.
-* **Additional information:** I attended nearly all of the labs and meetings. I took one lab report and one meeting notes. Made W3C researchs, and reviewed issues. For my weekly efforts, see my [personal page](https://github.com/bounswe/bounswe2024group2/wiki/Mahmut-Bu%C4%9Fra-Mert-CmpE451).
+* **Additional information:**
+Attended weekly lab sessions and team meetings regularly and actively. Tried to attend lectures. Tried my best to help my teammates.
 ### Kamil Deniz Coşkuner
 * **Responsibilities:** I am a member of the frontend team. My duties involve developing and configuring the frontend part of our project repository.
 * **Main contributions:**
