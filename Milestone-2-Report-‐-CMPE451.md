@@ -45,7 +45,43 @@
 
 ## 1 **Requirements Addressed**
 
+The addressed requirements in second milestone are listed below:
 
+* **User Requirements**
+    * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
+    * 1.1.1.2 User shall be registered with a secure password.
+    * 1.1.1.3 Users shall be able to log in using their registered credentials.
+    * 1.1.1.5 Users shall be able to log out from the system.
+    * 1.1.2.1.1 Guest user shall be able to view posts.
+    * 1.1.2.1.2 Guest user shall be able to view stocks.
+    * 1.1.3.1 Users shall be able to view profile information.
+
+* **System Requirements**
+    * 1.2.2.1 Portfolios should be created by the users by entering purchase price and quantity of stock. 
+    * 1.2.2.2 Portfolios shall include one or more stock.
+    * 1.2.3.1 The system shall include news about stocks.
+    * 1.2.4.1 The system shall require registered users to add title to posts.
+    * 1.2.4.2 The system shall allow registered users to add tags to posts.
+    * 1.2.4.4 The system shall allow registered users to add news to posts.
+    * 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
+    * 1.2.4.6 The system shall allow registered users to add line charts of stocks to posts.
+    * 1.2.4.11 The system shall be able to list comments related to a post.
+    * 1.2.5.1 The system shall include badges which gain new abilities to users.
+    * 1.2.5.2 The system shall have a badge type called "High-liked".
+    * 1.2.5.3 The system shall have a badge type called "Cretager".
+
+* **Non Functional Requirements**
+    * 2.1.1 The application shall be available for Web and Mobile platforms.
+    * 2.1.2 The web application shall be available for web browsers supporting ES6.
+    * 2.1.3. The web application shall support FHD (1920x1080) or higher resolutions, ensuring that all charts and graphs are rendered at a minimum resolution of 1080p for clarity and detail.
+    * 2.1.4 The mobile application shall be available for Android(API 33 or higher) operating systems.
+    * 2.1.5 The mobile application shall support portrait orientation on mobile devices.
+    * 2.1.6 The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
+    * 2.1.1 Application shall be available in English Language.
+    * 2.3.3 User shall verify their email addresses after signing up to ensure the validity of accounts before logging into the system.
+    * 2.6.1 The application shall load within 3 seconds under normal network conditions.
+
+For the complete list of requirements, refer [here](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451) please.
 
 
 ## 2 **Deliverables**
@@ -192,47 +228,7 @@ However, we could prepare a more structured presentation plan, like going over s
 
 
 
-
-## 6 Requirements Addressed
-The addressed requirements in the first milestone are listed below:
-
-* **User Requirements**
-    * 1.1.1.1 Users shall be able to register with a unique username, e-mail address, and password.
-    * 1.1.1.2 User shall be registered with a secure password.
-    * 1.1.1.3 Users shall be able to log in using their registered credentials.
-    * 1.1.1.5 Users shall be able to log out from the system.
-    * 1.1.2.1.1 Guest user shall be able to view posts.
-    * 1.1.2.1.2 Guest user shall be able to view stocks.
-    * 1.1.3.1 Users shall be able to view profile information.
-
-* **System Requirements**
-    * 1.2.2.1 Portfolios should be created by the users by entering purchase price and quantity of stock. 
-    * 1.2.2.2 Portfolios shall include one or more stock.
-    * 1.2.3.1 The system shall include news about stocks.
-    * 1.2.4.1 The system shall require registered users to add title to posts.
-    * 1.2.4.2 The system shall allow registered users to add tags to posts.
-    * 1.2.4.4 The system shall allow registered users to add news to posts.
-    * 1.2.4.5 The system shall allow registered users to add ideas in the form of text to posts.
-    * 1.2.4.6 The system shall allow registered users to add line charts of stocks to posts.
-    * 1.2.4.11 The system shall be able to list comments related to a post.
-    * 1.2.5.1 The system shall include badges which gain new abilities to users.
-    * 1.2.5.2 The system shall have a badge type called "High-liked".
-    * 1.2.5.3 The system shall have a badge type called "Cretager".
-
-* **Non Functional Requirements**
-    * 2.1.1 The application shall be available for Web and Mobile platforms.
-    * 2.1.2 The web application shall be available for web browsers supporting ES6.
-    * 2.1.3. The web application shall support FHD (1920x1080) or higher resolutions, ensuring that all charts and graphs are rendered at a minimum resolution of 1080p for clarity and detail.
-    * 2.1.4 The mobile application shall be available for Android(API 33 or higher) operating systems.
-    * 2.1.5 The mobile application shall support portrait orientation on mobile devices.
-    * 2.1.6 The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
-    * 2.1.1 Application shall be available in English Language.
-    * 2.3.3 User shall verify their email addresses after signing up to ensure the validity of accounts before logging into the system.
-    * 2.6.1 The application shall load within 3 seconds under normal network conditions.
-
-For the complete list of requirements, refer [here](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451) please.
-
-## 7 Individual Contribution Report
+## 6 Individual Contribution Report
 
 ### Cem Güngör
 * **Responsibilities:** I was in the backend team and mainly responsible for onboarding processes, and swagger. Also I've designed user scenarios and use case diagrams
