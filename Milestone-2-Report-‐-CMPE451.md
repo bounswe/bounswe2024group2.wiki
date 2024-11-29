@@ -893,21 +893,63 @@ For our second milestone, we presented the current progress and plans for the pr
 
 ## 6 Individual Contribution Report
 
-### Cem Güngör
-* **Responsibilities:** I was in the backend team and mainly responsible for onboarding processes, and swagger. Also I've designed user scenarios and use case diagrams
-* **Main contributions:**
-    * Developed and implemented backend Logout endpoint and swagger documentation
-    * Using scenarios and requirements draw use case diagrams
-    * Created user scenarios 
-* **Code-related significant issues:**
-    * **Resolved Issue #295:**  Add registration endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
-    * **Resolved Issue #296:**  Add login endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
-    * **Resolved Issue #297:**  Added email verification endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
-    * **Resolved Issue #256:**  Add swagger. ([PR](https://github.com/bounswe/bounswe2024group2/pull/280))
-    * **Resolved Issue #298:**  Add logout endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/331))
-**Non-code-related significant issues:**
-    * **Documented meeting notes for both labs and backend meetings**
-    * **Assisted in the creation and updating of the use case diagrams, user scenarios and mobile mockups**
+
+### **Cem Güngör**
+
+---
+
+#### Responsibilities:
+- Backend development for the finance app **BULL & BEAR**, with a primary focus on implementing and optimizing the **Stocks API**.
+
+
+
+#### Main Contributions:
+1. **Stocks Endpoints**:
+   - Developed endpoints for:
+     - Fetching current stock values.
+     - Updating and caching stock values to optimize data handling.
+     - Calculating price ranges for graph representation.
+   - Structured the application to initialize and generate all stocks on app startup (in progress).
+
+2. **Stock Details Feature**:
+   - Implemented a dynamic stock price fetching mechanism:
+     - Fetched stock prices at 15-minute intervals, aligning with free application standards.
+     - Cached results in the database for one minute to efficiently handle multiple requests for the same stock.
+     - Updated the database after cache expiration with new data from external APIs.
+   - [Issue #410](https://github.com/bounswe/bounswe2024group2/issues/410)  
+   - [Pull Request #413](https://github.com/bounswe/bounswe2024group2/pull/413)
+
+3. **Documentation**:
+   - Authored **User Group Stories**, documenting specific user needs and use cases for the project.  
+     [Issue #370](https://github.com/bounswe/bounswe2024group2/issues/370)
+
+4. **Demo Scenarios**:
+   - Created and detailed demo scenarios to showcase application features during presentations.  
+     [Issue #400](https://github.com/bounswe/bounswe2024group2/issues/400)
+
+
+
+#### Code-Related Significant Issues:
+1. [Issue #410](https://github.com/bounswe/bounswe2024group2/issues/410): Implementation of dynamic stock fetching and caching logic.
+2. [Issue #400](https://github.com/bounswe/bounswe2024group2/issues/400): Creation of demo scenarios for project presentations.
+
+
+
+#### Management-Related Significant Issues:
+1. [Issue #370](https://github.com/bounswe/bounswe2024group2/issues/370): Documenting **User Group Stories** to align development goals with user needs.
+
+
+#### Pull Requests:
+1. **[PR #413](https://github.com/bounswe/bounswe2024group2/pull/413)**:
+   - Implemented the dynamic stock details feature and database caching.
+   - **Conflict**: Resolved overlapping changes in the database schema with another feature branch.
+   - **Resolution**: Reconciled migration scripts and updated schemas to integrate seamlessly.
+
+
+
+#### Additional Information:
+- Assisted with backend architectural design for stock data handling and caching mechanisms.
+- Supported the team with debugging and troubleshooting during API integration.
 
 
 ### Rukiye Aslan
