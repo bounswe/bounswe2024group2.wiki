@@ -16,38 +16,8 @@
 
 ## Agenda
 
-1. **Backend tasks:**
-   - Development of services for creating posts.
-   - Implementation of like and comment features.
-   - Retrieval of stock data.
-   - Investigation of index data.
-   - Implementation of "Forgot Password" functionality.
-
-2. **Frontend tasks:**
-   - Updates to the market section:
-     - Creation of **index** and **stocks** pages.
-     - Structural reorganization of the market page.
-     - Visual improvements to the market page.
-   - Development of the **user page** and storage of user data in local storage.
-   - Addition of a **Home page**.
-
-3. **Mobile tasks:**
-   - Addition of a **news page** (Assigned to Furkan).
-   - Completion of the **logout feature** (Assigned to Furkan).
-   - Creation of the main market screen (Assigned to M. Erkam).
-   - Implementation of a suitable graph library for visualization (Assigned to M. Erkam).
-
-4. **Web tasks:**
-   - Development of a **Post** feature.
-   - Implementation of a **Create Post Modal**.
-   - Addition of a **Home page feed**.
-   - Creation of a **User view**.
-
-5. **Backend additions:**
-   - RSS feed fetching.
-   - Handling of user information.
-   - Development of a post entity.
-   - Implementation of annotations.
+- Talk about for this week's implementation related tasks. 
+- Create subtasks and distribute them among team members
 
 ## Action Items
 
@@ -62,15 +32,6 @@
   _Assigned to Rukiye_
 - **Develop Forgot Password functionality.**  
   _Assigned to Cem_  
-  _Deadline: Thursday_
-
-### Frontend
-- **Revise the market section:**
-  - Add **index** and **stocks** pages.
-  - Improve the market page's structure and visuals.
-  - Create the **stocks page** structure.
-- **Develop user page and implement local storage.**
-- **Add a Home page.**  
   _Deadline: Thursday_
 
 ### Mobile
@@ -89,16 +50,6 @@
   _Assigned to Buğra_
 - **Create User view.**  
   _Assigned to Kamil_
-
-### Backend
-- **Set up RSS feed fetching.**  
-  _Assigned to Oğuz_
-- **Manage user information handling.**  
-  _Assigned to Rukiye_
-- **Develop Post entity.**  
-  _Assigned to Cem_
-- **Implement annotations.**  
-  _Assigned to Oğuz_
 
 ---
 
