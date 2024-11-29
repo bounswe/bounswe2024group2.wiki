@@ -54,7 +54,11 @@ The addressed requirements in second milestone are listed below:
     * 1.1.1.5 Users shall be able to log out from the system.
     * 1.1.2.1.1 Guest user shall be able to view posts.
     * 1.1.2.1.2 Guest user shall be able to view stocks.
+    * 1.1.2.1.6 Guest user shall be able to view recent news about financial markets.
+    * 1.1.2.2.1 Registered users shall be able to create and edit posts.
+    * 1.1.2.2.2 Registered users shall be able to write comments to posts.
     * 1.1.3.1 Users shall be able to view profile information.
+
 
 * **System Requirements**
     * 1.2.2.1 Portfolios should be created by the users by entering purchase price and quantity of stock. 
@@ -69,6 +73,8 @@ The addressed requirements in second milestone are listed below:
     * 1.2.5.1 The system shall include badges which gain new abilities to users.
     * 1.2.5.2 The system shall have a badge type called "High-liked".
     * 1.2.5.3 The system shall have a badge type called "Cretager".
+    * 1.2.6.1 The system shall limit tag lenght to 40 chars.
+    * 1.2.6.2 The system shall limit the tags to be lowercase and unique
 
 * **Non Functional Requirements**
     * 2.1.1 The application shall be available for Web and Mobile platforms.
@@ -78,8 +84,13 @@ The addressed requirements in second milestone are listed below:
     * 2.1.5 The mobile application shall support portrait orientation on mobile devices.
     * 2.1.6 The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility.
     * 2.1.1 Application shall be available in English Language.
+    * 2.3.1 User authorization credentials shall be encrypted to ensure the confidentiality of user data.
+    * 2.3.2 User login sessions shall expire after 12 hours of inactivity, requiring re-authentication to enhance security.
     * 2.3.3 User shall verify their email addresses after signing up to ensure the validity of accounts before logging into the system.
     * 2.6.1 The application shall load within 3 seconds under normal network conditions.
+    * 2.6.2 The application shall not be unresponsive at a maximum of 10 seconds.
+    * 2.6.3 The application shall stay responsive for up to 5000 users concurrently.
+
 
 For the complete list of requirements, refer [here](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451) please.
 
