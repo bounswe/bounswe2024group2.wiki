@@ -761,7 +761,7 @@ Our project completion plan consists of two main phases:
 * Phase 1: Completion of Core Features
 Our immediate focus is to complete any pending components of our application. The highest priority is to implement annotation functionality in accordance with W3C standards, which will enable users to interact with news articles, stock data, and portfolios directly within posts.
 
-  * Tasks in Progress:
+   Tasks in Progress:
     * Finalizing backend endpoints for annotations and community interactions.
 Integrating annotation features with the frontend to ensure a seamless user experience.
     * Enhancing community mechanics to encourage user engagement.
