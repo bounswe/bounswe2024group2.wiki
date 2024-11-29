@@ -128,10 +128,10 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 ### 2.4 API documentation
 
-#### Register
+#### **Register**
 * Will be used to register to the application
 * Requires email verification to login
-##### Request body
+###### Request body
 `
 {
   "username": "roketatar", 
@@ -140,7 +140,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-#### Login
+#### **Login**
 ##### Login
 * Verified accounts can login via login endpoint
 * **Returns** refresh and access tokens on success
@@ -161,7 +161,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-#### Logout
+#### **Logout**
 * Will be used to logout from the application
 ###### Request body
 `
@@ -170,7 +170,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-#### Profiles
+#### **Profiles**
 ##### Get All
 * Returns all profiles
 ###### Return body
@@ -267,7 +267,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 * Requires id
 
 
-#### Posts
+#### **Posts**
 ##### Get All
 * Returns all posts
 ###### Return body
@@ -386,7 +386,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 
 
-#### Comments
+#### **Comments**
 ##### Get All
 * Returns all comments
 ###### Return body
@@ -455,7 +455,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 
 
-#### Currencies
+#### **Currencies**
 ##### Get All
 * Returns all currencies
 ###### Return body
@@ -518,7 +518,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 
 
-#### News
+#### **News**
 * Used to get financial/crypto/stock news from various RSS feeds.
 ##### News
 * Returns news
@@ -542,7 +542,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 `
 
 
-#### Tags
+#### **Tags**
 ##### Get All
 * Returns all tags
 ###### Return body
@@ -604,7 +604,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 * Requires id
 
 
-#### Token
+#### **Token**
 ##### Post
 * Used to create token
 ###### Request body
@@ -638,7 +638,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-#### Stocks 
+#### **Stocks**
 * 
 ##### Get All
 * Returns all stocks
