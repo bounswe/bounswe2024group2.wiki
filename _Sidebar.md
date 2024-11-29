@@ -5,7 +5,7 @@
 * [Lab Report #2,01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%232)
 * [Lab Report #3,08.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%233)
 * [Lab Report #4,15.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%234)
-* [Lab Report #5,05.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%235)
+* [Lab Report #5,06.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/5th-Lab-Meeting-Report,-06.11.2024)
 
 
 
@@ -15,6 +15,7 @@
 * [1st Meeting, 24.09.2024](https://github.com/bounswe/bounswe2024group2/wiki/1st-Lab-Meeting-Report,24.09.2024)
 * [2nd Meeting, 01.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024)
 * [3rd Meeting, 08.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/3rd-Lab-Meeting-Report,-08.10.2024)
+* [4th Meeting, 08.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/4th-Lab-Meeting-Notes,-15.10.2024
 * [5th Meeting, 06.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/4th-Lab-Meeting-Report,-06.11.2024)
 
 ### 🗓️ General Meetings
