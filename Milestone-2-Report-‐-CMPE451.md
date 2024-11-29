@@ -982,52 +982,104 @@ However, we could prepare a more structured presentation plan, like going over s
   * I have created the wiki documentation of the lab report 2: (related [issue](https://github.com/bounswe/bounswe2024group2/issues/226)
 
 ### Halil İbrahim Kasapoğlu
-* **Responsibilities:** I was in the frontend team and also managed DevOps/deployment-related issues. I was mainly responsible for portfolio, news, and community pages, and mock data creation for those. In the DevOps part, I was responsible for the deployment, configuration of remote VMs, setting up a k8s environment and auto deploys via GitHub Actions. I also took responsibility for creating the requirements glossary, web mockups, and class diagram preparation.
-* **Main contributions:**
-    * Set up the web community page content: 
-        * Created a community page to list active posts
-        * Created a post view page that can display post content(graphs, text, news) and comments made on them.
-        * Created related mock data
-    * Set up the web news page content:
-        * Created the news page to list recent news
-        * Created related mock data
-    * Set up the web portfolio page content:
-        * Created portfolio/assets creation modals
-        * Created portfolio/assets view page(charts, assets list, portfolio metadata)
-        * Added asset add/remove/update functionalities
-        * Created related mock data
-    * Set up the navbar for web application, enabled routing over pages
-    * Configured Digital Ocean Droplets
-        * Create 2 VMs (master and worker) and set up k8s environment there. 
-    * Configured Github Action Yamls
-        * Created a Public Docker Hub registry
-        * Automated deploys with action yamls that build and push the images to registry and rollouts pods with new ones on commits.
-    * Deployed the application
-* **Code-related significant issues:**
+
+
+#### Responsibilities
+
+ I was in the frontend team and also managed DevOps/deployment-related issues. I was mainly responsible for managing news (implementing rss api connections) and dashboard section for the frontend, creating jest test for the respective section, refining color schemes and making the app dark theme for UX feature.
+
+
+#### Main Contributions
+- Created service implementations for news section
+- Configured jest library and created tests for news and dashboard related components.
+- Refined UI color scheme and added dark mode
+- Added logger with different log levels to enhance 
+- Created API client class for frontend
+
+#### API Contributions
+
+- **API Endpoint**: `POST /news/`
+  - **Description**: As a frontend developer, I integrated the `POST /news/` API endpoint to fetch news articles from the backend based on a specific feed name. This API call is used to retrieve dynamic news content for the application, which is displayed on the user interface.
   
-    - [**Created Community Page Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/338) - *Issue #338*
-    - [**Created Navbar Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/289) - *Issue #289* 
-    - [**Created News Page Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/290) - *Issue #290* 
-    - [**Created Portfolio Page Skeleton for Web**](https://github.com/bounswe/bounswe2024group2/issues/302) - *Issue #302*
-    - [**Created Github Action Yaml Files**](https://github.com/bounswe/bounswe2024group2/issues/268) Issue #268
+  - **Scenario**: This endpoint is used when a user selects a specific news feed (e.g., "Cryptocurrency" or "Technology"). The feed name is sent to the backend, which returns relevant news articles. These articles are then processed, transformed, and rendered in the frontend. This feature is part of the news section in the application.
+  
+  - **Example Call**:
+    ```javascript
+    const data = await fetchNews('cryptocurrency'); // Pass the desired feed_name
+    ```
 
-* **Non-code-related significant issues:**
-    - [**Create Requirements Glossary**](https://github.com/bounswe/bounswe2024group2/issues/238) Issue 238
-    - [**Create Class Diagram**](https://github.com/bounswe/bounswe2024group2/issues/268) Issue 268
-    - [**Create Web Mockups For Profile, Home and Post Creation Pages**](https://github.com/bounswe/bounswe2024group2/issues/358)  Issue #358 
-    - [**Configuration of Deployment Environment utilizing K8s**](https://github.com/bounswe/bounswe2024group2/issues/270) Issue 270
-    - [**Create Quickstart Documentation**](https://github.com/bounswe/bounswe2024group2/issues/272) Issue 272
+  - **Example Response**:
+    ```json
+    [
+      {
+        "title": "Bitcoin price ‘thrives in conflict’ as regional wars escalate",
+        "link": "https://cointelegraph.com/news/conflict-bitcoin-hedge-political-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "author": "Cointelegraph by Daniel Ramirez-Escudero",
+        "published": "Fri, 29 Nov 2024 14:30:00 +0000",
+        "description": "Localized geopolitical conflicts are rising with global risks looming.",
+        "image": "https://images.cointelegraph.com/images/840_aHR0cHM6Ly9zMy5jb2ludGVsZWdyYXBoLmNvbS91cGxvYWRzLzIwMjQtMTEvMDE5Mzc4MGEtNjZhNi03Y2Y0LWFhODEtMWM1Mzk2YzliYTk4.jpg"
+      },
+      {
+        "title": "Bitcoin was pronounced dead 415 times, now it battles for $100K",
+        "link": "https://cointelegraph.com/news/bitcoin-nears-100k-defying-415-death-predictions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "author": "Cointelegraph by Zoltan Vardai",
+        "published": "Fri, 29 Nov 2024 14:15:53 +0000",
+        "description": "Based on the growing global money supply projected to peak at $127 trillion in January 2026, some analysts predict a Bitcoin cycle top above $132,000.",
+        "image": "https://images.cointelegraph.com/images/840_aHR0cHM6Ly9zMy5jb2ludGVsZWdyYXBoLmNvbS91cGxvYWRzLzIwMjQtMTEvMDE5Mzc4MmMtMmQwOC03M2QwLWI0MDQtZjI4MWUzOGEwNWM5.jpg"
+      }
+    ]
+    ```
 
-* **Pull requests:**
-    - [**Added community page skeleton**](https://github.com/bounswe/bounswe2024group2/pull/339) - *PR #339* 
-    - [**Added portfolio page**](https://github.com/bounswe/bounswe2024group2/pull/309) - *PR #309* 
-    - [**Added news page skeleton**](https://github.com/bounswe/bounswe2024group2/pull/303) - *PR #303*
-    - [**Added navbar skeleton**](https://github.com/bounswe/bounswe2024group2/pull/291) - *PR #291* 
-    - [**Added navbar styles**](https://github.com/bounswe/bounswe2024group2/pull/312) - *PR #312* 
-    - [**Added not found page**](https://github.com/bounswe/bounswe2024group2/pull/321) - *PR #321* 
+  - **Transformation Logic**: 
+    - The raw data fetched from the backend contains several fields, such as `title`, `description`, and `published` date. These fields are transformed into a consistent format suitable for the frontend.
+    - A unique `id` is generated for each article.
+    - The `publishedAt` field is formatted into a readable date.
+    - Missing optional fields (like `image`) are set to an empty string to avoid rendering errors.
+    - The `source` is extracted from the author field (if present), or defaults to "Unknown."
 
-* **Additional information:** I have taken part in some other misc stuff like adding some meeting notes or reviewing other issues. Some fixing PRs and other issues have also not been added here since they are not significant. To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
+  - **Use in Project**: This endpoint is crucial for fetching dynamic content (news articles) based on user input (feed name). It ensures that the frontend displays up-to-date, relevant news items in an organized and user-friendly format.
 
+
+#### Code-related Significant Issues
+
+| Issue Title | Role | Issue Link |
+|-------------|------|------------|
+| [FE - Integrate loglevel Logger for Unified Frontend Logging](#396) | Assignee | #396 |
+| [FE - Fetch News Data from Backend and Enhance News Display](#395) | Assignee | #395 |
+| [FE - Improve Dark Mode Compatibility Across Application](#389) | Assignee | #389 |
+| [FE - Markets Stocks](#411) | Reviewer | #411 |
+| [FE - Implement Profile Page Layout and Server Connection](#369) | Reviewer | #369 |
+| [FE - Add Loading Indicator For Auth Operations](#384) | Reviewer | #384 |
+| [FE - Add Dark Mode Toggle](#382) | Reviewer | #382 |
+
+#### Management-related Significant Issues
+
+| Issue Title | Role | Issue Link |
+|-------------|------|------------|
+| [Meeting Notes 6 Documentation](#430) | Assignee | #430 |
+| [Plan Testing for Frontend](#402) | Assignee | #402 |
+| [Discuss the Use of Annotation W3C Standard in the Web](#374) | Assignee | #374 |
+| [Document Lab Meeting Notes #4](#377) | Reviewer | #377 |
+| [BE - Discuss Implementation of Web Annotation Data Model](#370) | Reviewer | #370 |
+
+
+
+#### Pull Requests
+| PR Title | Role | PR Link |
+|-------------|------|------------|
+| [Add Jest Test for News and Dashboard Frontend](#424) | Assignee | #424 |
+| [Integrate RSS News with API Frontend](#415) | Assignee | #415 |
+| [Add Frontend Logger Util](#397) | Assignee | #397 |
+| [Improve Dark Mode Support and UI Consistency](#388) | Assignee | #388 |
+| [Feature/fe comments](#428) | Reviewer | #428 |
+| [Refactor news return values backend](#422) | Reviewer | #422 |
+| [Removes authentication requirement from user endpoints](#416) | Reviewer | #416 |
+| [Feature/fe markets stocks frontend](#411) | Reviewer | #411 |
+| [Lab 6 - Add UX Features](#385) | Reviewer | #385 |
+| [Implement Fetching News from RSS Feeds backend](#380) | Reviewer | #380 |
+
+#### Additional Information
+- To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
 
 ### Muhammed Erkam Gökcepınar
 * **Responsibilities:** I am part of the mobile team and responsible for the configuration and implementation of the mobile application and designing the general structure of the project. 
