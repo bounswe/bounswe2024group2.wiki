@@ -1190,7 +1190,7 @@ I was a member of the frontend team for web development. I was responsible for c
  
 
 * **Code-related significant issues:**
-  * Issue [#392](https://github.com/bounswe/bounswe2024group2/issues/392), [#391](https://github.com/bounswe/bounswe2024group2/issues/391). Create Post Page and its connection.
+  * Issue [#392](https://github.com/bounswe/bounswe2024group2/issues/392). Create Post Page and its connection.
   * Issue [#393](https://github.com/bounswe/bounswe2024group2/issues/393). Post retrieval for Community Page.
   * Issue [#433](https://github.com/bounswe/bounswe2024group2/issues/433). Post View connection.
   * Issue [#384](https://github.com/bounswe/bounswe2024group2/issues/384). Spinner for login page.
