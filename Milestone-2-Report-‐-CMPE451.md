@@ -468,7 +468,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
     {
       "id": 0,
       "name": "string",
-      "code": "strin"
+      "code": "string"
     }, ...
   ]
 }
