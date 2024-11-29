@@ -1039,44 +1039,43 @@ However, we could prepare a more structured presentation plan, like going over s
 
   - **Use in Project**: This endpoint is crucial for fetching dynamic content (news articles) based on user input (feed name). It ensures that the frontend displays up-to-date, relevant news items in an organized and user-friendly format.
 
-
 #### Code-related Significant Issues
 
 | Issue Title | Role | Issue Link |
 |-------------|------|------------|
-| [FE - Integrate loglevel Logger for Unified Frontend Logging](#396) | Assignee | #396 |
-| [FE - Fetch News Data from Backend and Enhance News Display](#395) | Assignee | #395 |
-| [FE - Improve Dark Mode Compatibility Across Application](#389) | Assignee | #389 |
-| [FE - Markets Stocks](#411) | Reviewer | #411 |
-| [FE - Implement Profile Page Layout and Server Connection](#369) | Reviewer | #369 |
-| [FE - Add Loading Indicator For Auth Operations](#384) | Reviewer | #384 |
-| [FE - Add Dark Mode Toggle](#382) | Reviewer | #382 |
+| [FE - Integrate loglevel Logger for Unified Frontend Logging](https://github.com/bounswe/bounswe2024group2/issues/396) | Assignee | #396 |
+| [FE - Fetch News Data from Backend and Enhance News Display](https://github.com/bounswe/bounswe2024group2/issues/395) | Assignee | #395 |
+| [FE - Improve Dark Mode Compatibility Across Application](https://github.com/bounswe/bounswe2024group2/issues/389) | Assignee | #389 |
+| [FE - Markets Stocks](https://github.com/bounswe/bounswe2024group2/issues/411) | Reviewer | #411 |
+| [FE - Implement Profile Page Layout and Server Connection](https://github.com/bounswe/bounswe2024group2/issues/369) | Reviewer | #369 |
+| [FE - Add Loading Indicator For Auth Operations](https://github.com/bounswe/bounswe2024group2/issues/384) | Reviewer | #384 |
+| [FE - Add Dark Mode Toggle](https://github.com/bounswe/bounswe2024group2/issues/382) | Reviewer | #382 |
 
 #### Management-related Significant Issues
 
 | Issue Title | Role | Issue Link |
 |-------------|------|------------|
-| [Meeting Notes 6 Documentation](#430) | Assignee | #430 |
-| [Plan Testing for Frontend](#402) | Assignee | #402 |
-| [Discuss the Use of Annotation W3C Standard in the Web](#374) | Assignee | #374 |
-| [Document Lab Meeting Notes #4](#377) | Reviewer | #377 |
-| [BE - Discuss Implementation of Web Annotation Data Model](#370) | Reviewer | #370 |
-
-
+| [Meeting Notes 6 Documentation](https://github.com/bounswe/bounswe2024group2/issues/430) | Assignee | #430 |
+| [Plan Testing for Frontend](https://github.com/bounswe/bounswe2024group2/issues/402) | Assignee | #402 |
+| [Discuss the Use of Annotation W3C Standard in the Web](https://github.com/bounswe/bounswe2024group2/issues/374) | Assignee | #374 |
+| [Document Lab Meeting Notes #4](https://github.com/bounswe/bounswe2024group2/issues/377) | Reviewer | #377 |
+| [BE - Discuss Implementation of Web Annotation Data Model](https://github.com/bounswe/bounswe2024group2/issues/370) | Reviewer | #370 |
 
 #### Pull Requests
+
 | PR Title | Role | PR Link |
 |-------------|------|------------|
-| [Add Jest Test for News and Dashboard Frontend](#424) | Assignee | #424 |
-| [Integrate RSS News with API Frontend](#415) | Assignee | #415 |
-| [Add Frontend Logger Util](#397) | Assignee | #397 |
-| [Improve Dark Mode Support and UI Consistency](#388) | Assignee | #388 |
-| [Feature/fe comments](#428) | Reviewer | #428 |
-| [Refactor news return values backend](#422) | Reviewer | #422 |
-| [Removes authentication requirement from user endpoints](#416) | Reviewer | #416 |
-| [Feature/fe markets stocks frontend](#411) | Reviewer | #411 |
-| [Lab 6 - Add UX Features](#385) | Reviewer | #385 |
-| [Implement Fetching News from RSS Feeds backend](#380) | Reviewer | #380 |
+| [Add Jest Test for News and Dashboard Frontend](https://github.com/bounswe/bounswe2024group2/pull/424) | Assignee | #424 |
+| [Integrate RSS News with API Frontend](https://github.com/bounswe/bounswe2024group2/pull/415) | Assignee | #415 |
+| [Add Frontend Logger Util](https://github.com/bounswe/bounswe2024group2/pull/397) | Assignee | #397 |
+| [Improve Dark Mode Support and UI Consistency](https://github.com/bounswe/bounswe2024group2/pull/388) | Assignee | #388 |
+| [Feature/fe comments](https://github.com/bounswe/bounswe2024group2/pull/428) | Reviewer | #428 |
+| [Refactor news return values backend](https://github.com/bounswe/bounswe2024group2/pull/422) | Reviewer | #422 |
+| [Removes authentication requirement from user endpoints](https://github.com/bounswe/bounswe2024group2/pull/416) | Reviewer | #416 |
+| [Feature/fe markets stocks frontend](https://github.com/bounswe/bounswe2024group2/pull/411) | Reviewer | #411 |
+| [Lab 6 - Add UX Features](https://github.com/bounswe/bounswe2024group2/pull/385) | Reviewer | #385 |
+| [Implement Fetching News from RSS Feeds backend](https://github.com/bounswe/bounswe2024group2/pull/380) | Reviewer | #380 |
+
 
 #### Additional Information
 - To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
