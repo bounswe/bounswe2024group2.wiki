@@ -748,8 +748,39 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 
 ## 4 **Planning and Team Process** 
+### 4.1 Changes Made Since Milestone 1
+Since Milestone 1, our team composition has remained the same, allowing us to maintain continuity in our collaboration. However, we observed the critical importance of closely following our project plan and maintaining constant communication between the backend and frontend teams.
 
+Previously, a lack of coordination occasionally led to delays in feature integration and debugging. To address this, we have adopted a more integrated development process. Specifically, we now prioritize real-time communication through regular meetings and joint debugging sessions. By doing so, we aim to improve the synchronization between backend and frontend tasks, ensuring seamless integration of features.
 
+Additionally, we plan to introduce collaborative coding sessions where team members from different roles work together on interconnected features. We believe this proactive approach will increase our efficiency and reduce the turnaround time for resolving issues. Ultimately, these changes will enhance our overall productivity, helping us achieve more within the given timeframe.
+
+### 4.2 Plan for Completing the Project
+Our project completion plan consists of two main phases:
+
+* Phase 1: Completion of Core Features
+Our immediate focus is to complete any pending components of our application. The highest priority is to implement annotation functionality in accordance with W3C standards, which will enable users to interact with news articles, stock data, and portfolios directly within posts.
+
+  * Tasks in Progress:
+    * Finalizing backend endpoints for annotations and community interactions.
+Integrating annotation features with the frontend to ensure a seamless user experience.
+    * Enhancing community mechanics to encourage user engagement.
+    * By prioritizing these critical components, we aim to deliver a functional application that meets core user requirements.
+
+* Phase 2: Enhancements and Refinements
+Once the essential features are completed, we will focus on implementing additional functionalities in order of importance. Some key areas include:
+
+   * Improving CRUD operations for user-generated content, such as posts and portfolios.
+   * Enhancing search capabilities, although feedback from our demo session suggested implementing tag-based news search, we have decided not to pursue this feature in the current scope.
+   * Conducting comprehensive testing and resolving any identified bugs to ensure stability and reliability.
+
+We recognize that unforeseen challenges may arise, so we remain flexible and prepared to adjust our priorities as needed. Our goal is to deliver a robust, user-friendly application by the final milestone.
+### 4.3 Project Plan
+For our project management, we utilized Project Libre to create and track our project plan. Initially, we focused on planning up until Milestone 2. After reaching the Milestone 2 deadline, we conducted a thorough review of the plan and adjusted it to better align with the project’s actual progress. 
+
+In addition, we extended our planning to cover the third milestone . This approach ensures that our team remains aligned on key deliverables and deadlines, while also providing us with the flexibility to adapt to any unforeseen obstacles or changes in scope as we continue to progress.
+
+Here is the [link](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451) to our Project Plan.
 
 ## 5 Evaluations
 
