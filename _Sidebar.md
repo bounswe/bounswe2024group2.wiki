@@ -35,6 +35,7 @@
 
 ## 📝 Milestone Reports
 * [Milestone 1 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)
+* [Milestone 2 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report-%E2%80%90-CMPE451)
 
 ## 📑 Project Documents
 
