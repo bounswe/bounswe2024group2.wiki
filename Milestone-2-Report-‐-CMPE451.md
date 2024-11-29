@@ -77,6 +77,10 @@
 
 ### 2.2 UX Design Choices
 
+While making the UX design choices for our app, we prioritized that our app should be easily usable for different purposes by people of different knowledge levels and ages at any time of the day, either on the phone or on the web. To achieve this, we have made many pages for different purposes easily accessible from the homepage, for example the news and community pages. We have also added a night mode for users with sensitive eyes, a loading indicator to inform impatient users about pages and processes that take time to load. Furthermore, in addition to meeting the fundamental requirements for privacy and security, we have added the requirement of two-step verification by email when registering.
+
+As for domain-specific UX design elements, we've also planned features such as adding tags to posts, linking news and personal portfolios, and adding charts and implemented some of them like adding tags, so that people who don't know enough about these topics can more easily understand posts on the community page. We decided to make posts searchable based on the news or portfolio they are linked to, or the tags added. In addition, users can already create their personal portfolios on the web side, and we plan to develop this and make it searchable and traceable by other users when they make their portfolios public. Finally, stocks and their prices can already be viewed on the markets page, but we also planned to add charts of stocks for users who want to study the charts of stocks. For farther information, you can take a look at what we have done for this topic in the lab [here](https://github.com/bounswe/bounswe2024group2/pull/385).
+
 
 ### 2.3 Description of the Standard Being Utilized
 
