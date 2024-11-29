@@ -52,27 +52,15 @@
 
 ### 2.1 List and Status of Deliverables
 
-| Deliverable/Work                       | Related Link |
-| ------------------------- | ------------- | 
-| Github Code Repository        | [Repository](https://github.com/bounswe/bounswe2024group2)        |
-| URL to the Deployed Application      | [Bull&Bear](http://159.223.28.163:30001/home)        |
-| Instruction to build Deployed Application       | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart-451)        |
-| Release Tag    | [0.1.0-alpha](https://github.com/bounswe/bounswe2024group2/releases/tag/customer-milestone-1)       |
-| Requirements       | [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)        |
-| Scenarios      | [Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)        |
-| Mockups       | [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)        |
-| Class Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)        |
-| Sequence Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)        |
-| Use-Case Diagram        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)  |
-|  Project Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451)        |
-|  Communication Plan     | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Communication-Plan)        |
-| RAM        | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451) |
-| Meeting Notes (1st)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting,03.10.2024)        |
-| Meeting Notes (2nd)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-10.10.2024)        |
-| Meeting Notes (3rd)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-17.10.2024)        |
-| Meeting Notes (4th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Meeting-19.10.2024)        |
-| Meeting Notes (5th)    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%235)        |
-| Milestone 1 Report    | [Wiki](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-1-Report-%E2%80%90-CMPE451)        |
+| Deliverable/Work | Status | Related Link | 
+| ------------------------- | ------------- | ------------- | 
+| Github Code Repository        | In Progress | [Repository](https://github.com/bounswe/bounswe2024group2)        |
+| URL to the Deployed Application    | In Progress | [Bull&Bear](http://159.223.28.163:30001/home)        |
+| Instruction to build Deployed Application     | Done | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart-451)     |
+| Release Tag    | Done | [0.2.0-alpha](https://github.com/bounswe/bounswe2024group2/releases/tag/0.2.0-alpha)       |
+| UX Design Choices    | In Progress |  |
+
+
 
 
 ### 2.2 UX Design Choices
