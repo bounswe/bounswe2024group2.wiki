@@ -1100,10 +1100,24 @@ However, we could prepare a more structured presentation plan, like going over s
   - **Description**: As a frontend developer, I integrated the `POST /news/` API endpoint to fetch news articles from the backend based on a specific feed name. This API call is used to retrieve dynamic news content for the application, which is displayed on the user interface.
   
   - **Scenario**: This endpoint is used when a user selects a specific news feed (e.g., "Cryptocurrency" or "Technology"). The feed name is sent to the backend, which returns relevant news articles. These articles are then processed, transformed, and rendered in the frontend. This feature is part of the news section in the application.
-  
+    - **Implementation**
+   ```javascript
+    export const fetchNews = async (feedName) => {
+        try {
+            const response = await apiClient.post('/news/', { feed_name: feedName });
+            const rawNews = response.data;
+
+            const transformedNews = rawNews.map(transformNewsItem);
+            return transformedNews;
+        } catch (error) {
+            log.error('Error fetching news:', error);
+            throw error;
+        }
+    };       
+   ```
   - **Example Call**:
     ```javascript
-    const data = await fetchNews('cryptocurrency'); // Pass the desired feed_name
+    const data = await fetchNews('cryptocurrency'); 
     ```
 
   - **Example Response**:
