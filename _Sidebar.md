@@ -26,6 +26,8 @@
 * [5th Meeting, 24.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%235)
 * [6th Meeting, 02.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%236)
 * [8th Meeting, 15.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%238-(15.11.2024))
+* [9th Meeting, 28.11.2024](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%239-(28.11.2024))
+
 
 ### ⚙️ Backend Meetings
 * [1st Meeting, 13.10.2024-14.10.2024](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Meeting-%231)
