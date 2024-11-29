@@ -58,9 +58,9 @@
 | URL to the Deployed Application    | In Progress | [Bull&Bear](http://159.223.28.163:30001/home)        |
 | Instruction to build Deployed Application     | Done | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart-451)     |
 | Release Tag    | Done | [0.2.0-alpha](https://github.com/bounswe/bounswe2024group2/releases/tag/0.2.0-alpha)       |
-| User Group Scenarios    | Done | https://github.com/bounswe/bounswe2024group2/wiki/User-Scenario-Groups |
-| UX Design Choices    | In Progress |  |
-| W3C Standard Decision & Implementation   | In Progress | https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation |
+| User Group Scenarios    | Done | [User Group Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenario-Groups) |
+| UX Design Choices    | In Progress | [UX Design Choices](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report-%E2%80%90-CMPE451#22-ux-design-choices) |
+| W3C Standard Decision & Implementation   | In Progress | [W3C Standard](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation) |
 
 
 
