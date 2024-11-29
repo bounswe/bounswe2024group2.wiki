@@ -128,6 +128,586 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 ### 2.4 API documentation
 
+#### Register
+* Will be used to register to the application
+* Requires email verification to login
+###### Request body
+`
+{
+  "username": "roketatar", 
+  "password": "roket123", 
+  "email": borsakaplani@hotmail.com"
+}
+`
+
+##### Login
+###### Login
+* Verified accounts can login via login endpoint
+* **Returns** refresh and access tokens on success
+###### Request body
+`
+{
+  "username": "roketatar", 
+  "password": "roket123", 
+}
+`
+###### Login refresh
+* Used to refresh access tokens
+* **Returns** refresh and access tokens on success
+###### Request body
+`
+{
+  "refresh": "token"
+}
+`
+
+##### Logout
+* Will be used to logout from the application
+###### Request body
+`
+{
+   "refresh": "token"
+}
+`
+
+##### Profiles
+###### Get All
+* Returns all profiles
+###### Return body
+`
+{
+  "count": int,
+  "next": "http://api/accounts/?page=4",
+  "previous": "http://api/accounts/?page=2",
+  "results": [
+    {
+      "user": 0,
+      "profile_picture": "string",
+      "followers": [
+        0
+      ],
+      "following": [
+        0
+      ],
+      "bio": "string",
+      "location": "string"
+    }, ...
+  ]
+}
+`
+###### Post
+* Used to create a profile
+###### Request body
+`
+{
+  "profile_picture": "string",
+  "followers": [
+    0
+  ],
+  "following": [
+    0
+  ],
+  "bio": "string",
+  "location": "string"
+}
+`
+###### Get
+* Returns profile of given id
+###### Return body
+`
+{
+  "user": 0,
+  "profile_picture": "string",
+  "followers": [
+    0
+  ],
+  "following": [
+    0
+  ],
+  "bio": "string",
+  "location": "string"
+}
+`
+###### Put
+* Used to replace existing profile
+* Requires id
+###### Request body
+`
+{
+  "profile_picture": "string",
+  "followers": [
+    0
+  ],
+  "following": [
+    0
+  ],
+  "bio": "string",
+  "location": "string"
+}
+`
+###### Patch
+* Used to update existing profile
+* Requires id
+###### Request body
+`
+{
+  "profile_picture": "string",
+  "followers": [
+    0
+  ],
+  "following": [
+    0
+  ],
+  "bio": "string",
+  "location": "string"
+}
+`
+###### Delete
+* Used to delete a profile. 
+* Requires id
+
+
+##### Posts
+###### Get All
+* Returns all posts
+###### Return body
+`
+{
+  "count": 123,
+  "next": "http://api/posts/?page=4",
+  "previous": "http://api/posts/?page=2",
+  "results": [
+    {
+      "id": 0,
+      "title": "string",
+      "content": "string",
+      "author": 0,
+      "created_at": "2024-11-29T11:35:24.670Z",
+      "updated_at": "2024-11-29T11:35:24.670Z",
+      "liked_by": [
+        0
+      ],
+      "tags": [
+        0
+      ],
+      "portfolios": [
+        0
+      ]
+    }, ...
+  ]
+}
+`
+###### Post
+* Used to create a post
+###### Request body
+`
+{
+  "title": "string",
+  "content": "string",
+  "author": 0,
+  "liked_by": [
+    0
+  ],
+  "tags": [
+    0
+  ],
+  "portfolios": [
+    0
+  ]
+}
+`
+###### Get
+* Returns post of given id
+###### Return body
+`
+{
+  "id": 0,
+  "title": "string",
+  "content": "string",
+  "author": 0,
+  "created_at": "2024-11-29T11:36:35.452Z",
+  "updated_at": "2024-11-29T11:36:35.452Z",
+  "liked_by": [
+    0
+  ],
+  "tags": [
+    0
+  ],
+  "portfolios": [
+    0
+  ]
+}
+`
+###### Put
+* Used to replace existing post
+* Requires id
+###### Request body
+`
+{
+  "title": "string",
+  "content": "string",
+  "author": 0,
+  "liked_by": [
+    0
+  ],
+  "tags": [
+    0
+  ],
+  "portfolios": [
+    0
+  ]
+}
+`
+###### Patch
+* Used to update existing post
+* Requires id
+###### Request body
+`
+{
+  "title": "string",
+  "content": "string",
+  "author": 0,
+  "liked_by": [
+    0
+  ],
+  "tags": [
+    0
+  ],
+  "portfolios": [
+    0
+  ]
+}
+`
+###### Delete
+* Used to delete a post. 
+* Requires id
+
+
+
+
+
+##### Comments
+###### Get All
+* Returns all comments
+###### Return body
+`
+{
+  "count": 123,
+  "next": "http://api/comments/?page=4",
+  "previous": "http://api/comments/?page=2",
+  "results": [
+    {
+      "id": 0,
+      "post_id": 0,
+      "user_id": 0,
+      "content": "string"
+    }, ...
+  ]
+}
+`
+###### Post
+* Used to create a comment
+###### Request body
+`
+{
+  "post_id": 0,
+  "user_id": 0,
+  "content": "string"
+}
+`
+###### Get
+* Returns comment of given id
+###### Return body
+`
+{
+  "id": 0,
+  "post_id": 0,
+  "user_id": 0,
+  "content": "string"
+}
+`
+###### Put
+* Used to replace existing comment
+* Requires id
+###### Request body
+`
+{
+  "post_id": 0,
+  "user_id": 0,
+  "content": "string"
+}
+`
+###### Patch
+* Used to update existing post
+* Requires id
+###### Request body
+`
+{
+  "post_id": 0,
+  "user_id": 0,
+  "content": "string"
+}
+`
+###### Delete
+* Used to delete a post. 
+* Requires id
+
+
+
+
+##### Currencies
+###### Get All
+* Returns all currencies
+###### Return body
+`
+{
+  "count": 123,
+  "next": "http://api/currency/?page=4",
+  "previous": "http://api/currency/?page=2",
+  "results": [
+    {
+      "id": 0,
+      "name": "string",
+      "code": "strin"
+    }, ...
+  ]
+}
+`
+###### Post
+* Used to create a currency
+###### Request body
+`
+{
+  "name": "string",
+  "code": "string"
+}
+`
+###### Get
+* Returns currency of given id
+###### Return body
+`
+{
+  "id": 0,
+  "name": "string",
+  "code": "string"
+}
+`
+###### Put
+* Used to replace existing currency
+* Requires id
+###### Request body
+`
+{
+  "name": "string",
+  "code": "string"
+}
+`
+###### Patch
+* Used to update existing currency
+* Requires id
+###### Request body
+`
+{
+  "name": "string",
+  "code": "string"
+}
+`
+###### Delete
+* Used to delete a currency. 
+* Requires id
+
+
+
+##### News
+* Used to get financial/crypto/stock news from various RSS feeds.
+###### News
+* Returns news
+* Require a feed name: cryptocurrency or financial times
+###### Request body
+`
+{
+  "feed_name": "string"
+}
+`
+###### Return body
+`
+[
+ {
+     "title": "string",
+     "published": "date",
+     "description": "string",
+     "image": "image"
+     }, ...
+]
+`
+
+
+##### Tags
+###### Get All
+* Returns all tags
+###### Return body
+`
+{
+  "count": 123,
+  "next": "http://api/tags/?page=4",
+  "previous": "http://api/tags/?page=2",
+  "results": [
+    {
+      "id": 0,
+      "name": "string",
+      "user_id": 0
+    }
+  ]
+}
+`
+###### Post
+* Used to create a tag
+###### Request body
+`
+{
+  "name": "string",
+  "user_id": 0
+}
+`
+###### Get
+* Returns tag of given id
+###### Return body
+`
+{
+  "id": 0,
+  "name": "string",
+  "user_id": 0
+}
+`
+###### Put
+* Used to replace existing tag
+* Requires id
+###### Request body
+`
+{
+  "name": "string",
+  "user_id": 0
+}
+`
+###### Patch
+* Used to update existing tag
+* Requires id
+###### Request body
+`
+{
+  "name": "string",
+  "user_id": 0
+}
+`
+###### Delete
+* Used to delete a tag. 
+* Requires id
+
+
+##### Token
+###### Post
+* Used to create token
+###### Request body
+`
+{
+  "username": "string",
+  "password": "string"
+}
+`
+###### Return body
+`
+{
+  "refresh": "string",
+  "access": "string"
+}
+`
+###### Post
+* Used to refresh token
+###### Request body
+`
+{
+  "username": "string",
+  "password": "string"
+}
+`
+###### Return body
+`
+{
+  "refresh": "string",
+  "access": "string"
+}
+`
+
+##### Stocks 
+* 
+###### Get All
+* Returns all stocks
+###### Return body
+`
+{
+  "count": 123,
+  "next": "http://api/stocks/?page=4",
+  "previous": "http://api/stocks/?page=2",
+  "results": [
+    {
+      "id": 0,
+      "name": "string",
+      "symbol": "string",
+      "currency": 0,
+      "price": "string"
+    }, ...
+  ]
+}
+`
+###### Post
+* Used to create a stock
+* Stocks will be automatically created.
+###### Request body
+`
+{
+  "name": "string",
+  "symbol": "string",
+  "currency": 0
+}
+`
+###### Get
+* Returns stock of given id, price is up-to-date
+###### Return body
+`
+{
+  "id": 0,
+  "name": "string",
+  "symbol": "string",
+  "currency": 0,
+  "price": "string"
+}
+`
+###### Put
+* Used to replace existing stock
+* Requires id
+###### Request body
+`
+{
+  "name": "string",
+  "symbol": "string",
+  "currency": 0
+}
+`
+###### Patch
+* Used to update existing stock
+* Requires id
+###### Request body
+`
+{
+  "name": "string",
+  "symbol": "string",
+  "currency": 0
+}
+`
+###### Delete
+* Used to delete a stock. 
+* Requires id
+
 
 ## 3 **Testing**
 
