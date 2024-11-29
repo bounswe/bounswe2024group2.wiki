@@ -872,29 +872,127 @@ However, we could prepare a more structured presentation plan, like going over s
 
 ### Rukiye Aslan
 
-* **Responsibilities:** I was in the backend team and mainly responsible for Dockerization of the project, managing database connections, and implementing the endpoints needed. Also, usually setting time for meetings.
+* **Responsibilities:** I was in the backend team and mainly responsible for implementing the endpoints for our market feed, news pages and refactoring existing backend implementations. Also, usually organizing meetings.
 * **Main contributions:**
-    * Developed and implemented the backend API endpoints for user authentication (login, registration, email verification).
-    * Designed and implemented the database schema for user accounts and other essential data.
-    * Containerized the backend application and database using Docker for consistent deployment.
-    * Configured and managed the database connection within the Dockerized environment.
-    * Containerized the frontend application and database using Docker for consistent deployment and tests on local machine.
+    * Developed and implemented the backend API endpoints for post creation.
+    * Designed and implemented the database schema for all post, comment, profile, tags, and stocks
+    * Conducted research on how to implement web annotation data model in the backend and presented my findings with the team.
+    * Contributed creating a testing strategy for backend implementations and implemented an example testing strategy for backend team.
     
-* **Code-related significant issues:**
-    * **Resolved Issue #257:**  Dockerize the backend application. ([PR](https://github.com/bounswe/bounswe2024group2/pull/278))
-    * **Resolved Issue #295:**  Add registration endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
-    * **Resolved Issue #296:**  Add login endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
-    * **Resolved Issue #297:**  Added email verification endpoint. ([PR](https://github.com/bounswe/bounswe2024group2/pull/301))
-* **Non-code-related significant issues:**
-    * **Organized and documented the lab reports, meeting notes for the whole and backend team.**
-    * **Assisted in the creation and updating of the non functional requirements, sequence diagrams, ensuring accurate representation of responsibilities.**
-* **Pull requests:** Pull requests apart from mentioned above
-    * [PR #307](https://github.com/bounswe/bounswe2024group2/pull/307) - Fixed migration inconsistency caused by Django migration dependency.
-    * [PR #333](https://github.com/bounswe/bounswe2024group2/pull/333) - Containerized frontend along with backend application and database for tests on local machine.
-    * [PR #343](https://github.com/bounswe/bounswe2024group2/pull/343) - Fixed registration flow to direct user to verify her/his email.
-    * [PR #344](https://github.com/bounswe/bounswe2024group2/pull/344) - Reflected implementations on  development branch onto main branch after testing on development branch for release.
+* **API Contributions:**
+    * Implemented `news` API endpoint to fetch and process financial news from RSS feeds based on user input. For example, when a user sends a `POST` request with the `feed_name` as `"financial times"`, the endpoint returns a JSON array of news articles including fields like `title`, `link`, `author`, and `description`. Here's an example of the request and response:
+        * Request:
+        ```json
+          {
+            "feed_name": "financial times"
+          }
+        ```
+          
+        * Response:
+        ```json
+            [
+              {
+                "title": "Global Markets Update",
+                "link": "https://www.ft.com/global-markets-update",
+                "author": "Financial Times",
+                "published": "2024-11-29T12:00:00Z",
+                "description": "An update on global markets today.",
+                "image": "https://www.ft.com/images/global-markets-thumbnail.jpg"
+              }
+            ]
+        ```
+            
+    * Implemented `portfolio` endpoints to handle CRUD operations for user investment portfolios. Users can create a new portfolio by sending a `POST` request with portfolio details. Here's an example:
+        * Request:
+        ```json
+        {
+          "name": "Green Energy",
+          "description": "Investments in renewable energy."
+        }
+        ```
+        * Response:
+        ```json
+        {
+          "id": 2,
+          "name": "Green Energy",
+          "description": "Investments in renewable energy.",
+          "created_at": "2024-11-29T12:30:00Z"
+        }
+        ```
 
-* **Additional information:** In addition to the tasks I have provided above, I also presented our first customer milestone presentation.
+    * Implemented `post` endpoints to enrich posts with metadata such as tags, portfolios, and user interactions (e.g., likes). For example, when retrieving a post, the response includes detailed information:
+        * Response:
+        ```json
+        {
+          "id": 10,
+          "title": "Stock Market Analysis",
+          "content": "In-depth analysis of the S&P 500 trends.",
+          "author": 3,
+          "liked_by": [5, 6, 7],
+          "tags": [
+            {"id": 1, "name": "Stocks"},
+            {"id": 2, "name": "Analysis"}
+          ],
+          "portfolios": [
+            {"id": 1, "name": "Tech Stocks"},
+            {"id": 2, "name": "Dividend Growth"}
+          ]
+        }
+        ```
+
+
+    * Implemented `comment` endpoints for adding and managing user comments. Users can post comments on various entities (e.g., posts, portfolios). Here's an example of a `POST` request:
+        * Request:
+        ```json
+        {
+          "content": "This analysis is very insightful!",
+          "post_id": 10
+        }
+        ```
+        * Response:
+        ```json
+        {
+          "id": 15,
+          "content": "This analysis is very insightful!",
+          "post_id": 10,
+          "user_id": 3,
+          "created_at": "2024-11-29T14:15:00Z"
+        }
+        ```
+
+    * Implemented `tag` endpoints for tagging functionality, enabling users with required badge to create, update, or delete tags. For instance, users can create a new tag with a `POST` request:
+        * Request:
+        ```json
+        {
+          "name": "Stock Analysis"
+        }
+        ```
+        * Response:
+        ```json
+        {
+          "id": 5,
+          "name": "Stock Analysis",
+          "created_at": "2024-11-29T14:30:00Z"
+        }
+        ```
+* **Code-related significant issues:**
+    * Resolved Issues:
+        * Implemented post endpoints - [#364](https://github.com/bounswe/bounswe2024group2/issues/364)
+        * Implemented portfolio endpoints - [#365](https://github.com/bounswe/bounswe2024group2/issues/365)
+        * Implemented tag endpoints - [#366](https://github.com/bounswe/bounswe2024group2/issues/366)
+        * Implement profile endpoints - [#367](https://github.com/bounswe/bounswe2024group2/issues/367)
+        * Implement news endpoints - [#379](https://github.com/bounswe/bounswe2024group2/issues/379)
+        * Implement tests for news - [#381](https://github.com/bounswe/bounswe2024group2/issues/381)
+    * Reviewed Issues
+        * Dynamic stock pricing - [#410](https://github.com/bounswe/bounswe2024group2/issues/410)
+        
+* **Pull Requests:**
+    * Implemented market feed endpoints (post, portfolio, tag, comment, etc) - [#368](https://github.com/bounswe/bounswe2024group2/issues/410)
+    * Implemented fetching news from RSS feeds mechanism - [#380](https://github.com/bounswe/bounswe2024group2/pull/380)
+    * Implemented user REST endpoints - [#414](https://github.com/bounswe/bounswe2024group2/pull/414)
+ 
+
+* **Additional information:** In addition to the tasks I have provided above, I also presented a part of our customer presentation.
 
 ### Furkan Şenkal
 * **Responsibilities:** I am a member of the mobile team, my duties involve developing the overall project structure and configuring and implementing the mobile application. 
