@@ -132,8 +132,38 @@ As for domain-specific UX design elements, we've also planned features such as a
 
 ### 3.1 The General Test Plan
 
+#### Frontend Testing
+- Testing will utilize the **Jest** library for comprehensive coverage.  
+- **Unit Tests**: Focus on individual React components to validate their functionality in isolation.  
+- **Integration Tests**: Simulate user interactions and workflows across multiple components, such as login, profile, and portfolio features.  
+
+##### Plan:
+1. Define critical UI components and their expected behavior.
+2. Write test cases for various user actions (e.g., form submission, navigation).
+3. Use Jest to measure test coverage and address any gaps.
+
+
+#### Mobile Testing
+- **Jest** will also be used for testing the React Native application.  
+- **Unit Tests**: Ensure proper rendering of components for different states and properties.  
+- **Integration Tests**: Validate navigation flows and end-to-end functionalities across mobile screens.
+
+##### Plan:
+1. Identify core features to test (e.g., login, profile navigation).  
+2. Write test cases to ensure consistent behavior on various devices.  
+3. Use Jest with React Native Testing Library for efficient test execution.
+
+
+#### Mock Data Strategy
+- **Faker** library will be used to generate realistic mock data for testing purposes.  
+- Ensure data relationships and constraints are handled for backend models and frontend views.
 
 ### 3.2 Generated Unit Test Reports
+
+- Utilize Jest’s reporting capabilities to monitor test results for frontend and mobile.
+- Backend test results will include coverage for all implemented endpoints and key functionalities.
+- Ensure a balanced focus on unit and integration testing across all layers.
+
 
 ## 4 **Planning and Team Process** 
 
