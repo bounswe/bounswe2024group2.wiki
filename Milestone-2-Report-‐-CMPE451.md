@@ -124,6 +124,8 @@ As for domain-specific UX design elements, we've also planned features such as a
 
 ### 2.3 Description of the Standard Being Utilized
 
+The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that specifies a structured format for creating and sharing annotations on digital resources. In our app, we will use this model to allow users to view and interact with news articles, portfolios, and stock information directly within posts using annotations. This integration aims to increase user engagement and facilitate a more comprehensive exchange of information. For more information, see [W3C‐Annotation](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation).
+
 ### 2.4 API documentation
 
 
