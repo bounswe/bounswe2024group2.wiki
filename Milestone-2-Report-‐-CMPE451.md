@@ -131,7 +131,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 #### Register
 * Will be used to register to the application
 * Requires email verification to login
-###### Request body
+##### Request body
 `
 {
   "username": "roketatar", 
@@ -140,8 +140,8 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
+#### Login
 ##### Login
-###### Login
 * Verified accounts can login via login endpoint
 * **Returns** refresh and access tokens on success
 ###### Request body
@@ -151,7 +151,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "password": "roket123", 
 }
 `
-###### Login refresh
+##### Login refresh
 * Used to refresh access tokens
 * **Returns** refresh and access tokens on success
 ###### Request body
@@ -161,7 +161,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-##### Logout
+#### Logout
 * Will be used to logout from the application
 ###### Request body
 `
@@ -170,8 +170,8 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-##### Profiles
-###### Get All
+#### Profiles
+##### Get All
 * Returns all profiles
 ###### Return body
 `
@@ -195,7 +195,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Post
+#### Post
 * Used to create a profile
 ###### Request body
 `
@@ -211,7 +211,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "location": "string"
 }
 `
-###### Get
+##### Get
 * Returns profile of given id
 ###### Return body
 `
@@ -228,7 +228,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "location": "string"
 }
 `
-###### Put
+##### Put
 * Used to replace existing profile
 * Requires id
 ###### Request body
@@ -245,7 +245,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "location": "string"
 }
 `
-###### Patch
+##### Patch
 * Used to update existing profile
 * Requires id
 ###### Request body
@@ -262,13 +262,13 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "location": "string"
 }
 `
-###### Delete
+##### Delete
 * Used to delete a profile. 
 * Requires id
 
 
-##### Posts
-###### Get All
+#### Posts
+##### Get All
 * Returns all posts
 ###### Return body
 `
@@ -297,7 +297,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Post
+##### Post
 * Used to create a post
 ###### Request body
 `
@@ -316,7 +316,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Get
+##### Get
 * Returns post of given id
 ###### Return body
 `
@@ -338,7 +338,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Put
+##### Put
 * Used to replace existing post
 * Requires id
 ###### Request body
@@ -358,7 +358,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Patch
+##### Patch
 * Used to update existing post
 * Requires id
 ###### Request body
@@ -378,7 +378,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Delete
+##### Delete
 * Used to delete a post. 
 * Requires id
 
@@ -386,8 +386,8 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 
 
-##### Comments
-###### Get All
+#### Comments
+##### Get All
 * Returns all comments
 ###### Return body
 `
@@ -405,7 +405,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Post
+##### Post
 * Used to create a comment
 ###### Request body
 `
@@ -415,7 +415,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "content": "string"
 }
 `
-###### Get
+##### Get
 * Returns comment of given id
 ###### Return body
 `
@@ -426,7 +426,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "content": "string"
 }
 `
-###### Put
+##### Put
 * Used to replace existing comment
 * Requires id
 ###### Request body
@@ -437,7 +437,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "content": "string"
 }
 `
-###### Patch
+##### Patch
 * Used to update existing post
 * Requires id
 ###### Request body
@@ -448,15 +448,15 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "content": "string"
 }
 `
-###### Delete
+##### Delete
 * Used to delete a post. 
 * Requires id
 
 
 
 
-##### Currencies
-###### Get All
+#### Currencies
+##### Get All
 * Returns all currencies
 ###### Return body
 `
@@ -473,7 +473,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Post
+##### Post
 * Used to create a currency
 ###### Request body
 `
@@ -482,7 +482,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "code": "string"
 }
 `
-###### Get
+##### Get
 * Returns currency of given id
 ###### Return body
 `
@@ -492,7 +492,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "code": "string"
 }
 `
-###### Put
+##### Put
 * Used to replace existing currency
 * Requires id
 ###### Request body
@@ -502,7 +502,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "code": "string"
 }
 `
-###### Patch
+##### Patch
 * Used to update existing currency
 * Requires id
 ###### Request body
@@ -512,15 +512,15 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "code": "string"
 }
 `
-###### Delete
+##### Delete
 * Used to delete a currency. 
 * Requires id
 
 
 
-##### News
+#### News
 * Used to get financial/crypto/stock news from various RSS feeds.
-###### News
+##### News
 * Returns news
 * Require a feed name: cryptocurrency or financial times
 ###### Request body
@@ -542,8 +542,8 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 `
 
 
-##### Tags
-###### Get All
+#### Tags
+##### Get All
 * Returns all tags
 ###### Return body
 `
@@ -560,7 +560,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Post
+##### Post
 * Used to create a tag
 ###### Request body
 `
@@ -569,7 +569,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "user_id": 0
 }
 `
-###### Get
+##### Get
 * Returns tag of given id
 ###### Return body
 `
@@ -579,7 +579,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "user_id": 0
 }
 `
-###### Put
+##### Put
 * Used to replace existing tag
 * Requires id
 ###### Request body
@@ -589,7 +589,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "user_id": 0
 }
 `
-###### Patch
+##### Patch
 * Used to update existing tag
 * Requires id
 ###### Request body
@@ -599,13 +599,13 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "user_id": 0
 }
 `
-###### Delete
+##### Delete
 * Used to delete a tag. 
 * Requires id
 
 
-##### Token
-###### Post
+#### Token
+##### Post
 * Used to create token
 ###### Request body
 `
@@ -621,7 +621,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "access": "string"
 }
 `
-###### Post
+##### Post
 * Used to refresh token
 ###### Request body
 `
@@ -638,9 +638,9 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 }
 `
 
-##### Stocks 
+#### Stocks 
 * 
-###### Get All
+##### Get All
 * Returns all stocks
 ###### Return body
 `
@@ -659,7 +659,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   ]
 }
 `
-###### Post
+##### Post
 * Used to create a stock
 * Stocks will be automatically created.
 ###### Request body
@@ -670,7 +670,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "currency": 0
 }
 `
-###### Get
+##### Get
 * Returns stock of given id, price is up-to-date
 ###### Return body
 `
@@ -682,7 +682,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "price": "string"
 }
 `
-###### Put
+##### Put
 * Used to replace existing stock
 * Requires id
 ###### Request body
@@ -693,7 +693,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "currency": 0
 }
 `
-###### Patch
+##### Patch
 * Used to update existing stock
 * Requires id
 ###### Request body
@@ -704,7 +704,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
   "currency": 0
 }
 `
-###### Delete
+##### Delete
 * Used to delete a stock. 
 * Requires id
 
