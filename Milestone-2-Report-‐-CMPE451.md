@@ -109,8 +109,8 @@ For the complete list of requirements, refer [here](https://github.com/bounswe/b
 | UX Design Choices    | In Progress | [UX Design Choices](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report-%E2%80%90-CMPE451#22-ux-design-choices) |
 | W3C Standard Decision & Implementation   | In Progress | [W3C Standard](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation) |
 | Lab 5 | Done | [Lab 5 PR](https://github.com/bounswe/bounswe2024group2/pull/372), [Lab 5 Meeting Notes](https://github.com/bounswe/bounswe2024group2/wiki/5th-Lab-Meeting-Report,-06.11.2024) |
-| Lab 6 | Done | [Lab 6 PR](https://github.com/bounswe/bounswe2024group2/pull/385), [Lab 6 Meeting Notes]() |
-| Lab 7 | Done | [Lab 7 PR](https://github.com/bounswe/bounswe2024group2/pull/399), [Lab 7 Meeting Notes]() |
+| Lab 6 | Done | [Lab 6 PR](https://github.com/bounswe/bounswe2024group2/pull/385) |
+| Lab 7 | Done | [Lab 7 PR](https://github.com/bounswe/bounswe2024group2/pull/399) |
 
 
 
