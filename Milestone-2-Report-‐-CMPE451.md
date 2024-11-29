@@ -748,7 +748,7 @@ The Web Annotation Data Model is a World Wide Web Consortium (W3C) standard that
 
 
 ## 4 **Planning and Team Process** 
-### 4.3 [Project Plan](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451)
+
 
 
 ## 5 Evaluations
@@ -995,36 +995,34 @@ However, we could prepare a more structured presentation plan, like going over s
 * **Additional information:** In addition to the tasks I have provided above, I also presented a part of our customer presentation.
 
 ### Furkan Şenkal
-* **Responsibilities:** I am a member of the mobile team, my duties involve developing the overall project structure and configuring and implementing the mobile application. 
+* **Responsibilities:** I was a member of the mobile team, I was responsible for improving authorization by creating user context for the mobile app and creating news page with backend connectivity. I also added loading indicator as a UX feature to the app and created Jest tests for the mobile app with my teammate @m-erkam.
 * **Main contributions:**
    
-  * Contributed to user scenarios and usecase diagrams.
-  * Designed and implemented login, register and forgot password page of mobile application.
-  * Made backend connection of login and register pages.
-  * Initialized the git environment for mobile project.
+  * Created news page for the mobile app and connected it to backend.
+  * Improved authorization by creating user context for the mobile app.
+  * Added UX design features to the mobile app such as loading indicators.
+  * Created Jest tests for the mobile app with my teammate @m-erkam.
+  * Researched how to implement the web annotation data model in the mobile application with my teammate @m-erkam.
 
 * **Code-related significant issues:**
 
-  * Issue [#267](https://github.com/bounswe/bounswe2024group2/issues/267) : Initialize git environment
-  * Issue [#351](https://github.com/bounswe/bounswe2024group2/issues/351) : Create login page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/317))
-  * Issue [#352](https://github.com/bounswe/bounswe2024group2/issues/352) : Create register page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/319))
-  * Issue [#353](https://github.com/bounswe/bounswe2024group2/issues/353) : Create forgot password page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/318))
+  * Issue [#407](https://github.com/bounswe/bounswe2024group2/issues/407) : Create news page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/417))
+  * Issue [#409](https://github.com/bounswe/bounswe2024group2/issues/409) : Create user context for the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/317))
+  * Issue [#387](https://github.com/bounswe/bounswe2024group2/issues/387) : Added loading indicator to the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/385))
+
 
 * **Non-code-related significant issues:**
 
-  * I made a research about W3C standarts. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/244))
-  * I created the user scenarios with my team member @cemgungor1. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/251))
-  * I created and updated the RAM Page. (related issues [1](https://github.com/bounswe/bounswe2024group2/issues/245), [2](https://github.com/bounswe/bounswe2024group2/issues/356),
-  * I created the usecase diagrams with my team member @cemgungor1. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/279))
-  
+  * I planned testing strategy for the mobile app with @m-erkam. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/403))
+  * I made research about and discuss the use of selected W3C standard in the mobile app with @m-erkam. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/373))
+
+
 * **Pull requests:** PRs apart from above
 
-  * [#334](https://github.com/bounswe/bounswe2024group2/pull/334): Bug fix about flatlist error that comes from mock data.
-  * [#335](https://github.com/bounswe/bounswe2024group2/pull/335): Bug fixes and enhancement of header alignment.
-  * [#337](https://github.com/bounswe/bounswe2024group2/pull/337): Bug fix about navigation stack.
+  * [#399](https://github.com/bounswe/bounswe2024group2/pull/399): Created Jest tests for the mobile app with @m-erkam.
 
 * **Additional information:**
-  * I contributed to the preparation of the requirements, and I prepared and documented the [lab report 4](https://github.com/bounswe/bounswe2024group2/wiki/Lab-Report-%234) and [lab meeting note 2](https://github.com/bounswe/bounswe2024group2/wiki/2nd-Lab-Meeting-Report,01.10.2024).
+  * Due to health problems of our selected presenter, I was urgently involved in the presentation of the milestone 2 demo. I also significantly contributed to the preparation of the milestone 2 report and created related wiki page for it, and I prepared and documented the [meeting notes 9](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%239-(28.11.2024)).
 
 ### Mahmut Buğra Mert
 * **Responsibilities:** I am in the frontend team. My responsibility was creating mock markets page for demo to explain futures of our web page to customers. Additionally, I created the Project Plan. Took part in creating Sequence Diagrams, writing User Requirements, taking some of the meeting notes, researching and reviewing issues.
@@ -1193,115 +1191,38 @@ However, we could prepare a more structured presentation plan, like going over s
 - To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
 
 ### Muhammed Erkam Gökcepınar
-* **Responsibilities:** I am part of the mobile team and responsible for the configuration of the mobile application and implementation of community, markets pages along with post creation with line charts. 
+* **Responsibilities:** I am part of the mobile team and responsible for the configuration and implementation of the mobile application and designing the general structure of the project. 
 
 * **Main contributions:** 
 
-  * Created create post page including post creation and its backend connection
-  * Created community page that shows the posts retreived from the backend
-  * Created markets page which visualize BIST and S&P stocks with their description and prices
-  * Configured Jest framework in mobile app for testing.
-  * Configured the mobile project and created APK file for the release
-
-*  **API Contributions**
-
-    *  **API Endpoint**: `POST /posts/`, 
-    * **Description**: Since our application has a community part that people can share their ideas about stocks, news and portfolios, post creation is an essential feature that we should integrate to mobile application.
-  
-* **Scenario**: This endpoint is required when a user want to share a post with the community.
-    * **Implementation**
-
- ```javascript
-const handleCreation = async () => {
-    const postData = {
-        title: postTitle,
-        content: postContent,
-        liked_by:[],
-        tags:tags,
-        portfolios:[]
-    };
-
-    const postURL = baseURL + '/posts/';
-
-    try {
-        const response = await fetch(postURL, {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-                'Authorization': `Bearer ${accessToken}`,
-                'X-CSRFToken': 'WTyfHMRCB4yI4D5IhdreWdnFDe6skYPyBbenY9Z5F5VWc7lyii9zV0qXKjtEDGRN',
-            },
-            body: JSON.stringify(postData)
-        });
-
-        if (response.ok) {
-            const jsonResponse = await response.json();
-            //console.log('Response:', jsonResponse);
-            navigation.navigate("CommunityPage");
-           
-        } else {
-          const errorResponse = await response.json();
-          console.log('Error Response:', errorResponse);
-          
-          throw new Error('Network response was not ok.');
-            
-        }
-    } catch (error) {
-      
-        console.error('Error:', error);
-    }
-  };      
- ```
-   
-* **Example Call**:
-
-    ```javascript
-    <TouchableOpacity 
-        style={styles.postButton}
-        onPress={() => handleCreation()}
-    >
-    ```
-
-* **Example Response**:
-      
-    ```json
-    [
-      {
-        "id": 1,
-        "title": "Exploring Global Market Opportunities",
-        "content": "As the world becomes increasingly interconnected, investors have more opportunities than ever to explore markets beyond their borders. This post delves into emerging markets and potential areas for investment that could yield significant returns.",
-        "author": 6,
-        "created_at": "2024-11-24T14:02:52.464136Z",
-        "updated_at": "2024-11-24T14:02:52.464227Z",
-        "liked_by": [],
-        "tags": [],
-        "portfolios": []
-      }
-    ]
-    
-
-
-* **Use in Project**: This endpoint ensures that the post to be created is created appropriately checking the access token and gains the functionality to send the posts to the backend.
+  * Contributed to system requirements and class diagrams 
+  * Helped to design of the page structure of the app and implementation of the functionalities
+  * Configured the mobile project and solved the initialization errors
+  * Designed and implemented home and profile page of mobile application
 
 * **Code-related significant issues:**
 
-  * Issue [#386](https://github.com/bounswe/bounswe2024group2/issues/386) : Initialize dark mode in mobile app
-  * Issue [#398](https://github.com/bounswe/bounswe2024group2/issues/398) : Create markets page of the mobile app 
-  * Issue [#405](https://github.com/bounswe/bounswe2024group2/issues/405) : Create community page of the mobile app and connect it to the backend 
-  * Issue [#406](https://github.com/bounswe/bounswe2024group2/issues/406) : Create post creation page of the mobile app and connect it to the backend 
+  * Issue [#261](https://github.com/bounswe/bounswe2024group2/issues/261) : Initialize mobile application (related [PR](https://github.com/bounswe/bounswe2024group2/pull/308))
+  * Issue [#305](https://github.com/bounswe/bounswe2024group2/issues/305) : Create home page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/328))
+  * Issue [#325](https://github.com/bounswe/bounswe2024group2/issues/325) : Create profile page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/329))
 
-* **Management-related significant issues:**
+* **Non-code-related significant issues:**
 
-  * Issue [#403](https://github.com/bounswe/bounswe2024group2/issues/403) : I made a research about how to create unit tests and planned testing in mobile . 
- 
+  * I made a research about graphics manipulation tools for web and mobile app. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/241))
+  * I significantly contributed to write requirements in general and wrote the system requirements. (related issues [1](https://github.com/bounswe/bounswe2024group2/issues/242), [2](https://github.com/bounswe/bounswe2024group2/issues/273), [3](https://github.com/bounswe/bounswe2024group2/issues/293))
+  * I have created the account on DigitalOcean. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/258))
+  * I created the class diagrams with my team member @Halil-Ibrahim-Kasapoglu. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/258))
 
-* **Pull requests:** 
+* **Pull requests:** PRs apart from above
 
-  * [#419](https://github.com/bounswe/bounswe2024group2/pull/419): Create markets page for mobile
-  * [#421](https://github.com/bounswe/bounswe2024group2/pull/421): Create community page for mobile
-  * [#423](https://github.com/bounswe/bounswe2024group2/pull/423): Create post creation page for mobile
-  * While merging the PR [#423](https://github.com/bounswe/bounswe2024group2/pull/423), We will face a situation that doesn't allow us to seeing the differences in Github. Therefore, I need to made the necessary changes in command line. Solving the conflicts was a bit challanging, but with my teammate @furkansenkal, we removed reduntant parts of the code and we succeeded to run the mobile app in the first try after merging.
+  * [#310](https://github.com/bounswe/bounswe2024group2/pull/310): Moving the project structure from Expo to React Native cli
+  * [#341](https://github.com/bounswe/bounswe2024group2/pull/341): Last bug fixes including header and navigation problems
 
+* **Additional information:**
+
+  * I generated the apk of our mobile application.
+  * I presented the mobile part in the first milestone presentation.
+  * I worked on the integration of graphics library in our mobile app, but I can not integrate graphics until the first milestone.
 
 ### Rafet Oğuz Pançuk
 * **Responsibilities:** I am part of the backend team and responsible for preparation of elicitation questions and mobile mock up pages.
