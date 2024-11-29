@@ -1076,6 +1076,76 @@ I was a member of the frontend team for web development. I was responsible for c
   * Connected Post View with backend.
   * Created unit test for Community Page.
   * Upgraded Project Plan
+#### API Contributions
+
+- **API Endpoint**: `POST /posts/`
+  
+    - **Implementation**
+   ```javascript
+    const handleCreation = async () => {
+   const postData = {
+       title: postTitle,
+       content: postContent,
+       liked_by:[],
+       tags:tags,
+       portfolios:[]
+   };
+
+   const postURL = baseURL + '/posts/';
+
+   try {
+       const response = await fetch(postURL, {
+           method: 'POST',
+           headers: {
+               'Content-Type': 'application/json',
+               'Authorization': `Bearer ${accessToken}`,
+               'X-CSRFToken': 'WTyfHMRCB4yI4D5IhdreWdnFDe6skYPyBbenY9Z5F5VWc7lyii9zV0qXKjtEDGRN',
+           },
+           body: JSON.stringify(postData)
+       });
+
+       if (response.ok) {
+           const jsonResponse = await response.json();
+           //console.log('Response:', jsonResponse);
+           navigation.navigate("CommunityPage");
+          
+       } else {
+         const errorResponse = await response.json();
+         console.log('Error Response:', errorResponse);
+         
+         throw new Error('Network response was not ok.');
+           
+       }
+   } catch (error) {
+     
+       console.error('Error:', error);
+   }
+
+- **Example Call**:
+    ```javascript
+      const response = await axios.post(
+        `${process.env.REACT_APP_API_BASE_URL}/posts/`,
+        postData,
+        { headers }
+      );
+
+- **Example Response**:
+     ```json
+    [
+      {
+        "id": 1,
+        "title": "Exploring Global Market Opportunities",
+        "content": "As the world becomes increasingly interconnected, investors have more opportunities than ever to explore markets beyond their borders. This post delves into emerging markets and potential areas for investment that could yield significant returns.",
+        "author": 6,
+        "created_at": "2024-11-24T14:02:52.464136Z",
+        "updated_at": "2024-11-24T14:02:52.464227Z",
+        "liked_by": [],
+        "tags": [],
+        "portfolios": []
+      }
+    ]
+
+ 
 
 * **Code-related significant issues:**
   * Issue [#392](https://github.com/bounswe/bounswe2024group2/issues/392), [#391](https://github.com/bounswe/bounswe2024group2/issues/391). Create Post Page and its connection.
