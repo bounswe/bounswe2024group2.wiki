@@ -1193,38 +1193,115 @@ However, we could prepare a more structured presentation plan, like going over s
 - To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
 
 ### Muhammed Erkam Gökcepınar
-* **Responsibilities:** I am part of the mobile team and responsible for the configuration and implementation of the mobile application and designing the general structure of the project. 
+* **Responsibilities:** I am part of the mobile team and responsible for the configuration of the mobile application and implementation of community, markets pages along with post creation with line charts. 
 
 * **Main contributions:** 
 
-  * Contributed to system requirements and class diagrams 
-  * Helped to design of the page structure of the app and implementation of the functionalities
-  * Configured the mobile project and solved the initialization errors
-  * Designed and implemented home and profile page of mobile application
+  * Created create post page including post creation and its backend connection
+  * Created community page that shows the posts retreived from the backend
+  * Created markets page which visualize BIST and S&P stocks with their description and prices
+  * Configured Jest framework in mobile app for testing.
+  * Configured the mobile project and created APK file for the release
+
+*  **API Contributions**
+
+    *  **API Endpoint**: `POST /posts/`, 
+    * **Description**: Since our application has a community part that people can share their ideas about stocks, news and portfolios, post creation is an essential feature that we should integrate to mobile application.
+  
+* **Scenario**: This endpoint is required when a user want to share a post with the community.
+    * **Implementation**
+
+ ```javascript
+const handleCreation = async () => {
+    const postData = {
+        title: postTitle,
+        content: postContent,
+        liked_by:[],
+        tags:tags,
+        portfolios:[]
+    };
+
+    const postURL = baseURL + '/posts/';
+
+    try {
+        const response = await fetch(postURL, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Authorization': `Bearer ${accessToken}`,
+                'X-CSRFToken': 'WTyfHMRCB4yI4D5IhdreWdnFDe6skYPyBbenY9Z5F5VWc7lyii9zV0qXKjtEDGRN',
+            },
+            body: JSON.stringify(postData)
+        });
+
+        if (response.ok) {
+            const jsonResponse = await response.json();
+            //console.log('Response:', jsonResponse);
+            navigation.navigate("CommunityPage");
+           
+        } else {
+          const errorResponse = await response.json();
+          console.log('Error Response:', errorResponse);
+          
+          throw new Error('Network response was not ok.');
+            
+        }
+    } catch (error) {
+      
+        console.error('Error:', error);
+    }
+  };      
+ ```
+   
+* **Example Call**:
+
+    ```javascript
+    <TouchableOpacity 
+        style={styles.postButton}
+        onPress={() => handleCreation()}
+    >
+    ```
+
+* **Example Response**:
+      
+    ```json
+    [
+      {
+        "id": 1,
+        "title": "Exploring Global Market Opportunities",
+        "content": "As the world becomes increasingly interconnected, investors have more opportunities than ever to explore markets beyond their borders. This post delves into emerging markets and potential areas for investment that could yield significant returns.",
+        "author": 6,
+        "created_at": "2024-11-24T14:02:52.464136Z",
+        "updated_at": "2024-11-24T14:02:52.464227Z",
+        "liked_by": [],
+        "tags": [],
+        "portfolios": []
+      }
+    ]
+    
+
+
+* **Use in Project**: This endpoint ensures that the post to be created is created appropriately checking the access token and gains the functionality to send the posts to the backend.
 
 * **Code-related significant issues:**
 
-  * Issue [#261](https://github.com/bounswe/bounswe2024group2/issues/261) : Initialize mobile application (related [PR](https://github.com/bounswe/bounswe2024group2/pull/308))
-  * Issue [#305](https://github.com/bounswe/bounswe2024group2/issues/305) : Create home page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/328))
-  * Issue [#325](https://github.com/bounswe/bounswe2024group2/issues/325) : Create profile page of the mobile app (related [PR](https://github.com/bounswe/bounswe2024group2/pull/329))
+  * Issue [#386](https://github.com/bounswe/bounswe2024group2/issues/386) : Initialize dark mode in mobile app
+  * Issue [#398](https://github.com/bounswe/bounswe2024group2/issues/398) : Create markets page of the mobile app 
+  * Issue [#405](https://github.com/bounswe/bounswe2024group2/issues/405) : Create community page of the mobile app and connect it to the backend 
+  * Issue [#406](https://github.com/bounswe/bounswe2024group2/issues/406) : Create post creation page of the mobile app and connect it to the backend 
 
-* **Non-code-related significant issues:**
+* **Management-related significant issues:**
 
-  * I made a research about graphics manipulation tools for web and mobile app. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/241))
-  * I significantly contributed to write requirements in general and wrote the system requirements. (related issues [1](https://github.com/bounswe/bounswe2024group2/issues/242), [2](https://github.com/bounswe/bounswe2024group2/issues/273), [3](https://github.com/bounswe/bounswe2024group2/issues/293))
-  * I have created the account on DigitalOcean. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/258))
-  * I created the class diagrams with my team member @Halil-Ibrahim-Kasapoglu. (related [issue](https://github.com/bounswe/bounswe2024group2/issues/258))
+  * Issue [#403](https://github.com/bounswe/bounswe2024group2/issues/403) : I made a research about how to create unit tests and planned testing in mobile . 
+ 
 
-* **Pull requests:** PRs apart from above
+* **Pull requests:** 
 
-  * [#310](https://github.com/bounswe/bounswe2024group2/pull/310): Moving the project structure from Expo to React Native cli
-  * [#341](https://github.com/bounswe/bounswe2024group2/pull/341): Last bug fixes including header and navigation problems
+  * [#419](https://github.com/bounswe/bounswe2024group2/pull/419): Create markets page for mobile
+  * [#421](https://github.com/bounswe/bounswe2024group2/pull/421): Create community page for mobile
+  * [#423](https://github.com/bounswe/bounswe2024group2/pull/423): Create post creation page for mobile
+  * While merging the PR [#423](https://github.com/bounswe/bounswe2024group2/pull/423), We will face a situation that doesn't allow us to seeing the differences in Github. Therefore, I need to made the necessary changes in command line. Solving the conflicts was a bit challanging, but with my teammate @furkansenkal, we removed reduntant parts of the code and we succeeded to run the mobile app in the first try after merging.
 
-* **Additional information:**
-
-  * I generated the apk of our mobile application.
-  * I presented the mobile part in the first milestone presentation.
-  * I worked on the integration of graphics library in our mobile app, but I can not integrate graphics until the first milestone.
 
 ### Rafet Oğuz Pançuk
 * **Responsibilities:** I am part of the backend team and responsible for preparation of elicitation questions and mobile mock up pages.
