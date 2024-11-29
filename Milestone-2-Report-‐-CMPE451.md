@@ -1022,7 +1022,7 @@ However, we could prepare a more structured presentation plan, like going over s
   * [#399](https://github.com/bounswe/bounswe2024group2/pull/399): Created Jest tests for the mobile app with @m-erkam.
 
 * **Additional information:**
-  * Due to health problems of our selected presenter, I urgently involved in the presentation of the milestone 2 demo. I also significantly contributed to the preparation of the milestone 2 report and created related wiki page for it, and I prepared and documented the [meeting notes 9](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%239-(28.11.2024)).
+  * I presented a part of the milestone 2 demo. I also significantly contributed to the preparation of the milestone 2 report and created related wiki page for it, and I prepared and documented the [meeting notes 9](https://github.com/bounswe/bounswe2024group2/wiki/General-Meeting-%239-(28.11.2024)).
 
 ### Mahmut Buğra Mert
 * **Responsibilities:** I am in the frontend team. My responsibility was creating mock markets page for demo to explain futures of our web page to customers. Additionally, I created the Project Plan. Took part in creating Sequence Diagrams, writing User Requirements, taking some of the meeting notes, researching and reviewing issues.
