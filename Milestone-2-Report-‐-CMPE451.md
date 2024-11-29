@@ -784,101 +784,110 @@ Here is the [link](https://github.com/bounswe/bounswe2024group2/wiki/Project-Pla
 
 ## 5 Evaluations
 
-### 5.1 Customer Feedback Summary
+### 5.1 Customer Feedbacks & Reflections
+We presented our work for milestone 2 to the customer on November 26th, 2024. Here are the feedbacks and our reflections on the customer presentation:
 
-### 5.2 Evaluation of the Status of Deliverables
+* **Link between tags and news:** Our application has tags that can be created by some users and they are used to specify the posts according to the mentioned topics .
+    * The customer recommend that as well as the posts, the news can be specified using these tags.
+    * The news is received from RSS feeds of some news sources like Financial Times, hence it is classified with respect to their sources. 
+    * **Action Plan:** We will consider ways of linking the news with tags and analyze the effects the change on the development complexity.
+    * **Impact:** Since the news is retreived directly from RSS feeds, adding tags to it will create extra proccessing time and effort during the retreival of news.
 
-#### 5.2.1 Software Requirements Specification
-This deliverable is completed and will not need a revision unless the customer strongly addresses a change mid-project.
 
-#### 5.2.2 Software Design (UML Diagrams)
-Class, use case, and sequence diagrams are completed and again, as long as the customer doesn't want a change that causes a change in requirements, the design part will not need a revision.
 
-#### 5.2.3 Scenarios and Mockups
-Detailed 5 scenarios are written incorporating different requirements and providing a broad image of our application. 
 
-Mockups, again, are created in detail to reflect the features we addressed in requirements. Also, since the code implementation has started, mockups will be used as a reference. So, mockups should have been completed before the milestone deadline, and they are.
+### 5.2 Evaluation of Status of Deliverables
 
-#### 5.2.4 Project Plan and RAM
-The project plan is created to give a broad roadmap for our project. However, we believe there might be small shifts in the dates in the future.
+#### 5.2.1 Progress of Requirements  
+We have made good progress on many of the requirements we set at the beginning of the project. Features like showing stock prices and information, retrieving news from RSS feeds, creating posts, and linking graphics and news to posts have been implemented. Most of the API endpoints are also ready. The remaining work involves connecting these features to the backend, which we believe will not cause significant delays to our project plan.  
 
-The RAM is created, and responsibilities for everyone are addressed clearly. However, during the project, there might be small changes in the details, but we do not expect huge changes here.
+#### 5.2.2 Domain-Specific UX Design Decisions  
+Since our app focuses on finance, we discussed early on how to best display prices and other data. We decided to use visual graphs to make the information easy to understand. We also added a dark mode because financial apps can be used at any time of the day, and this improves usability in low-light conditions. To make the app more user-friendly, we included loading indicators to show when data is being processed. These decisions were made to enhance the overall experience for our users.  
+
+#### 5.2.3 Use of W3C Standard - Annotation  
+Although we have not fully implemented this yet, we have decided to use the **W3C Web Annotation Data Model** for connecting posts, news, and graphics. This choice will help ensure consistency and flexibility in our app's data management. However, integrating this standard will require additional work, which could slightly affect our project timeline. We plan to manage this carefully to minimize any delays while ensuring the standard is properly applied.  
+
+#### 5.2.4 API Documentation  
+The API documentation is complete, with detailed explanations of endpoints, request parameters, and expected responses. This will make it easier for us to connect the front-end and back-end features. Since the documentation is ready, it will not delay our project and will help keep the development process smooth and on track.  
 
 #### 5.2.4 Weekly Reports and Meetings
 We regularly documented all lab reports and meetings. We have three different meeting notes as lab meeting notes, weekly meeting notes, and sub-group meeting notes like backend meeting notes.
 
 Each kind of these meeting notes and reports can be found on our wiki page [here](https://github.com/bounswe/bounswe2024group2/wiki).
 
-### 5.3 Evaluation of Tools
 
-#### 5.3.1 VSCode
-VSCode has supported our development across both the front-end and back-end, providing a consistent and reliable environment for writing, testing, and debugging our code. Its cross-platform capability has also been crucial, as our team members use a mix of operating systems.
+### 5.3 Evaluation of Tools  
 
-#### 5.3.2 Github Desktop
-Github Desktop was useful at first since it allowed some of us to handle branches and commits easily. 
+#### 5.3.1 VSCode  
+VSCode has been a great tool for both front-end and back-end development, providing a stable and consistent environment for writing, testing, and debugging code. Its ability to run on different operating systems has been especially helpful since our team uses a mix of platforms.  
 
-#### 5.3.3 React 
-Since React is widely used for frontend applications and we were familiar with it from a previous course, we had a relatively easy time with it. Also, there were lots of tutorials that we could utilize. Additionally, packages like NPM helped us utilize hot reloads on local which was again an advantage of using React and JS.
+#### 5.3.2 GitHub Desktop  
+At the beginning of the project, GitHub Desktop made it easier for some of us to manage branches and commits, especially those less familiar with command-line tools.  
 
-#### 5.3.4 React Native
-When creating the mobile application, we used React Native. Despite the complicated installation and clean-up process, the language's simplicity and speed gave us an advantage when writing. One of the things that motivated us to use it was the fact that people who specialize in the mobile side are accustomed to it.
+#### 5.3.3 React  
+React was a natural choice for our front-end development because of its popularity and our prior experience with it in a course. Its strong ecosystem and the availability of tutorials and resources made it easier for us to get started. Using NPM for packages also allowed us to enable hot reloads locally, which sped up development.  
 
-The only problem we faced was the decision of using expo. It had a trade-off for easy compatibility with the usage of some packages. To be able to use some graph-related packages, we decided not to use expo.
+#### 5.3.4 React Native  
+We chose React Native for mobile development due to its simplicity and efficiency. Although the installation and cleanup processes were challenging, the language's ease of use helped us develop faster. We decided not to use Expo to ensure compatibility with some graph-related packages.  
 
-#### 5.3.5 Django
-For the backend development of our app, we used Django, a high-level Python web framework. Django's MVC architecture enhanced code readability and maintainability for our app. Additionally, Django's built-in ORM facilitated seamless integration with our chosen database management system, MySQL. Finally, its clear documentation provided access to a wealth of tutorials, forums, and third-party packages that have helped us throughout our implementation.
+#### 5.3.5 Jest Framework  
+We used the Jest framework for unit testing our JavaScript code. Jest’s easy setup and extensive documentation made it simple to test components and functions. Its built-in mocking and snapshot testing features were particularly helpful in ensuring code reliability during development.  
 
-One downside of Django was, however, its migration dependency which caused us to manually delete some migrations to implement our custom models on built-in ones.
+#### 5.3.6 Android Studio  
+For debugging and testing our React Native application, we used Android Studio. It allowed us to test the app on virtual devices and debug native-level issues. Though it required significant system resources, its comprehensive tools were invaluable during mobile app development.  
 
-#### 5.3.6 Mermaid 
-We used Mermaid when writing the use case and class diagrams. The most functional feature for us was that we did not need to download or pay anything to use the site's free live editor, and the editor also allowed us to instantly see the effect of the code we wrote on the diagram.
+#### 5.3.7 Django  
+Django was used for our back-end development because of its clear architecture and built-in features like ORM. These made it easier to integrate with MySQL and maintain readable code. Django’s rich documentation and community support also provided solutions when we faced challenges. However, dealing with migration dependencies sometimes required manual fixes, which slowed us down.  
 
-#### 5.3.7 PlantUml
-In order to create sequence diagrams, we used Plant UML. As programmers, it was delightful to only code and not draw anything for our diagram.
+#### 5.3.8 Mermaid  
+We used Mermaid to create use case and class diagrams. The free live editor was very practical since it allowed us to see the effects of our code instantly without needing to download anything.  
 
-#### 5.3.8 Docker
-Docker has played a crucial role in our deployment strategy, providing a consistent environment for our application across different stages of development and production. We dockerized our app and could easily test on our computers without encountering system compatibility issues.
+#### 5.3.9 PlantUML  
+PlantUML was used to create sequence diagrams. As programmers, we found it convenient to write code instead of drawing diagrams manually.  
 
-#### 5.3.9 Digital Ocean 
-Digital Ocean has served as our hosting platform, offering scalable and reliable infrastructure to deploy and manage our application in a production environment. There was a 200$ free starter pack for 1 year that we benefited from using the Github Student Developer Pack. It enabled us to connect it with SSH so that we had full control (seeing logs etc.).
+#### 5.3.10 Docker  
+Docker played an important role in our deployment strategy. It allowed us to create consistent environments for development and production, avoiding compatibility issues. By dockerizing our app, we could test it easily across different systems.  
 
-#### 5.3.10 Discord
-In the first weeks, we used Discord for our weekly meetings and as we defined development teams like frontend, backend, and mobile, we opened different channels to communicate and hold records separately. This feature helped us organize the development process.
+#### 5.3.11 Digital Ocean  
+Digital Ocean was our hosting platform. We benefited from the $200 free credits from the GitHub Student Developer Pack, which allowed us to use Digital Ocean's scalable infrastructure. The SSH connection gave us full control to manage logs and configurations.  
 
-#### 5.3.11 WhatsApp
-We used WhatsApp for urgent things and meeting reminders. This helped us prioritize the messages from the WhatsApp group.
-After Discord was unreachable, we created WhatsApp groups for sub-groups like backend, frontend, and mobile.
+#### 5.3.12 Loglevel  
+We integrated the `loglevel` package into our application for managing logs. It allowed us to create detailed logs during development and production while keeping them organized by log levels. This was especially helpful for debugging and monitoring issues efficiently.  
 
-#### 5.3.12 Jitsi
-After Discord was restricted in Turkey, we switched to Jitsi for our weekly meetings as it has provided us with unlimited meeting time.
+#### 5.3.13 Discord  
+In the initial weeks, Discord was our primary tool for weekly meetings. We created separate channels for front-end, back-end, and mobile teams, which made communication more organized and efficient.  
 
-#### 5.3.13 Kubernetes
-We have used Kubernetes on our deployment VMs as container orchestrators. It allowed us to easily monitor via its dashboard and also provided us with many benefits like DNS through service names, always on pods, and also allowed us to distribute resources as we wished.
+#### 5.3.14 WhatsApp  
+We used WhatsApp for urgent communications and meeting reminders. After Discord became unavailable, we also created sub-groups on WhatsApp for each development team, which helped keep our communication structured.  
 
-#### 5.3.14 GitHub Actions
-We have used GitHub actions as one of our CI/CD tools. It allowed us to automatically deploy dev environment without any additional concerns. It really faster our development process. 
+#### 5.3.15 Jitsi  
+When Discord was blocked in Turkey, we switched to Jitsi for weekly meetings. Its unlimited meeting time feature allowed us to continue collaborating without interruptions.  
 
-#### 5.3.15 Docker Hub
-We have pushed our images on the public docker hub registry. It allowed us to quickly change the images on dev servers, rollback in need, etc.  Also It helped us to create automated deployment workflows.
+#### 5.3.16 Kubernetes  
+We used Kubernetes for container orchestration on our deployment virtual machines. It made monitoring easier with its dashboard and provided benefits like resource distribution, DNS through service names, and ensuring pods were always running.  
 
-### 5.4 Evaluation of Processes
+#### 5.3.17 GitHub Actions  
+GitHub Actions was an essential part of our CI/CD pipeline. It enabled us to automatically deploy the development environment, which accelerated our workflow and saved time during development.  
 
-#### 5.4.1 Pull-request and naming
-We paid close attention to having reviewers on each pull-request and having distinct branch names. We defined commit conventions and PR title and description conventions. This rigorous process ensured code quality and maintainability.
+#### 5.3.18 Docker Hub  
+We pushed our images to Docker Hub, which helped us quickly update dev servers, roll back when needed, and automate deployment workflows.  
 
-#### 5.4.2 Teaming
-For the preparation and development of the application, we gave importance to always distribute the load evenly and have a reviewer for all work. Hence, we created teams ensuring this. We will continue the distribution of work this way.
+### 5.4 Evaluation of Processes  
 
-#### 5.4.3 Notes
-We had moderators, note takers, and wiki editors for every meeting; hence there was a reviewing mechanism inherently, and they were neatly recorded. We will continue this method.
+#### 5.4.1 Pull-Requests and Naming  
+We followed strict conventions for branch names, commit messages, and pull-request titles. Each pull request was reviewed by a team member to ensure code quality. This process improved the maintainability of our codebase.  
 
-#### 5.4.4 Issues
-Issues allowed us to record and review all work we need to do and did. We also created new templates for issues which made issue opening easier and have a more general look. We agree that continuing this procedure will ensure that no work will lack documentation.
+#### 5.4.2 Teaming  
+To balance workloads and ensure quality, we divided the team into groups (front-end, back-end, and mobile) and assigned reviewers for all tasks. This helped us maintain consistent progress across all parts of the project.  
 
-#### 5.4.5 Presentation
-After preparing the development part of customer milestone 1, we presented the current state and details of further implementations of the project to the customer. During the preparation process, we planned who would present which part, which was nice.
+#### 5.4.3 Notes  
+During meetings, we assigned roles like moderators, note-takers, and wiki editors. This created a built-in review process for recording and organizing our discussions.  
 
-However, we could prepare a more structured presentation plan, like going over some user scenarios and providing each feature in those scenario flows. This way, the customer could better understand the impact of each feature on the user.
+#### 5.4.4 Issues  
+We tracked our tasks using GitHub Issues, which allowed us to document and review all work efficiently. By creating templates for issues, we standardized the process, making it easier to stay organized.  
+
+#### 5.4.5 Presentation  
+For our second milestone, we presented the current progress and plans for the project. We divided presentation tasks among team members, which helped us cover all aspects of the project. However, we realized that structuring the presentation around user scenarios could have made it easier for the customer to understand the features and their impact on the user experience. We plan to improve this approach in future presentations.  
 
 
 
