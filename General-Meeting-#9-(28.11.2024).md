@@ -24,7 +24,7 @@
 
 ---
 
-## Discussions and Action Items
+## Action Items
 
 ### Annotation
 - Backend missing features identified.
