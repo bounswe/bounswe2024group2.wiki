@@ -1,38 +1,66 @@
-- **Duration:** 2 hours
-- **Meeting Place/Platform:** Jitsi
-- **Minutes taken by:** Furkan Şenkal
-- **Author of the wiki page:** Furkan Şenkal
-## Attendees
+# Meeting Notes 10
+**Date:** 04.12.2024  
+**Duration:** 1 hour 30 minutes (21:00 - 22:30)  
+**Meeting Place/Platform:** Jitsi  
+**Minutes taken by:** Furkan Şenkal  
 
+## Attendees
 - [x] **Rukiye Aslan**
 - [x] **Cem Güngör**
 - [x] **Halil İbrahim Kasapoğlu**
 - [x] **Mahmut Buğra Mert**
 - [x] **Muhammed Erkam Gökçepınar**
-- [ ] **Kamil Deniz Coşkuner**
 - [x] **Furkan Şenkal**
-- [ ] **Oğuz Pançuk** 
+- [ ] **Kamil Deniz Coşkuner**
+- [x] **Oğuz Pançuk**
 
-## Pre-Meeting
-* No pre-meeting notes.
+---
 
 ## Agenda
+1. Roadmap for Milestone 3.
+2. Absent features.
+3. Current shortcomings.
+4. Task checklists.
 
-* Task distribution for milestone 2 report
+---
 
-## Action Items
+## Discussions and Action Items
 
-- Planning and Team Process part of the report is assigned to Buğra.
-- Testing part of the report is assigned to Halil and Oğuz.
-- Evaluation part of the report is assigned to Erkam.
-- API documentation part of the report is assigned to Cem.
-- Outline of the report, requirements addressed part and deliverables part are assigned to Furkan.
-- Template for individual contributions is assigned to Rukiye. 
+### Annotation
+- Backend missing features identified.
+
+### Backend
+- Annotation: Allow annotations on post texts.
+- Missing APIs:
+  - Follow/Unfollow.
+  - Like/Dislike.
+  - Comment.
+- Stock details feature: Fetch stock details and prices.
+- Tags functionality.
+- Semantic search implementation.
+- RSS timeout issue resolution.
+- Backend testing tasks.
+
+### Frontend
+- **Post page**: Define how comments, likes, usernames, tags, and annotations will appear. Assigned to bugra
+- **Portfolio page**: Development task remains unassigned. Assigned to halil.
+- **Markets page**: To be designed.
+- **Home page**: Enhancements required.
+- **Profile page**: Assigned to Kamil for adjustments.
+- **Admin page**: Unclear scope, may be removed from the milestone.
+- **Testing**: Jest testing setup.
+- **Deux integration**: To be implemented.
+- **Faker usage**: Explore its application in testing.
+
+### Mobile
+- **Post page**: Erkam to evaluate annotation appearance.
+- **Portfolio page**: Assigned to Furkan.
+- **Network errors**: Investigate and resolve intermittent mobile network errors.
+- **Testing**: Jest testing setup.
+- **Deux integration**: To be implemented.
+
 
 ## Decisions Made
-
-- Divided tasks across all team members.
-- Milestone 2 report must be completed by Friday 22.00.
-
-
-
+1. Added a "Discuss this news" button for user discussions on news articles.
+2. Task distribution for Milestone 3 based on the above roadmap.
+3. Conduct brainstorming on milestone presentation scenarios.
