@@ -3,7 +3,6 @@
 ## Glossary
 - **Admin**: A user type with privileges like banning user accounts, removing posts, and hiding comments.
 - **Badge**: Feature granting users new abilities within the application (e.g., influence over posts).
-- **Bookmark**: Allows users to save posts for future reference.
 - **Comment**: A textual response to a post, added by registered users.
 - **Currency**: Refers to monetary units discussed, tracked, and added to portfolios.
 - **Email Verification**: Confirms a user's email during registration before login.
