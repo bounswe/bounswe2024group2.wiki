@@ -32,7 +32,7 @@
 | Annotation implementation (Backend)| Rukiye               | --         | --          |
 | Market functionality (Backend)     | Cem                  | --         | --          |
 | Market functionality (Frontend)    | Halil                | --         | --          |
-| Annotation and Post (Frontend)     | Buğra                | --         | --          |
+| Annotation and Post (Frontend)     | Buğra                | [481](https://github.com/bounswe/bounswe2024group2/issues/481) | --          |
 | Post functionality (Mobile)        | Erkam                | --         | --          |
 | Portfolio, Profile, Market (Mobile)| Furkan               | --         | --          |
 
