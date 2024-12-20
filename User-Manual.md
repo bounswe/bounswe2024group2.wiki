@@ -111,7 +111,7 @@ Manage your investments effectively using the **Portfolio** feature.
 2. Click on **Create Post** to:
    - Add a title, tags, and content.
    - Include optional graphs, portfolio data, or related news links.
-3. Save or publish your post for the community to view.
+3. Publish your post for the community to view.
 
 ---
 
