@@ -39,29 +39,38 @@
 * [Milestone 2 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-2-Report-%E2%80%90-CMPE451)
 * [Milestone 3 Report](https://github.com/bounswe/bounswe2024group2/wiki/Milestone-3-Report-%E2%80%90-CMPE451)
 
-## 📑 Project Documents
+## 📑 Project Artifacts
 
-### 📜 Docs
-* [W3C Standard](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation)
+### 📖 Manuals
+* [User Manual]()
+* [System Manual]()
 
-### 📋 Requirements & Elicitation
+### 📑 Other Artifacts
+
+#### 📋 Software Requirements Specification
 * [Requirements](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2024group2/wiki/Elicitation-Questions-(CMPE451))
 
-### ✏️  Scenarios & Mockups
+#### 📊 Software Design Documents
+* [Class Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)
+
+#### ✏️ User Scenarios & Mockups
 * [User Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451)
 * [Demo Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/Demo-Scenarios)
 * [User Group Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenario-Groups)
 * [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)
 
-### 🗂 Plan & Roles
+#### 🗂 Project Plan
 * [Project Plan](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451)
 
-### 📊 Diagrams
-* [Class Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451)
-* [Use Case Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams)
-* [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)
+#### 🧪 Unit Tests
+* [Unit Tests]()
+
+### 📜 Docs
+* [W3C Standard](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation)
 
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451)
@@ -114,6 +123,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams)
 * [Class Diagrams](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram)
 * [Use Case Diagrams](https://github.com/bounswe/bounswe2024group2/blob/archive-352/diagrams/USE_CASE_PDF_3004.pdf)
+
 ## 👥 Team
 * [Halil İbrahim Kasapoğlu](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu) (Communicator)
 * [Rukiye Aslan](https://github.com/bounswe/bounswe2024group2/wiki/Rukiye-Aslan)
