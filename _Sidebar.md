@@ -67,7 +67,9 @@
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2024group2/wiki/Responsibility-Assignment-Matrix-451)
 
 #### 🧪 Unit Tests
-* [Unit Tests]()
+* [Backend Unit Tests]()
+* [Frontend Unit Tests]()
+* [Mobile Unit Tests]()
 
 ### 📜 Docs
 * [W3C Standard](https://github.com/bounswe/bounswe2024group2/wiki/W3C%E2%80%90Annotation)
