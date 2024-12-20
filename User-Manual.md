@@ -127,11 +127,6 @@ Enhance your posts with annotations:
 - **Adding Annotations**: Select a string in the body of a post to annotate when annotations are off.
 - **Viewing Annotations**: Turn on annotations to see highlighted text with notes on posts.
 
-### Earning Badges
-Badges unlock special abilities:
-- **High-Liked Badge**: Earned when a post reaches 100 likes. Increases visibility in feeds.
-- **Cretager Badge**: Earned after creating 50 posts. Allows tag creation.
-
 ### Creating Tags
 1. Users with the **Cretager Badge** can create unique tags.
 2. Tags must:
