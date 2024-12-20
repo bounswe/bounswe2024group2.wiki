@@ -68,7 +68,7 @@
 
 #### 🧪 Unit Tests
 * [Backend Unit Tests](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Unit-Tests)
-* [Frontend Unit Tests]()
+* [Frontend Unit Tests](https://github.com/bounswe/bounswe2024group2/wiki/Frontend-Unit-Tests)
 * [Mobile Unit Tests](https://github.com/bounswe/bounswe2024group2/wiki/Mobile-Unit-Tests)
 
 ### 📜 Docs
