@@ -53,7 +53,7 @@ reasons.
 ## 2.1 Summary of work: 
 | **Name**                      | **Summary of Work** |
 |-------------------------------|---------------------|
-| **Cem Güngör**                |I was a member of the backend team and was primarily responsible for the Markets section of the backend. Worked closely with front end and mobile to include dynamic price fetching, api calling and continiously monitoring and returning the values. I implemented stock indices, which fetches selected stock indices from web, to update database. These indices consists of various stocks. I also implemented the endpoint to return stock prices for a given range or a period for a given interval. This allowed the application to create graphs by using the information we get from libraries, such as yfinance.                      |
+| **Cem Güngör**                |I was a member of the backend team and was primarily responsible for the Markets section of the backend. Worked closely with front end and mobile to include dynamic price fetching, api calling and continiously monitoring and returning the values. I implemented stock indices, which fetches selected stock indices from web, to update database. These indices consists of various stocks. I also implemented the endpoint to return stock prices for a given range or a period for a given interval. This allowed the application to create graphs by using the information we get from libraries, such as yfinance. I've also wrote commands to update or create database on each build, allowing our app to adapt to changes.                     |
 | **Rukiye Aslan**              |                     |
 | **Furkan Şenkal**             |I was a member of the mobile team and primarily responsible for the Markets, Portfolio, and News pages and their components. My tasks included remaking the Markets page with backend integration and creating the Stock Details page featuring real-time graphics. I implemented the Portfolio feature for mobile, which included developing the Portfolio page to allow users to view their portfolios, creating the Portfolio Details page with a pie chart and stock addition/removal functionalities, and designing the Create Portfolio page to enable users to create new portfolios. Additionally, I added new RSS feeds to the News page and handled the navigation and coordination between these pages. I also developed unit tests for the pages I was responsible for to ensure their functionality and reliability.                     |
 | **Rafet Oğuz Pançuk**         |                     |
@@ -896,12 +896,14 @@ required parameter values). Postman collections may be shared.
    - [Register](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/login/Register.js)
    - [Forgot Password](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/login/ForgotPassword.js)
    - [Profile Page](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/profile/ProfilePage.js)
-   - [Community](https://github.com/bounswe/bounswe2024group2/tree/main/frontend/src/components/community)
-   - [Post](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Post.js)
-   - [Create Post](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/CreatePost.js)
-   - [News](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/News.js)
-   - [Markets](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Markets.js)
-   - [Stock Details](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/StockDetails.js)
+   - [Community](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/CommunityPage.js)
+   - [Post View](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/PostView.js)
+   - [Create Post](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/CreatePostPage.js)
+   - [Post Card](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/PostCard.js)
+   - [News](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/news/NewsPage.js)
+   - [News Card](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/news/NewsCard.js)
+   - [Markets](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/MarketsPage.js)
+   - [Stock Page](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/StocksPage.js)
    - [Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Portfolio.js)
    - [Portfolio Details](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/PortfolioDetails.js)
    - [Create Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/CreatePortfolio.js)
@@ -909,7 +911,7 @@ required parameter values). Postman collections may be shared.
 
 ### Screenshots
 
-#### - **Login - Register - Forgot Password Pages**
+#### - **Authentication**
 <div style="display: flex; align-items: center; gap: 20px;">
   <img src="https://github.com/user-attachments/assets/b2b69233-f7db-4eba-a15b-7764954cc129" alt="Forgot Password" width="250"/>
   <img src="https://github.com/user-attachments/assets/408c6715-e569-4e13-972d-52c37079ff5b" alt="Login" width="250"/>
@@ -956,15 +958,25 @@ required parameter values). Postman collections may be shared.
 <img src="https://github.com/user-attachments/assets/ebeedf99-93cd-4120-8b49-fe7325bd0bfa" alt="Stock" width="250"/>
 <img src="https://github.com/user-attachments/assets/5322a423-2d27-464a-b52b-3d233e63d9a3" alt="Stock" width="250"/>
 <img src="https://github.com/user-attachments/assets/93b9937f-8a1a-4310-b674-f55cd9bbcda1" alt="Stock" width="250"/>
+<img src="https://github.com/user-attachments/assets/ecb7ea3d-1e01-44a2-a056-2667a66d2674" alt="Stock" width="250"/>
 </div>
 
 
 #### Portfolio
 <div style="display: flex; align-items: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/9fd44ced-53f4-460e-af27-652b5b19f983"
+ alt="Stock" width="250"/>
 <img src="https://github.com/user-attachments/assets/0831b0fc-1c0a-4849-aa44-63cae973a734" alt="Stock" width="250"/>
 <img src="https://github.com/user-attachments/assets/86f47562-1cf9-4331-88a1-83345a07f304" alt="Stock" width="250"/>
 <img src="https://github.com/user-attachments/assets/46fb7d8a-41d3-4a18-8b4f-4c9d943df2c8" alt="Stock" width="250"/>
 </div>
+
+
+#### Not Found
+<div style="display: flex; align-items: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/5c9629d0-20ae-433f-9c2c-e179f0de7893" alt="Stock" width="250"/>
+</div>
+
 
 
 
@@ -1037,10 +1049,14 @@ When a user creates an annotation, the frontend sends a request to the Bull & Be
 Volkan Effendi, who has been following stock markets for two and a half years, hears about bull and bear from one of his colleagues. He has never used a financial blog like this so he opens the website and starts to wander around. Without logging in he takes a look at some posts, reads them and searches for the stocks some posts include. Then wanders around at news section, reads some after filtering news according to his taste. After, when trying to search for the owner of a post, he fails to open her profile, hence he clicks on register button. Registers with a unique username and email and enters a secure password consisting of eight or more characters, both uppercase and lowercase letters, a number and a special character. Then verifies his email to be able to log in the future. Then searches for rukiye, likes one of her posts before annotating her comment on incentivize robust methodologies. After following rukiye he switches to the mobile application to post his ideas. He writes about apple stock and adds the graph of stock and select the opportunity tag on the app. Later, in the morning while having his favorite breakfast: scrambled eggs with sesame seeds, he starts creating his portfolio, adding stocks from both Turkish and US stocks.
 ## 3 Individual Documentation
 
-### Cem Güngör
-* **Member:** Name, group, and subgroup (e.g., backend, frontend, Android).
-* **Responsibilities:** Overall description of assigned responsibilities.
-* **Main Contributions:** Description of personal contributions to the project, including:
+### Cem Güngör-Backend
+
+* **Responsibilities:**  I was a member of backend team mainly responsible for developing and implementing dynamic endpoints such as currency,stock, and indices.
+* **Main Contributions:** I mainly worked on the stock and index part of the backend. 
+    *  **Stock endpoint** 
+Refactored stock price fetching to fetch dynamically at each request. Also included stock data such as ceo, website, financial statements with the stock endpoint. Moreover wrote an endpoint to return stock price range, which is used to create graphs on front-end. 
+    *  **Index endpoint** 
+Moreover, I wrote index endpoints to 
   * Code-Related Significant Issues: Issues contributing to the code base
 demonstrated during the demo.
   * Management-Related Significant Issues: Issues contributing to the management of
@@ -1091,7 +1107,47 @@ the software project.
     * Post stock serializer fix - [PR 518](https://github.com/bounswe/bounswe2024group2/pull/518)
     * News with new RSS feeds - [PR 524](https://github.com/bounswe/bounswe2024group2/pull/524)
     * Tests for annotation, post, and portfolio - [PR 550](https://github.com/bounswe/bounswe2024group2/pull/550)
-ü
+
+### Furkan Şenkal-Group2-android
+
+* **Responsibilities:**
+
+I was a member of the mobile team and primarily responsible for the Markets, Portfolio, and News pages and their components. My tasks included remaking the Markets page with backend integration and creating the Stock Details page featuring real-time graphics. I implemented the Portfolio feature for mobile, which included developing the Portfolio page to allow users to view their portfolios, creating the Portfolio Details page with a pie chart and stock addition/removal functionalities, and designing the Create Portfolio page to enable users to create new portfolios. Additionally, I added new RSS feeds to the News page and handled the navigation and coordination between these pages. I also developed unit tests for the pages I was responsible for to ensure their functionality and reliability.
+
+* **Main contributions:**
+  * Remade Markets page with backend integration. Made users able to search and see real time prices of stocks .
+  * Created Stock Details page with backend integration to show 1 month graphics and other specialities of the stocks.
+  * Created Portfolio page to allow users to view their portfolios.
+  * Created Portfolio Details page with pie chart and stock addition/removal functionalities and connected to backend.
+  * Created Create Portfolio page with backend integration. Made users able to create new portfolios.
+  * Added new RSS feeds prepared by backend team to the news page.
+  * Created four unit tests for Markets, Stock Details, Portfolio and Portfolio Details pages.
+
+  * **Code-related significant issues:**
+    * Issue [#537](https://github.com/bounswe/bounswe2024group2/issues/537). Create new markets page.
+    * Issue [#538](https://github.com/bounswe/bounswe2024group2/issues/538). Implement portfolio features for mobile.
+    * Issue [#552](https://github.com/bounswe/bounswe2024group2/issues/552). Update news page with new RSS feeds.
+    * Issue [#553](https://github.com/bounswe/bounswe2024group2/issues/553). Create unit tests for portfolio, portfolio details, markets and stock details pages.
+  * **Management-Related Significant Issues:**
+    * Issue [#436](https://github.com/bounswe/bounswe2024group2/issues/436). Create checklist for primary features.
+    * Issue [#464](https://github.com/bounswe/bounswe2024group2/issues/464). Document demo scenario for Persona 1.
+    
+* **Pull Requests:**
+  * PR [#531](https://github.com/bounswe/bounswe2024group2/pull/531). Added new markets and stock details pages with backend connection
+  * PR [#532](https://github.com/bounswe/bounswe2024group2/pull/532). Added porfolio feature with details and creation page.
+  * PR [#543](https://github.com/bounswe/bounswe2024group2/pull/543). Added graph to stock details page.
+  * PR [#547](https://github.com/bounswe/bounswe2024group2/pull/547). Added new RSS feeds to news page.
+  * PR [#548](https://github.com/bounswe/bounswe2024group2/pull/548). Added unit tests for portfolio, portfolio details, markets and stock details pages.
+
+* **Unit Tests:** Personally, I have written unit tests for Portfolio, Portfolio Details, Markets and Stock Details pages.
+
+
+| Test File                      | Link                                                                                          |
+|--------------------------------|-----------------------------------------------------------------------------------------------|
+| Portfolio.test.js             | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/Portfolio.test.js)             |
+| PortfolioDetails.test.js              | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/PortfolioDetails.test.js)              |
+| Markets.test.js        | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/Markets.test.js)        |
+| StockDetails.test.js          | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/StockDetails.test.js)          |
 * **Additional Information:** I actively participated in all labs and team meetings, consistently contributing to my team and our project. Additionally, I made significant contributions to the preparation of the Milestone 3 report and deliverables by working on the status of requirements, user interface/user experience (for mobile), and the system manual (for mobile) parts.
 
 
@@ -1290,18 +1346,18 @@ the software project.
 
 | Title                                     | Issue ID | Link                                                                                     | Role      |
 |-------------------------------------------|----------|------------------------------------------------------------------------------------------|-----------|
-| [FE] Add jest test components frontend    | #541     | [Link](https://github.com/bounswe/bounswe2024group2/pull/541)                           | Assignee  |
-| Implement Navbar Search frontend          | #534     | [Link](https://github.com/bounswe/bounswe2024group2/pull/534)                           | Assignee  |
-| Refac portfolio selection bug frontend    | #523     | [Link](https://github.com/bounswe/bounswe2024group2/pull/523)                           | Assignee  |
 | Integrate Profile Page with API frontend  | #522     | [Link](https://github.com/bounswe/bounswe2024group2/pull/522)                           | Assignee  |
-| Resolve tag render issue bug frontend     | #519     | [Link](https://github.com/bounswe/bounswe2024group2/pull/519)                           | Assignee  |
-| feat: add ci pipeline for annotations project devops | #516 | [Link](https://github.com/bounswe/bounswe2024group2/pull/516)                           | Assignee  |
-| Resolve manifest.json error bug           | #515     | [Link](https://github.com/bounswe/bounswe2024group2/pull/515)                           | Assignee  |
-| Add real stock price values on chart frontend | #508 | [Link](https://github.com/bounswe/bounswe2024group2/pull/508)                           | Assignee  |
-| fix: create profiles for users if they have none backend bug | #496 | [Link](https://github.com/bounswe/bounswe2024group2/pull/496)                           | Assignee  |
 | Add stock details page frontend           | #488     | [Link](https://github.com/bounswe/bounswe2024group2/pull/488)                           | Assignee  |
-| [FE] Refactor dockerfile for production env devops frontend | #476 | [Link](https://github.com/bounswe/bounswe2024group2/pull/476)                           | Assignee  |
+| Add real stock price values on chart frontend | #508 | [Link](https://github.com/bounswe/bounswe2024group2/pull/508)                           | Assignee  |
+| Implement Navbar Search frontend          | #534     | [Link](https://github.com/bounswe/bounswe2024group2/pull/534)                           | Assignee  |
+| Refactor dockerfile for production env devops frontend | #476 | [Link](https://github.com/bounswe/bounswe2024group2/pull/476)                           | Assignee  |
+| Refac portfolio selection bug frontend    | #523     | [Link](https://github.com/bounswe/bounswe2024group2/pull/523)                           | Assignee  |
+| Resolve tag render issue bug frontend     | #519     | [Link](https://github.com/bounswe/bounswe2024group2/pull/519)                           | Assignee  |
+| Add ci pipeline for annotations project devops | #516 | [Link](https://github.com/bounswe/bounswe2024group2/pull/516)                           | Assignee  |
+| Resolve manifest.json error bug           | #515     | [Link](https://github.com/bounswe/bounswe2024group2/pull/515)                           | Assignee  |
+| fix: create profiles for users if they have none backend bug | #496 | [Link](https://github.com/bounswe/bounswe2024group2/pull/496)                           | Assignee  |
 | Implement Portfolio API integration frontend | #475  | [Link](https://github.com/bounswe/bounswe2024group2/pull/475)                           | Assignee  |
+| Add jest test components frontend    | #541     | [Link](https://github.com/bounswe/bounswe2024group2/pull/541)                           | Assignee  |
 | Add custom alert modal frontend           | #474     | [Link](https://github.com/bounswe/bounswe2024group2/pull/474)                           | Assignee  |
 | Add user service management frontend      | #470     | [Link](https://github.com/bounswe/bounswe2024group2/pull/470)                           | Assignee  |
 | Add API for Pattern-Based Stock Search backend | #469 | [Link](https://github.com/bounswe/bounswe2024group2/pull/469)                           | Assignee  |
