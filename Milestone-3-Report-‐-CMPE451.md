@@ -17,15 +17,14 @@
    * 1 [**Executive Summary**](#1-Executive-Summary)
 
    * 2 [**Progress Based on Teamwork**](#2-Progress-Based-on-Teamwork)
-     * 2.1 A summary of work performed by each team member
-     * 2.2 Status of Requirements
-     * 2.3 API Endpoints:
-       * 2.3.1 The API documentation.
-       * 2.3.2 Link to the API.
-       * 2.3.3 Three examples of API calls.
-     * 2.4 User Interface / User Experience
-     * 2.5 Standards
-     * 2.6 Scenarios
+     * 2.1 [A summary of work performed by each team member](#2.1-Summary-of-work)
+     * 2.2 [Status of Requirements](#2.2-Status-of-Requirements:)
+     * 2.3 [API Endpoints:](#2.3-API-Endpoints:)
+       * 2.3.1 [The API documentation.](#API-Documentation:)
+       * 2.3.2 [Link to the API.](#Link-to-API:-Swagger)
+     * 2.4 [User Interface / User Experience](#2.4-User-Interface-/-User-Experience:)
+     * 2.5 [Standards](#2.5-Standards)
+     * 2.6 [Scenarios](#2.6-Scenarios)
      
    * 3 [**Individual Documentation**](#3-Individual-Documentation)
      * [Cem Güngör](#Cem-Güngör)
@@ -38,15 +37,72 @@
      * [Rafet Oğuz Pançuk](#Rafet-Oğuz-Pançuk)
 
 ## 1 Executive Summary
-* Provide a summary of your project status.
-* Explain the status of the deliverables.
-* Provide final release notes.
-* Describe any changes your team has made or planned based on previous milestones to
-improve the development process. Explain how those changes impacted the overall
-project.
-* Provide reflections related to your Final Milestone Demo, including lessons learned.
-* Describe what could have been done differently at the start of the project to finalize it, with
-reasons.
+### A.Summary of the Project Status
+Our project has reached the final milestone with the primary focus on developing the forum and W3C-compliant annotations. These core functionalities, which are central to our platform, are mostly completed. Users can create and edit posts, interact through comments and likes, and utilize annotations within posts, ensuring compliance with the W3C Web Annotation Data Model.
+
+In addition to the forum, we implemented other essential pages. The portfolio page allows users to track and manage stocks effectively, while the stocks page provides real-time updates on stock performance. Additionally, the news page aggregates relevant financial news, enhancing the platform's usability and value to users. These pages required extensive work, particularly in integrating dynamic data and ensuring user-friendly interfaces.
+
+While the critical functionalities are operational, some features are incomplete or pending refinement. For instance, certain user interaction and administrative capabilities, like user follow lists and post moderation tools, require further development. Despite these gaps, the platform offers a solid foundation with its main features ready for use.
+
+Throughout the development process, the team has adapted to feedback from earlier milestones, focusing on improving collaboration and ensuring realistic prioritization of tasks. Lessons learned during the project have highlighted the importance of clearly defined workflows and early testing of critical features. Overall, the application is on track to fulfill its primary goals and serve as a functional platform for its intended audience.
+
+### B.Status of the Deliverables
+
+| Deliverable/Work | Status | Related Link | 
+| ------------------------- | ------------- | ------------- | 
+| Github Code Repository        | Completed | [Repository](https://github.com/bounswe/bounswe2024group2)        |
+| URL to the Deployed Application    | Completed | [Bull&Bear](http://159.223.28.163:30001/community)        |
+| Instruction to build Deployed Application     | Completed | [Quickstart](https://github.com/bounswe/bounswe2024group2/wiki/Quickstart-451)     |
+| Release Tag    | Completed | [0.9.0](https://github.com/bounswe/bounswe2024group2/releases/tag/customer-presentation-3)       |
+| W3C Standard Decision & Implementation   | Completed | [W3C Standard](#2.5-Standards) |
+| Software Requirements Specification | Completed | [SRS](https://github.com/bounswe/bounswe2024group2/wiki/Requirements-%E2%80%90-Cmpe-451)|
+| User Manual | Completed | [User Manual](https://github.com/bounswe/bounswe2024group2/wiki/User-Manual)|
+| System Manual | Completed | [System Manual](https://github.com/bounswe/bounswe2024group2/wiki/System-Manual)|
+| Software Design Documents | Completed | [Class diagram](https://github.com/bounswe/bounswe2024group2/wiki/Class-Diagram-451), [Use Case Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Use-Case-Diagrams), [Sequence Diagram](https://github.com/bounswe/bounswe2024group2/wiki/Sequence-Diagrams-CmpE451)|
+| User Scenarios and Mockups | Completed | [Scenarios](https://github.com/bounswe/bounswe2024group2/wiki/User-Scenarios-451), [Mockups](https://github.com/bounswe/bounswe2024group2/wiki/Mockups-451)|
+| Project Plan | Completed | [Project Plan](https://github.com/bounswe/bounswe2024group2/wiki/Project-Plan-CmpE451)|
+| Unit Tests | Completed | [Backend](https://github.com/bounswe/bounswe2024group2/wiki/Backend-Unit-Tests), [Frontend](https://github.com/bounswe/bounswe2024group2/wiki/Frontend-Unit-Tests), [Mobile](https://github.com/bounswe/bounswe2024group2/wiki/Mobile-Unit-Tests)|
+| Lab 8 | Completed | [Lab 8 PR](https://github.com/bounswe/bounswe2024group2/pull/434)|
+| Lab 9 | Completed | [Lab 9 Report](https://github.com/bounswe/bounswe2024group2/wiki/Lab-report-9) |
+
+
+
+
+### C.Final Release Notes
+The final release of Bull&Bear includes the following features:
+
+* Comprehensive User Profiles: Users can manage their portfolios and view their activity history.
+* Advanced Search Functionality: Enhanced search options to find posts, users, and stock information efficiently.
+* Stock Linking to Posts: Users can link specific stocks to their posts, making discussions more informative and relevant.
+* Line Charts for Multiple Time Ranges: Interactive line charts display stock data across different time ranges for better analysis.
+* Annotation Feature: Users can add annotations to their posts, providing additional context and insights for discussions.
+* Tag Creation, Addition, and Filtering: Users can create tags, add them to their posts, and filter posts by tags to improve organization and discoverability.
+* Like and Comment Functionality: Users can like and comment on posts, enhancing engagement and interaction within the platform.
+
+### D.Changes Made Based on Milestones
+From our reflections on earlier milestones, we made several improvements to how we worked:
+
+* Better Communication: We started having regular meetings and used collaboration tools to stay organized and work together better.
+* Agile Practices: We followed agile methods, which helped us work step-by-step and adapt to changes more easily.
+* Code Reviews: We introduced regular code reviews to keep the code quality high and share knowledge within the team.
+
+These changes helped us work more efficiently, produce better results, and stay more connected as a team.
+
+
+### E.Reflections to Final Milestone Demo
+
+The final milestone demo gave us a good chance to reflect on both how we worked and what we delivered. One thing we learned is the value of working in an agile way. By following agile methods, we were able to build and improve features step by step, adjusting to challenges and feedback quickly. Good communication within the team was also key to keeping everyone on the same page and solving problems effectively.
+
+During the demo, some issues were pointed out. For example, annotations were missing on the mobile app, even though they were an important feature of the project. This showed us the importance of making sure features work well on all platforms and testing them early.
+
+Another issue was with the stock page, where stocks were only shown in their original currencies, like TRY for Turkish stocks and USD for US stocks. This makes it hard for users who want to compare stocks in a single currency. Fixing this would make the app more user-friendly.
+
+From this demo, we realized how important it is to plan better and check features earlier to avoid last-minute issues. We also learned to focus on both technical details and how users experience the app so we can meet their needs better.
+
+### F.Changes From Start to End of the Project
+Looking back, starting the project with a clearer plan and more detailed goals could have made the development process smoother. Using agile methods earlier and setting up tools for continuous integration and deployment from the start would have made things more efficient. Also, getting feedback from potential users early on could have helped us create a product that better fits their needs.
+
+Overall, this project has been a great learning experience. It helped our team improve skills in project management, software development, and working together.
 
 ## 2 Progress Based on Teamwork 
 
@@ -54,13 +110,13 @@ reasons.
 | **Name**                      | **Summary of Work** |
 |-------------------------------|---------------------|
 | **Cem Güngör**                |I was a member of the backend team and was primarily responsible for the Markets section of the backend. Worked closely with front end and mobile to include dynamic price fetching, api calling and continiously monitoring and returning the values. I implemented stock indices, which fetches selected stock indices from web, to update database. These indices consists of various stocks. I also implemented the endpoint to return stock prices for a given range or a period for a given interval. This allowed the application to create graphs by using the information we get from libraries, such as yfinance. I've also wrote commands to update or create database on each build, allowing our app to adapt to changes.                     |
-| **Rukiye Aslan**              |                     |
+| **Rukiye Aslan**              |        I was a member of backend team and was mainly responsible for implementing REST endpoints in the backend and arranging docker and database configurations. In the endpoints part, I implemented or refactored annotation, search, portfolio, user, comment endpoints. I also created annotation project from the scratch, configured its docker container, and its swagger documentation. Also, I created database for annotation project, containerized it and connected it to the annotation project. To maintain integrity with newly created annotation app, I added annotation creation and retrieval endpoints in the backend project which is internally connected to the annotation project.       |
 | **Furkan Şenkal**             |I was a member of the mobile team and primarily responsible for the Markets, Portfolio, and News pages and their components. My tasks included remaking the Markets page with backend integration and creating the Stock Details page featuring real-time graphics. I implemented the Portfolio feature for mobile, which included developing the Portfolio page to allow users to view their portfolios, creating the Portfolio Details page with a pie chart and stock addition/removal functionalities, and designing the Create Portfolio page to enable users to create new portfolios. Additionally, I added new RSS feeds to the News page and handled the navigation and coordination between these pages. I also developed unit tests for the pages I was responsible for to ensure their functionality and reliability.                     |
-| **Rafet Oğuz Pançuk**         |                     |
-| **Mahmut Buğra Mert**         |                     |
+| **Rafet Oğuz Pançuk**         |In Milestone 3, I contributed to the backend development by implementing follow-unfollow, like-unlike, post searching with multiple tags, and post-stock relations. I developed a fake post generation system for the demo and wrote unit tests for the onboarding module. Additionally, I fixed bugs, including validation errors, and enhanced CRUD methods. I created the User and System Manuals and documented unit tests. Finally, I contributed to team management by documenting General Meeting #11 and submitting/reviewing multiple pull requests to address key issues and features.|
+| **Mahmut Buğra Mert**         | I was a member of the frontend team for web development. In general, I was responsible with community page and its components. I was responsible of implementing comments, tags, like/unlike, annotation. I implemented the navigation and coordination between them and tested them. Also, I created a unit test for Assets Modal Page.|
 | **Kamil Deniz Coşkuner**      |                     |
 | **Halil İbrahim Kasapoğlu**   | I was a member of the frontend team, focused on completing frontend integration and testing. I created Jest test files for various frontend components and documented the testing strategy along with acceptance criteria. I developed and connected key pages to the API, including the Portfolio Page, Stock Details View, Navbar Search, and User Profile Page. I also worked on deploying the annotations server pipeline and updated the Kubernetes configuration. To optimize the frontend, I refactored the Dockerfile for production readiness and resolved minor bugs. Additionally, I created a custom alert modal provider and contributed to documenting final demo scenarios.
-| **Muhammed Erkam Gökcepınar** |                     |
+| **Muhammed Erkam Gökcepınar** |  I was a member of the mobile team, responsible for developing and managing the community-related features of the mobile application. I implemented functionalities such as liking, commenting, and linking stock graphics and tags to posts. I developed and connected key pages, including the Community, Post, and Create Post pages, ensuring seamless integration with the API. To maintain code quality, I created Jest test files for these pages and documented the testing strategy with acceptance criteria. Additionally, I optimized the project by configuring environment-specific variables, creating a configuration file, and preparing the APK file for release. I also enhanced user experience by creating custom UI components like a stock search modal and alert modal provider. Throughout the project, I resolved significant issues, including implementing tag creation, post interactions, and stock linking, while documenting final demo scenarios to align with team objectives.                   |
 
 
 ## 2.2 Status of Requirements:
@@ -801,13 +857,382 @@ reasons.
 
 `/posts/posts-by-user/{15}`
 
+> ```json
+> [
+>   {
+>     "id": 70,
+>     "title": "Is transform cutting-edge applications really the future?",
+>     "content": "Anyone else worried about how Congolese franc is affecting disintermediate rich channels? I think it’s time we started discussing this more seriously.",
+>     "author": 15,
+>     "created_at": "2024-12-16T17:29:19.733090Z",
+>     "updated_at": "2024-12-16T17:29:19.733155Z",
+>     "liked_by": [
+>       13
+>     ],
+>     "disliked_by": [],
+>     "tags": [],
+>     "portfolios": [],
+>     "stocks": []
+>   },
+>   {
+>     "id": 75,
+>     "title": "Do you think architect 24/7 networks is overhyped?",
+>     "content": "Anyone else worried about how Congolese franc is affecting disintermediate rich channels? I think it’s time we started discussing this more seriously.",
+>     "author": 15,
+>     "created_at": "2024-12-16T17:29:19.754696Z",
+>     "updated_at": "2024-12-16T17:29:19.754733Z",
+>     "liked_by": [],
+>     "disliked_by": [],
+>     "tags": [],
+>     "portfolios": [],
+>     "stocks": []
+>   },
+>   {
+>     "id": 84,
+>     "title": "Anyone else seeing the hype around incentivize robust methodologies?",
+>     "content": "I’ve been dabbling in some research about repurpose revolutionary supply-chains, and I think I’m onto something exciting. Let’s connect if you’re interested!",
+>     "author": 15,
+>     "created_at": "2024-12-16T17:29:19.788027Z",
+>     "updated_at": "2024-12-16T17:29:19.788068Z",
+>     "liked_by": [],
+>     "disliked_by": [],
+>     "tags": [],
+>     "portfolios": [],
+>     "stocks": []
+>   }
+> ]
+> ```
 
 
+- ### Post Add Stock:
 
-  * Link to the API.
-  * Three examples of API calls corresponding to core functionality, with instructions to
-access them. All information needed to replicate the calls must be provided (e.g.,
-required parameter values). Postman collections may be shared.
+- **Post:** /post-add-stocks add given id to a stock
+
+> ```json
+> {
+>   "post_id": 80,
+>   "stock_ids": [
+>     1505
+>   ]
+> }
+> ```
+
+> ```json
+> {
+>   "message": "Stocks added successfully."
+> }
+> ```
+
+
+- ### Portfolio:
+
+- **Get:** /portfolios/  get all portfolios
+
+> ```json
+> [  
+> {
+>     "id": 8,
+>     "name": "ilkPortfolyom",
+>     "description": "This is a new portfolio",
+>     "user_id": 13,
+>     "created_at": "2024-12-13T08:20:26.107660Z",
+>     "updated_at": "2024-12-13T08:21:01.659232Z",
+>     "stocks": [
+>       {
+>         "stock": 15,
+>         "price_bought": "63.50",
+>         "quantity": 5
+>       },
+>       {
+>         "stock": 51,
+>         "price_bought": "68.70",
+>         "quantity": 2
+>       }
+>     ]
+>   },...
+> ]
+> ```
+
+- **Post:** /portfolios/  create a portfolio
+
+> ```json
+> {
+>   "name": "first",
+>   "description": "my portfolio",
+>   "stocks": [
+>     {
+>       "stock": 4,
+>       "price_bought": "15.1",
+>       "quantity": 10
+>     }
+>   ]
+> }
+> ```
+
+> ```json
+> {
+>   "id": 31,
+>   "name": "first",
+>   "description": "my portfolio",
+>   "user_id": 26,
+>   "created_at": "2024-12-20T17:42:36.539799Z",
+>   "updated_at": "2024-12-20T17:42:36.539848Z",
+>   "stocks": [
+>     {
+>       "stock": 4,
+>       "price_bought": "15.10",
+>       "quantity": 10
+>     }
+>   ]
+> }
+> ```
+
+- **Get:** /portfolios/portfolios-by-user/{user_id}/ get all portfolios of a user
+
+- ### Portfolio-add-stocks:
+
+- **post:** /portfolio-stocks/add_stock/ add a stock to portfolio, only if logged in user is the owner of it
+
+> ```json
+> {
+>   "portfolio_id": 80,
+>   "stock": 1505,
+>   "price_bought": "15.5",
+>   "quantity": 10
+> }
+> ```
+
+> ```json
+> {
+>   "status": "Stock added to portfolio"
+> }
+> ```
+
+- **post:** /portfolio-stocks/remove-stock/ remove a stock to portfolio, only if logged in user is the owner of it
+
+- ### News:
+
+- **post:** /news/ fetch news from various predefined rss feeds
+
+> ```json
+> {
+>   "feed_name": "turkey"
+> }
+> ```
+
+> ```json
+> [
+>   {
+>     "title": "Zenginler 5 ülkeden arsa almaya başladı bile: Dünyanın sonunda gizli sığınak olacaklar",
+>     "link": "https://www.ntv.com.tr/galeri/ekonomi/zenginler-5-ulkeden-arsa-almaya-basladi-bile-dunyanin-sonunda-gizli-siginak-olacaklar,pzv_n3SGsEyiYkiFn0P7OA",
+>     "author": "NTV",
+>     "published": "2024-12-20T16:47:19+03:00",
+>     "description": "Dünya nüfusunun hızla artması, salgın hastalıklar, iklim değişikliği ve küresel ısınma gibi tehditler, insan uygarlığını ciddi risklerle karşı karşıya bırakıyor. Bilim insanları yıllardır bu tehditlere karşı hazırlık yapıyor ve …",
+>     "image": "https://cdn1.ntv.com.tr/gorsel/QIWyYHQ_U0K5DmHj4S15og.jpg?width=1200&ampmode=crop&ampscale=both"
+>   }, …
+> ```
+
+- ### Like:
+
+- **post:** /like/ like or if already liked, remove like for the given post id.
+
+- ### Dislike:
+
+- **post:** /dislike/ dislike or if already disliked, remove dislike for the given post id.
+
+- ### Indices:
+
+- **get:** /indices/ return given indices in database, their stocks, currency and current price of the index
+
+> ```json
+> [
+>   {
+>     "id": 1,
+>     "name": "BIST 100",
+>     "symbol": "XU100",
+>     "currency": {
+>       "id": 2,
+>       "name": "Turkish Lira",
+>       "code": "TRY"
+>     },
+>     "stocks": [
+>       {
+>         "symbol": "ADEL",
+>         "currency": {
+>           "id": 2,
+>           "name": "Turkish Lira",
+>           "code": "TRY"
+>         }
+>       },…      
+>     ],
+>     "price": 9724.5
+> }
+> ]
+> ```
+
+- **post:** /indices/ create a index with the given stock ids
+
+> ```json
+> {
+>   "name": "BIST12",
+>   "symbol": "XU012",
+>   "currency": 1,
+>   "stocks": [
+>     1,2,3,4
+>   ]
+> }
+> ```
+
+- **get:** /indices/{id} returns the given index with its stocks and their current prices.
+
+> ```json
+> {
+>   "id": 2,
+>   "name": "BIST 50",
+>   "symbol": "XU050",
+>   "currency": {
+>     "id": 2,
+>     "name": "Turkish Lira",
+>     "code": "TRY"
+>   },
+>   "stocks": [
+>     {
+>       "currency": "TRY",
+>       "symbol": "AEFES.IS",
+>       "price": 234.6
+>     },...
+> ],
+>   "price": 8573.3798828125
+> }
+> 
+> ```
+
+
+- ### Follow:
+
+- **get:** /follow/ follows if not followed or if followed does nothing. 
+
+> ```json
+> {
+>   "username": "cemgungor"
+> }
+> ```
+
+
+- ### Currencies:
+
+- **get:** /currencies/ gets all currencies in the database
+> ```json
+> [
+>   {
+>     "id": 2,
+>     "name": "Turkish Lira",
+>     "code": "TRY"
+>   },
+>   {
+>     "id": 3,
+>     "name": "US Dollar",
+>     "code": "USD"
+>   }
+> ]
+> ```
+
+- **post:** /currencies/ creates a currency in the database
+> ```json
+> {
+>   "name": "EURO",
+>   "code": "EUR"
+> }
+> ```
+
+- ### Comments:
+
+- **post:** /comments/ creates a comment to the given post id
+> ```json
+> {
+>   "post_id": 10,
+>   "content": "great idea"
+> }
+> ```
+
+- **get:** /comments/post-comments/{post_id} gets all comments on a post
+
+`/comments/post-comments/{10}`
+
+> ```json
+> [
+>   {
+>     "id": 10,
+>     "post_id": 10,
+>     "user_id": 18,
+>     "content": "Hmm, very interesting"
+>   },…
+> ]
+> ```
+
+- ### Annotations:
+
+- **get:** /annotations/ gets an annotation for a post
+
+- **post:** /annotations/ creates an annotation for a given post
+> ```json
+> {
+>   "post_id": 10,
+>   "start": 10,
+>   "end": 40,
+>   "value": "interesting..."
+> }
+> ```
+
+> ```json
+> {
+>   "id": 78,
+>   "body": {
+>     "id": 78,
+>     "type": "TextualBody",
+>     "value": "interesting...",
+>     "format": "text/plain",
+>     "language": "en"
+>   },
+>   "target": {
+>     "id": 78,
+>     "type": "TextPositionSelector",
+>     "start": 10,
+>     "end": 40,
+>     "source": "http://159.223.28.163:30002/posts/10"
+>   },
+>   "creator": {
+>     "id": 78,
+>     "creator_id": "http://159.223.28.163:30002/users/26",
+>     "type": "Person",
+>     "name": "cemgungor"
+>   },
+>   "generator": null,
+>   "type": "Annotation",
+>   "created": "2024-12-20T18:02:50.688146Z",
+>   "modified": "2024-12-20T18:02:50.688359Z"
+> }
+> ```
+
+- **get:** /annotations/post-annotations/{post_id} gets all annotations on a post
+
+> `/annotations/post-annotations/{10}`
+
+> ```json
+> [
+>   {
+>     "post_id": 10,
+>     "start": 375,
+>     "end": 380,
+>     "value": "lets",
+>     "user_id": 18,
+>     "created_at": "2024-12-16T09:30:11.990427Z",
+>     "updated_at": "2024-12-16T09:30:11.990823Z"
+>   }, …
+> ]
+> ```
+
+
 ## 2.4 User Interface / User Experience:
 
  ### Mobile
@@ -895,18 +1320,21 @@ required parameter values). Postman collections may be shared.
    - [Login](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/login/Login.js)
    - [Register](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/login/Register.js)
    - [Forgot Password](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/login/ForgotPassword.js)
+   - [News](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/news/NewsPage.js)
+   - [News Card](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/news/NewsCard.js)
+   - [Stock Overview](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/stocks/StockOverviewPage.js)
+   - [Markets](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/MarketsPage.js)
+   - [Stock Page](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/StocksPage.js)
+   - [Dashboard-Search Bar](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/Dashboard.js)
    - [Profile Page](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/profile/ProfilePage.js)
    - [Community](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/CommunityPage.js)
    - [Post View](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/PostView.js)
    - [Create Post](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/CreatePostPage.js)
    - [Post Card](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/community/PostCard.js)
-   - [News](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/news/NewsPage.js)
-   - [News Card](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/news/NewsCard.js)
-   - [Markets](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/MarketsPage.js)
-   - [Stock Page](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/markets/StocksPage.js)
-   - [Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Portfolio.js)
-   - [Portfolio Details](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/PortfolioDetails.js)
-   - [Create Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/CreatePortfolio.js)
+   - [Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/portfolio/PortfolioPage.js)
+   - [Portfolio Details Card](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/portfolio/PortfolioDetailsCard.js)
+   - [Not Found Page](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/components/notfound/NotFound.js)
+
 
 
 ### Screenshots
@@ -989,10 +1417,10 @@ required parameter values). Postman collections may be shared.
 Describe in detail the features and work completed to realize this scenario.
 
 
-## 2.4 Standards
+## 2.5 Standards
 The Web Annotation Data Model was selected as the standard for implementing annotations in our project. This choice was driven by the goal of enabling logged-in users on our platform to express their opinions on posts directly within the content, without requiring them to place comments into a separate container on the webpage. Furthermore, the annotation functionality was designed to be project-independent, allowing it to be reused in other projects by connecting to our annotation server.
 
-#### 2.4.1 Backend Implementation
+#### 2.5.1 Backend Implementation
 
 To achieve project independence and scalability, we implemented a dedicated backend application for annotations. This backend operates as a standalone service with its own:
 * 	**Project structure:** Independent from the main project.
@@ -1032,7 +1460,7 @@ Any external project that connects to the annotations server can perform read an
   },
 ```
 
-#### 2.4.2 Frontend Implementation
+#### 2.5.2 Frontend Implementation
 On the frontend, logged-in users can annotate specific parts of post bodies, enhancing interactivity and context-driven engagement.
 
 **Core Features:**
@@ -1045,7 +1473,7 @@ On the frontend, logged-in users can annotate specific parts of post bodies, enh
 
 When a user creates an annotation, the frontend sends a request to the Bull & Bear backend application. This backend application performs all required URI conversions and communicates with the standalone annotation backend to store the annotation data.
 
-## 2.5 Scenarios
+## 2.6 Scenarios
 Volkan Effendi, who has been following stock markets for two and a half years, hears about bull and bear from one of his colleagues. He has never used a financial blog like this so he opens the website and starts to wander around. Without logging in he takes a look at some posts, reads them and searches for the stocks some posts include. Then wanders around at news section, reads some after filtering news according to his taste. After, when trying to search for the owner of a post, he fails to open her profile, hence he clicks on register button. Registers with a unique username and email and enters a secure password consisting of eight or more characters, both uppercase and lowercase letters, a number and a special character. Then verifies his email to be able to log in the future. Then searches for rukiye, likes one of her posts before annotating her comment on incentivize robust methodologies. After following rukiye he switches to the mobile application to post his ideas. He writes about apple stock and adds the graph of stock and select the opportunity tag on the app. Later, in the morning while having his favorite breakfast: scrambled eggs with sesame seeds, he starts creating his portfolio, adding stocks from both Turkish and US stocks.
 ## 3 Individual Documentation
 
@@ -1056,14 +1484,34 @@ Volkan Effendi, who has been following stock markets for two and a half years, h
     *  **Stock endpoint** 
 Refactored stock price fetching to fetch dynamically at each request. Also included stock data such as ceo, website, financial statements with the stock endpoint. Moreover wrote an endpoint to return stock price range, which is used to create graphs on front-end. 
     *  **Index endpoint** 
-Moreover, I wrote index endpoints to 
-  * Code-Related Significant Issues: Issues contributing to the code base
-demonstrated during the demo.
-  * Management-Related Significant Issues: Issues contributing to the management of
-the software project.
-* **Pull Requests:** Personal pull requests.
-* **Unit Tests:** All unit tests written personally.
-* **Additional Information:** Further relevant information about contributions (optional).
+Wrote index endpoints that are updated on each build of the application, so that they are up-to-date. Indices include stocks in them so wrote two main endpoints one of which returns all stocks in the indices while returning index's price where the other returns current prices of all stocks in an index while not decreasing the overall performance of the application.
+ * **Code-Related Significant Issues:**
+      * Insert all Turkish stocks to database regularly -  [Issue 449](https://github.com/bounswe/bounswe2024group2/issues/449)
+    * Stock Indices Endpoints -  [Issue 450](https://github.com/bounswe/bounswe2024group2/issues/450)
+    * Fetch selected indices to keep database up-to-date -  [Issue 485](https://github.com/bounswe/bounswe2024group2/issues/485)
+    * Stock Price Range Fetching -  [Issue 486](https://github.com/bounswe/bounswe2024group2/issues/486)
+    * Stock Information Detail -  [Issue 487](https://github.com/bounswe/bounswe2024group2/issues/487)
+    
+* **Management-Related Significant Issues:** 
+    * Checklist for Domain-specific Features -  [Issue 437](https://github.com/bounswe/bounswe2024group2/issues/437)
+
+
+* **Pull Requests:** 
+    * Stock Price Range - [PR 426](https://github.com/bounswe/bounswe2024group2/pull/426)
+    * Daily Currency Stock Update - [PR 442](https://github.com/bounswe/bounswe2024group2/pull/442)
+    * Stock Indices Endpoint - [PR 451](https://github.com/bounswe/bounswe2024group2/pull/451)
+    * Fix the stock price range endpoint - [PR 489](https://github.com/bounswe/bounswe2024group2/pull/489)
+    * Refactor stock price range - [PR 500](https://github.com/bounswe/bounswe2024group2/pull/500)
+    * Stock Detail for stocks - [PR 503](https://github.com/bounswe/bounswe2024group2/pull/503)
+    * Fix pagination for stocks - [PR 504](https://github.com/bounswe/bounswe2024group2/pull/504)
+    * Increase pagination for stocks - [PR 505](https://github.com/bounswe/bounswe2024group2/pull/505)
+    * Daily Index update for selected indices - [PR 528](https://github.com/bounswe/bounswe2024group2/pull/528)
+    * Change authorization on stock endpoints - [PR 533](https://github.com/bounswe/bounswe2024group2/pull/533)
+    * Add US stocks to database using commands and update daily  - [PR 539](https://github.com/bounswe/bounswe2024group2/pull/539)
+
+* **Unit Tests:** I've written tests on stock and currency endpoints mainly.
+    * Test MarketFeed - [PR 549](https://github.com/bounswe/bounswe2024group2/pull/549)
+
 
 ### Rukiye-Aslan-Group2-Backend
 * **Responsibilities:** I was mainly responsible for implementing REST endpoints in the backend and arranging docker and database configurations.
@@ -1115,7 +1563,7 @@ the software project.
 I was a member of the mobile team and primarily responsible for the Markets, Portfolio, and News pages and their components. My tasks included remaking the Markets page with backend integration and creating the Stock Details page featuring real-time graphics. I implemented the Portfolio feature for mobile, which included developing the Portfolio page to allow users to view their portfolios, creating the Portfolio Details page with a pie chart and stock addition/removal functionalities, and designing the Create Portfolio page to enable users to create new portfolios. Additionally, I added new RSS feeds to the News page and handled the navigation and coordination between these pages. I also developed unit tests for the pages I was responsible for to ensure their functionality and reliability.
 
 * **Main contributions:**
-  * Remade Markets page with backend integration. Made users able to search and see real time prices of stocks .
+  * Remade Markets page with backend integration. Made users able to search and see real time prices of stocks.
   * Created Stock Details page with backend integration to show 1 month graphics and other specialities of the stocks.
   * Created Portfolio page to allow users to view their portfolios.
   * Created Portfolio Details page with pie chart and stock addition/removal functionalities and connected to backend.
@@ -1154,7 +1602,7 @@ I was a member of the mobile team and primarily responsible for the Markets, Por
 ### Mahmut Buğra Mert-Group2-frontend
 
 * **Responsibilities:**
-I was a member of the frontend team for web development. In general, I was responsible with community page and its components. I was responsible of implementing comments, tags, like/unlike, annotation. I implemented the navigation an coordination between them. Also, I created a unit test for Assets Modal Page.
+I was a member of the frontend team for web development. In general, I was responsible with community page and its components. I was responsible of implementing comments, tags, like/unlike, annotation. I implemented the navigation and coordination between them and tested them. Also, I created a unit test for Assets Modal Page.
 * **Main contributions:**
   * Connected tags with backend. Made users able to add tags while creating posts. Displayed tags in both community and post view pages. Later, implemented filtering posts through tags.
   * Connected comments with backend. Made users able to share their comments about the posts and see other users' comments about posts. 
@@ -1177,99 +1625,8 @@ I was a member of the frontend team for web development. In general, I was respo
   * PR [#520](https://github.com/bounswe/bounswe2024group2/pull/520). View tags on posts.
   * PR [#551](https://github.com/bounswe/bounswe2024group2/pull/551). Add annotation and filter posts by tags.
   * PR [#434](https://github.com/bounswe/bounswe2024group2/pull/434). Lab8
-* **Unit Tests:** Personally, I have written Asset Modal's unit test.
-
-```javascript
-import { render, fireEvent, screen, waitFor } from "@testing-library/react";
-import AssetModal from "./AssetModal";
-import { StockService } from "../../service/stockService";
-
-jest.mock("../../service/stockService", () => ({
-  fetchSimilarStocks: jest.fn(),
-}));
-
-describe("AssetModal", () => {
-  test("renders input fields and buttons", () => {
-    render(<AssetModal onClose={jest.fn()} onSubmit={jest.fn()} />);
-
-    // Check if the input fields and buttons are rendered
-    expect(screen.getByPlaceholderText("Stock Code")).toBeInTheDocument();
-    expect(screen.getByPlaceholderText("Stock Price")).toBeInTheDocument();
-    expect(screen.getByPlaceholderText("Quantity")).toBeInTheDocument();
-    expect(screen.getByText("Submit")).toBeInTheDocument();
-    expect(screen.getByText("Cancel")).toBeInTheDocument();
-  });
-
-  test("handles stock code input and selects a stock", async () => {
-    const mockStockResults = [
-      { id: 1, code: "AAPL", name: "Apple", price: 150 },
-      { id: 2, code: "GOOGL", name: "Google", price: 2800 },
-    ];
-
-    StockService.fetchSimilarStocks.mockResolvedValue(mockStockResults);
-
-    render(<AssetModal onClose={jest.fn()} onSubmit={jest.fn()} />);
-
-    const stockCodeInput = screen.getByPlaceholderText("Stock Code");
-
-    // Simulate entering a stock code and the search function being triggered
-    fireEvent.change(stockCodeInput, { target: { value: "AAPL" } });
-
-    await waitFor(() => {
-      expect(StockService.fetchSimilarStocks).toHaveBeenCalledWith("AAPL", 5);
-    });
-
-    // Check that the search results are rendered
-    expect(screen.getByText("AAPL - Apple")).toBeInTheDocument();
-
-    // Simulate selecting a stock
-    fireEvent.click(screen.getByText("AAPL - Apple"));
-
-    // Check if stock information is updated in the input fields
-    expect(screen.getByPlaceholderText("Stock Code").value).toBe("AAPL");
-    expect(screen.getByPlaceholderText("Stock Price").value).toBe("150");
-  });
-
-  test("calls onSubmit with correct values when submit button is clicked", async () => {
-    const mockOnSubmit = jest.fn();
-    const mockStockResults = [
-      { id: 1, code: "AAPL", name: "Apple", price: 150 },
-    ];
-
-    StockService.fetchSimilarStocks.mockResolvedValue(mockStockResults);
-
-    render(<AssetModal onClose={jest.fn()} onSubmit={mockOnSubmit} />);
-
-    fireEvent.change(screen.getByPlaceholderText("Stock Code"), {
-      target: { value: "AAPL" },
-    });
-    await waitFor(() => {
-      expect(screen.getByText("AAPL - Apple")).toBeInTheDocument();
-    });
-
-    fireEvent.click(screen.getByText("AAPL - Apple"));
-    fireEvent.change(screen.getByPlaceholderText("Stock Price"), {
-      target: { value: "150" },
-    });
-    fireEvent.change(screen.getByPlaceholderText("Quantity"), {
-      target: { value: "10" },
-    });
-
-    fireEvent.click(screen.getByText("Submit"));
-
-    await waitFor(() => {
-      expect(mockOnSubmit).toHaveBeenCalledWith({
-        stockId: 1,
-        stockCode: "AAPL",
-        stockPrice: 150,
-        quantity: 10,
-      });
-    });
-  });
-});
-```
-
-* **Additional Information:** Attended all of the labs and team meetings. Tried to actively contribute my team and our project.
+* **Unit Tests:** Personally, I have written [Asset Modal's unit test](https://github.com/bounswe/bounswe2024group2/blob/main/frontend/src/test/AlertModal.test.js).
+* **Additional Information:** Attended all of the labs and team meetings. Tried to actively contribute my team and our project. Took part writing milestone 3 report for executive summary and user interfaces.
 
 ### Kamil Deniz Coşkuner
 * **Member:** Name, group, and subgroup (e.g., backend, frontend, Android).
@@ -1396,17 +1753,62 @@ I have implemented frontend jest tests for our components.  Here I have listed u
 #### Additional Information
 - To see a full log of contributions see [here](https://github.com/bounswe/bounswe2024group2/wiki/Halil-%C4%B0brahim-Kasapo%C4%9Flu-CMPE-451#-contributions).
 
-### Muhammed Erkam Gökcepınar
-* **Member:** Name, group, and subgroup (e.g., backend, frontend, Android).
-* **Responsibilities:** Overall description of assigned responsibilities.
-* **Main Contributions:** Description of personal contributions to the project, including:
-  * Code-Related Significant Issues: Issues contributing to the code base
-demonstrated during the demo.
-  * Management-Related Significant Issues: Issues contributing to the management of
-the software project.
-* **Pull Requests:** Personal pull requests.
-* **Unit Tests:** All unit tests written personally.
-* **Additional Information:** Further relevant information about contributions (optional).
+### Muhammed Erkam Gökcepınar (Group 2 - Mobile)
+
+#### Responsibilities
+As a part of the mobile team, I am responsible for developing and managing the mobile application mainly the community part including functionalities as like, comment, linking stock graphics and tags to the posts. Also, I have created unit test by using Jest framework for pages created by myself. 
+
+---
+
+#### Main Contributions
+- **Create Configuration File**: Created configuration file for abstraction of some environment variables
+- **Organize Post Page**: Added and adjusted the layouts that are responsible for showing linecharts, adding comments and liking the posts
+- **Organize Community Page**: Similar to post page, liking and commenting functionalities are linked to buttons. Additionally, searching and filtering the posts according to tags feature is implemented
+- **Organize Create Post Page**: To link the posts with tags and stocks, added some layouts and modals. For adding a stock, implemented a stock search modal using stocks endpoints
+- **Write Unit Tests**: Created unit tests for properly testing the pages of mobile application.(Community, Post, Create Post)
+- **Project Configuration**: Configured the mobile project and created the APK file for release.
+
+- **Code-Related Significant Issues**
+    * Issue [#455](https://github.com/bounswe/bounswe2024group2/issues/455): Implemented tag creation functionality along with lnking to the posts.
+    * Issue [#501](https://github.com/bounswe/bounswe2024group2/issues/501): Implemented like functionality for posts.
+    * Issue [#502](https://github.com/bounswe/bounswe2024group2/issues/502): Implemented comment functionality for posts.
+    * Issue [#517](https://github.com/bounswe/bounswe2024group2/issues/517): Implemented linking stock to posts and showing graphics of the value of the stock for several time ranges.
+    
+
+- **Management-Related Significant Issues**
+    * Issue [#436](https://github.com/bounswe/bounswe2024group2/issues/436): Created checklist for features that will be implemented until the end of the project
+    * Issue [#454](https://github.com/bounswe/bounswe2024group2/issues/454): Created a config file for managing env-specific variables
+    * Issue [#525](https://github.com/bounswe/bounswe2024group2/issues/525): Created unit tests for mobile application
+
+--- 
+#### Pull Requests
+* [#497](https://github.com/bounswe/bounswe2024group2/pull/497): Implement tag creation and use.
+* [#521](https://github.com/bounswe/bounswe2024group2/pull/521): Implement comment feature for posts.
+* [#527](https://github.com/bounswe/bounswe2024group2/pull/527): Implement post stock connection.
+* [#530](https://github.com/bounswe/bounswe2024group2/pull/530): Implement like functionality for posts.
+* [#544](https://github.com/bounswe/bounswe2024group2/pull/544): Create unit tests for mobile.
+* [#545](https://github.com/bounswe/bounswe2024group2/pull/545): Fix search and filter functionalities for posts.
+    
+#### **Unit Tests**
+I have created unit tests for pages of mobile application including 
+*  Community page 
+*  Create Post page
+*  Post page
+    
+  | Test File                      | Link                                                                                          |
+|--------------------------------|-----------------------------------------------------------------------------------------------|
+| Community.test.js             | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/Community.test.js)             |
+| CreatePost.test.js              | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/CreatePost.test.js)              |
+| Post.test.js        | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/Post.test.js)        |
+| Login.test.js          | [Link](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/__tests__/Login.test.js)          |
+
+   
+ As an example, the commmunity test for 
+* rendering
+* fetching users and posts
+* adding comments a etc. 
+
+
 
 
 ### Rafet Oğuz Pançuk-Group2-Backend
