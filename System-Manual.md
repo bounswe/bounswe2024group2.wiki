@@ -35,6 +35,7 @@ To run the backend in your local machine, follow the steps below. Make sure you 
 
 After setup:
 - **API**: Available at `http://localhost:8000`
+- **Annotations Server**: Available at `http://localhost:8001`
 - **WEB**: Available at `http://localhost:3000`
 - **MAILHOG**: View emails at `http://localhost:8025`
 
