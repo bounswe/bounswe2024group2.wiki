@@ -31,14 +31,12 @@ To register:
 1. Open the app and click on **Register**.
 2. Enter a unique username, a valid email address, and a secure password.
    - Passwords must be at least 8 characters long, including one uppercase letter and one special character.
-3. Accept the **Terms of Use** and **Privacy Policy**.
 4. Verify your email to activate your account.
 
 ### Login
 To log in:
 1. Enter your registered email and password on the **Login Page**.
 2. Click **Login** to access your account.
-3. Forgotten password? Use the **Password Reset** option to recover your account via email verification.
 
 ---
 
@@ -49,8 +47,8 @@ The **Community Page** is your hub for exploring posts, profiles, and discussion
 
 #### Features:
 - **Guest Users**:
-  - View posts and profiles.
-  - Search for posts by keywords or tags.
+  - View posts.
+  - Search for posts by keywords in title or tags.
   - Sort posts by the number of likes.
 - **Registered Users**:
   - Like and comment on posts.
@@ -77,7 +75,7 @@ The **Markets Page** offers an overview of indices, stocks, and major companies.
 #### Actions:
 1. Navigate to the **Markets Page** via the main menu.
 2. Select an index to view the stocks within it.
-3. Explore detailed stock data and trends.
+3. Explore detailed stock data.
 
 ### News Page
 Stay informed with the latest financial updates on the **News Page**.
@@ -90,9 +88,8 @@ Stay informed with the latest financial updates on the **News Page**.
 
 #### Actions:
 1. Navigate to the **News Page** via the main menu.
-2. Browse articles in the Crypto or Finance sections.
-3. Click on a news item to read the full story and view related tags.
-4. Registered users can comment on news articles to share insights.
+2. Browse articles in the Crypto or Finance sections with option of filtering with tags.
+3. Click on a news item to read the full story on original website.
 
 ### Portfolio
 Manage your investments effectively using the **Portfolio** feature.
@@ -115,7 +112,6 @@ Manage your investments effectively using the **Portfolio** feature.
    - Add a title, tags, and content.
    - Include optional graphs, portfolio data, or related news links.
 3. Save or publish your post for the community to view.
-4. Manage your posts by editing or deleting them from your profile.
 
 ---
 
@@ -123,8 +119,8 @@ Manage your investments effectively using the **Portfolio** feature.
 
 ### Using Filters
 Refine your search results with filters:
-- Sort posts by portfolio, author, or badges.
-- Filter stocks by increasing or decreasing values.
+- Sort posts by like.
+- Search posts by titles and tags.
 
 ### Annotations
 Enhance your posts with annotations:
