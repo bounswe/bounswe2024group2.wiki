@@ -265,8 +265,35 @@ required parameter values). Postman collections may be shared.
 
 
 
+### Frontend
 
+#### Authentication
+![forgotpass](https://github.com/user-attachments/assets/b2b69233-f7db-4eba-a15b-7764954cc129)
+![login](https://github.com/user-attachments/assets/408c6715-e569-4e13-972d-52c37079ff5b)
+![register](https://github.com/user-attachments/assets/c88ea461-5023-4e81-880f-93a11889ebe1)
+#### News
+![screencapture-159-223-28-163-30001-news-2024-12-20-20_38_15](https://github.com/user-attachments/assets/30f46078-af82-473f-8ee2-fa1b4a555554)
+#### Stocks
+#### Profile Page
 
+#### Community
+
+#### Portfolio
+![screencapture-159-223-28-163-30001-indices-3-2024-12-20-20_40_57](https://github.com/user-attachments/assets/0a10a7c3-4c3f-46c0-8adb-dd6c42dabd61)
+![screencapture-159-223-28-163-30001-profile-3-2024-12-20-20_36_41](https://github.com/user-attachments/assets/dcf941cf-f6e7-420b-a60b-1eafe8bd53a4)
+![screencapture-159-223-28-163-30001-profile-3-2024-12-20-20_37_36](https://github.com/user-attachments/assets/ea5f5839-1d63-4a3f-a371-f94e9feaf729)
+![screencapture-159-223-28-163-30001-profile-7-2024-12-20-20_35_41](https://github.com/user-attachments/assets/9eeb419c-0bf2-4a05-9808-12a2977d7d9f)
+![screencapture-159-223-28-163-30001-community-2024-12-20-20_44_27](https://github.com/user-attachments/assets/37e47644-b66f-47c2-a143-73052ab037b3)
+![screencapture-159-223-28-163-30001-portfolio-2024-12-20-20_47_30](https://github.com/user-attachments/assets/0831b0fc-1c0a-4849-aa44-63cae973a734)
+![screencapture-159-223-28-163-30001-portfolio-2024-12-20-20_47_52](https://github.com/user-attachments/assets/86f47562-1cf9-4331-88a1-83345a07f304)
+![screencapture-159-223-28-163-30001-portfolio-2024-12-20-20_48_12](https://github.com/user-attachments/assets/46fb7d8a-41d3-4a18-8b4f-4c9d943df2c8)
+![screencapture-159-223-28-163-30001-post-174-2024-12-20-20_45_13](https://github.com/user-attachments/assets/ebeedf99-93cd-4120-8b49-fe7325bd0bfa)
+<img width="1509" alt="Screenshot 2024-12-20 at 20 45 29" src="https://github.com/user-attachments/assets/5322a423-2d27-464a-b52b-3d233e63d9a3" />
+<img width="1506" alt="Screenshot 2024-12-20 at 20 45 49" src="https://github.com/user-attachments/assets/93b9937f-8a1a-4310-b674-f55cd9bbcda1" />
+![screencapture-159-223-28-163-30001-indices-3-2024-12-20-20_40_27](https://github.com/user-attachments/assets/533f40f8-ccde-49a0-888c-4dfb511c592c)
+![screencapture-159-223-28-163-30001-indices-3-2024-12-20-20_41_46](https://github.com/user-attachments/assets/c787519e-bbc0-43fc-b794-32ee70429e31)
+![screencapture-159-223-28-163-30001-markets-2024-12-20-20_40_12](https://github.com/user-attachments/assets/2c483a8d-0576-4435-b0c5-04ee3cede0fe)
+![screencapture-159-223-28-163-30001-stocks-6935-2024-12-20-20_42_01](https://github.com/user-attachments/assets/7fc6d2ce-42ec-4ecc-b337-e656cacdad4e)
 
 
 
