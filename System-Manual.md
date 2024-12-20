@@ -137,6 +137,8 @@ npm install
    ```
 4. Press **`a`** in the terminal to deploy the app to your connected device.
 
+For further information, please visit https://reactnative.dev/docs/environment-setup
+
 ### **4. Building the APK**
 
 To create a standalone APK for the mobile app:
