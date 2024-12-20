@@ -50,24 +50,234 @@ reasons.
 
 ## 2 Progress Based on Teamwork 
 
-* A summary of work performed by each team member (in tabular format). The reported
-work must be consistent with the individual reports.
-* **Status of Requirements:** Progress according to requirements (not started, in progress, or
-completed). Completed means implemented, tested, documented, and deployed.
+## 2.1 Summary of work: 
+| **Name**                      | **Summary of Work** |
+|-------------------------------|---------------------|
+| **Cem Güngör**                |                     |
+| **Rukiye Aslan**              |                     |
+| **Furkan Şenkal**             |                     |
+| **Rafet Oğuz Pançuk**         |                     |
+| **Mahmut Buğra Mert**         |                     |
+| **Kamil Deniz Coşkuner**      |                     |
+| **Halil İbrahim Kasapoğlu**   |                     |
+| **Muhammed Erkam Gökcepınar** |                     |
+
+
+## 2.2 Status of Requirements:
+
+### Functional Requirements
+
+#### 1.1 User Requirements
+
+##### 1.1.1 Register & Login
+* **1.1.1.1** Users shall be able to register with a unique username, e-mail address, and password. **[Completed]**
+* **1.1.1.2** User shall be registered with a secure password. **[Completed]**
+* **1.1.1.3** Users shall be able to log in using their registered credentials. **[Completed]**
+* **1.1.1.4** Users should have the option to reset their password via e-mail verification. **[In Progress]**
+* **1.1.1.5** Users shall be able to log out from the system. **[Completed]**
+* **1.1.1.6** Users shall accept the Terms of Use and Privacy Policy in order to register. **[Not Started]**
+
+##### 1.1.2 User Types
+###### 1.1.2.1 Guest User
+* **1.1.2.1.1** Guest user shall be able to view posts. **[Completed]**
+* **1.1.2.1.2** Guest user shall be able to view stocks. **[Completed]**
+* **1.1.2.1.3** Guest user shall be able to view user profiles. **[In progress]**
+* **1.1.2.1.4** Guest user shall be able to search for users by their usernames. **[In progress]**
+* **1.1.2.1.5** Guest user shall be able to semantic search for posts. **[Completed**
+* **1.1.2.1.6** Guest user shall be able to view recent news about financial markets. **[Completed]**
+
+###### 1.1.2.2 Registered User
+* **1.1.2.2.1** Registered users shall be able to create and edit posts. **[Completed]**
+* **1.1.2.2.2** Registered users shall be able to like and unlike posts. **[Completed]**
+* **1.1.2.2.3** Registered users shall be able to write comments to posts. **[Completed]**
+* **1.1.2.2.4** Registered users shall be able to follow and unfollow other users on the platform. **[In progress]**
+* **1.1.2.2.5** Registered users shall be able to view her/his followers. **[In progress]**
+* **1.1.2.2.6** Registered users should be able to add graphs to their posts. **[In progress]**
+* **1.1.2.2.7** Registered users shall be able to perform the same actions as guest users. **[In Progress]**
+
+###### 1.1.2.3 Admin
+* **1.1.2.3.1** An admin shall be able to ban user accounts. **[Not Started]**
+* **1.1.2.3.2** An admin shall be able to remove(ban) posts. **[Not Started]**
+* **1.1.2.3.3** An admin shall be able to remove(hide) comments on posts. **[Not Started]**
+* **1.1.2.3.4** An admin shall be able to remove tag. **[Not Started]**
+
+##### 1.1.3 Profile Preferences
+* **1.1.3.1** Users shall be able to view profile information. **[Completed]**
+* **1.1.3.2** Users shall be able to update her/his profile information. **[Not Started]**
+* **1.1.3.3** Users should be able to add/remove a profile photo. **[Not Started]**
+
+---
+
+#### 1.2 System Requirements
+
+##### 1.2.1 Search
+###### 1.2.1.1 Searching
+* **1.2.1.1.1** The system shall allow users to search for users. **[In progress]**
+* **1.2.1.1.2** The system shall allow users to search for posts through tags, titles, author. **[Completed]**
+* **1.2.1.1.3** The system shall allow users to search for stocks. **[Completed]**
+
+###### 1.2.1.2 Filtering
+* **1.2.1.2.1** The system shall allow users to filter the stocks as increasing and decreasing. **[Not Started]**
+* **1.2.1.2.2** The system shall allow users to filter for posts according to the post's portfolio, author and author's badges. **[Not Started]**
+
+##### 1.2.2 Portfolio
+* **1.2.2.1** Portfolios should be created by the users by entering purchase price and quantity of stock. **[Completed]**
+* **1.2.2.2** Portfolios shall include one or more stock. **[Completed]**
+
+##### 1.2.3 News
+* **1.2.3.1** The system shall include news about stocks. **[Completed]**
+
+##### 1.2.4 Posts
+* **1.2.4.1** The system shall require registered users to add title to posts. **[Completed]**
+* **1.2.4.2** The system shall allow registered users to add tags to posts. **[Completed]**
+* **1.2.4.3** The system shall allow registered users to add their portfolios to posts. **[Not Started]**
+* **1.2.4.4** The system shall allow registered users to add news to posts. **[Completed]**
+* **1.2.4.5** The system shall allow registered users to add ideas in the form of text to posts. **[Completed]**
+* **1.2.4.6** The system shall allow registered users to add line charts of stocks to posts. **[Completed]**
+* **1.2.4.7** The system shall store author of posts. **[Completed]**
+* **1.2.4.8** The system shall store creation date of posts. **[Completed]**
+* **1.2.4.9** The system shall store last edit date of posts. **[Completed]**
+* **1.2.4.10** The system shall store like count of posts. **[Completed]**
+* **1.2.4.11** The system shall be able to list comments related to a post. **[Completed]**
+
+##### 1.2.5 Badges
+* **1.2.5.1** The system shall include badges which gain new abilities to users. **[Completed]**
+* **1.2.5.2** The system shall have a badge type called "High-liked". **[Completed]**
+* **1.2.5.3** The system shall have a badge type called "Cretager". **[Completed]**
+
+##### 1.2.6 Tags
+* **1.2.6.1** The system shall limit tag length to 40 chars. **[Completed]**
+* **1.2.6.2** The system shall limit the tags to be lowercase and unique. **[Completed]**
+
+##### 1.2.7 Annotations
+* **1.2.7.1** The system shall use annotations that comply with the W3C Web Annotation Data Model. **[Completed]**
+* **1.2.7.2** The system shall use annotations appearing in the form of a highlighted text. **[Completed]**
+* **1.2.7.3** The system shall allow annotations only in post bodies. **[Completed]**
+
+---
+
+### Non-Functional Requirements
+
+#### 2.1 Platforms & Compatibility
+* **2.1.1** The application shall be available for Web and Mobile platforms. **[Completed]**
+* **2.1.2** The web application shall be available for web browsers supporting ES6. **[Completed]**
+* **2.1.3** The web application shall support FHD (1920x1080) or higher resolutions, ensuring that all charts and graphs are rendered at a minimum resolution of 1080p for clarity and detail. **[Completed]**
+* **2.1.4** The mobile application shall be available for Android(API 33 or higher) operating systems. **[Completed]**
+* **2.1.5** The mobile application shall support portrait orientation on mobile devices. **[Completed]**
+* **2.1.6** The mobile application shall support FHD or higher resolutions, with charts and graphs rendered at a minimum resolution of 720p for clear visibility. **[Completed]**
+
+#### 2.2 Supported Languages
+* **2.2.1** Application shall be available in English Language. **[Completed]**
+
+#### 2.3 Security
+* **2.3.1** User authorization credentials shall be encrypted to ensure the confidentiality of user data. **[Completed]**
+* **2.3.2** User login sessions shall expire after 12 hours of inactivity, requiring re-authentication to enhance security. **[Completed]**
+* **2.3.3** User shall verify their email addresses after signing up to ensure the validity of accounts before logging into the system. **[Completed]**
+
+#### 2.4 Privacy
+* **2.4.1** The application shall comply with KVKK. **[Not Started]**
+* **2.4.2** The application shall provide a comprehensive privacy policy to users, clearly outlining data collection, usage, and sharing practices, and shall require user confirmation to operate. **[Not Started]**
+
+#### 2.5 Restricted Content
+* **2.5.1** The application shall not include or promote any adult content, ensuring a safe and professional environment for users engaging with financial information. **[Not Started]**
+* **2.5.2** The application shall provide clear disclaimers regarding the nature of financial content, indicating the risks associated with trading and investment activities. **[Not Started]**
+* **2.5.3** The application shall provide clear guidelines on acceptable use of content, including prohibiting the sharing of misleading financial advice or illegal activities. **[Not Started]**
+
+#### 2.6 Performance
+* **2.6.1** The application shall load within 3 seconds under normal network conditions. **[Completed]**
+* **2.6.2** The application shall not be unresponsive at a maximum of 10 seconds. **[Completed]**
+* **2.6.3** The application shall stay responsive for up to 5000 users concurrently. **[Completed]**
+
 * **API Endpoints:**
   * The API documentation.
   * Link to the API.
   * Three examples of API calls corresponding to core functionality, with instructions to
 access them. All information needed to replicate the calls must be provided (e.g.,
 required parameter values). Postman collections may be shared.
-* User Interface / User Experience:
-  * Links to the code in the project repository for each user interface design.
-  * Screenshots of all implemented web and mobile interfaces.
+## 2.4 User Interface / User Experience:
+
+ ### Mobile
+  #### Links to the code in the project repository for each page. (Screenshots are in the same order)
+
+   - [Login](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Login.js)
+   - [Register](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Register.js)
+   - [Forgot Password](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/ForgotPassword.js)
+   - [Profile Page](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/ProfilePage.js)
+   - [Home](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Home.js)
+   - [Community](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Community.js)
+   - [Post](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Post.js)
+   - [Create Post](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/CreatePost.js)
+   - [News](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/News.js)
+   - [Markets](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Markets.js)
+   - [Stock Details](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/StockDetails.js)
+   - [Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/Portfolio.js)
+   - [Portfolio Details](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/PortfolioDetails.js)
+   - [Create Portfolio](https://github.com/bounswe/bounswe2024group2/blob/main/mobile/src/pages/CreatePortfolio.js)
+
+  #### Screenshots
+  #### - **Login - Register - Forgot Password Pages**
+<div style="display: flex; align-items: center; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/6d9f1a00-c975-4be5-abde-82abf0cae8bc" alt="Login" width="250"/>
+    <img src="https://github.com/user-attachments/assets/5542dc24-3fd9-423e-9c17-c6a3f8efcc72" alt="Register" width="250"/>
+    <img src="https://github.com/user-attachments/assets/f8ba1124-aed3-41b7-899f-70e5664ab930" alt="Forgot Password" width="250"/>
+</div>
+
+  #### - **Profile Page**
+<div style="display: flex; align-items: center; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/171f0571-57e2-4a7f-b6bb-461ea0cb0ee0" alt="Profile Page" width="250"/>
+</div>
+
+  #### - **Home Page**
+<div style="display: flex; align-items: center; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/baf33457-1cfe-4d63-a111-10df87941275" alt="Home" width="250"/>
+</div>
+
+  #### - **Community - Post - Create Post Pages**
+
+<div style="display: flex; align-items: center; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/c4549b10-bef8-4dee-85d1-bca79bf9bfad" alt="Community" width="250"/>
+    <img src="https://github.com/user-attachments/assets/5af469e2-edf3-426d-a860-3f2b2f7f66dc" alt="Post" width="250"/>
+    <img src="https://github.com/user-attachments/assets/c0422f17-f7ca-496e-a032-53498285e180" alt="Create Post" width="250"/>
+</div>
+
+
+  #### - **News Page**
+
+<div style="display: flex; align-items: center; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/2f76afe6-4d5f-4063-95a9-9abedb87dac6" alt="News" width="250"/>
+</div>
+
+  #### - **Markets - Stock Details Pages**
+
+<div style="display: flex; align-items: center; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/4619f4c7-6ea6-4717-8c3a-18f0478d0b9f" alt="Markets" width="250"/>
+    <img src="https://github.com/user-attachments/assets/060c54a8-5400-4cfe-8176-b5b6e1be7eba" alt="Stock Details" width="250"/>
+</div>
+
+  #### - **Portfolio - Portfolio Details - Create Portfolio Pages**
+
+<div style="display: flex-start; align-items: flex-start; gap: 20px;">
+    <img src="https://github.com/user-attachments/assets/af055c71-9c01-410e-a4b3-306bcf0b94aa" alt="Community" width="250"/>
+    <img src="https://github.com/user-attachments/assets/e818db3b-0c1c-4f68-a25d-99759be06bcc" alt="Post" width="250"/>
+    <img src="https://github.com/user-attachments/assets/68da5f1b-2225-4330-a2ae-905e453a03fe" alt="Create Post" width="250"/>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
   * Previously submitted interfaces can be reused with new additions appended.
  * Standards: Explain the work completed towards applying W3C standards.
  * Scenarios: Provide a scenario encompassing all core functionalities of your project.
 Describe in detail the features and work completed to realize this scenario.
-
 
 ## 3 Individual Documentation
 
