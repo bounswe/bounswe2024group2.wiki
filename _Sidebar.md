@@ -42,8 +42,8 @@
 ## 📑 Project Artifacts
 
 ### 📖 Manuals
-* [User Manual](https://github.com/bounswe/bounswe2024group2/wiki/User-Manual#using-the-application)
-* [System Manual]()
+* [User Manual](https://github.com/bounswe/bounswe2024group2/wiki/User-Manual)
+* [System Manual](https://github.com/bounswe/bounswe2024group2/wiki/System-Manual)
 
 ### 📑 Other Artifacts
 
