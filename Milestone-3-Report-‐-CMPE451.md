@@ -57,7 +57,7 @@ reasons.
 | **Rukiye Aslan**              |                     |
 | **Furkan Şenkal**             |                     |
 | **Rafet Oğuz Pançuk**         |                     |
-| **Mahmut Buğra Mert**         |                     |
+| **Mahmut Buğra Mert**         |I was a member of the frontend team for web development. In general, I was responsible with community page and its components. I was responsible of implementing comments, tags, like/unlike, annotation. I implemented the navigation an coordination between them. Also, I created a unit test for Assets Modal Page. |
 | **Kamil Deniz Coşkuner**      |                     |
 | **Halil İbrahim Kasapoğlu**   |                     |
 | **Muhammed Erkam Gökcepınar** |                     |
@@ -306,18 +306,504 @@ the software project.
 * **Additional Information:** Further relevant information about contributions (optional).
 
 
-### Furkan Şenkal
-* **Member:** Name, group, and subgroup (e.g., backend, frontend, Android).
-* **Responsibilities:** Overall description of assigned responsibilities.
-* **Main Contributions:** Description of personal contributions to the project, including:
-  * Code-Related Significant Issues: Issues contributing to the code base
-demonstrated during the demo.
-  * Management-Related Significant Issues: Issues contributing to the management of
-the software project.
-* **Pull Requests:** Personal pull requests.
-* **Unit Tests:** All unit tests written personally.
-* **Additional Information:** Further relevant information about contributions (optional).
+### Furkan Şenkal - Group 2 - Android
 
+* **Responsibilities:**
+
+I was a member of the mobile team and primarily responsible for the Markets, Portfolio, and News pages and their components. My tasks included remaking the Markets page with backend integration and creating the Stock Details page featuring real-time graphics. I implemented the Portfolio feature for mobile, which included developing the Portfolio page to allow users to view their portfolios, creating the Portfolio Details page with a pie chart and stock addition/removal functionalities, and designing the Create Portfolio page to enable users to create new portfolios. Additionally, I added new RSS feeds to the News page and handled the navigation and coordination between these pages. I also developed unit tests for the pages I was responsible for to ensure their functionality and reliability.
+
+* **Main contributions:**
+  * Remade Markets page with backend integration. Made users able to search and see real time prices of stocks .
+  * Created Stock Details page with backend integration to show 1 month graphics and other specialities of the stocks.
+  * Created Portfolio page to allow users to view their portfolios.
+  * Created Portfolio Details page with pie chart and stock addition/removal functionalities and connected to backend.
+  * Created Create Portfolio page with backend integration. Made users able to create new portfolios.
+  * Added new RSS feeds prepared by backend team to the news page.
+  * Created four unit tests for Markets, Stock Details, Portfolio and Portfolio Details pages.
+
+  * **Code-related significant issues:**
+    * Issue [#537](https://github.com/bounswe/bounswe2024group2/issues/537). Create new markets page.
+    * Issue [#538](https://github.com/bounswe/bounswe2024group2/issues/538). Implement portfolio features for mobile.
+    * Issue [#552](https://github.com/bounswe/bounswe2024group2/issues/552). Implement connection of comments with Backend issue template.
+    * Issue [#553](https://github.com/bounswe/bounswe2024group2/issues/553). Implement connection of like/unlike with Backend .
+  * **Management-Related Significant Issues:**
+    * Issue [#436](https://github.com/bounswe/bounswe2024group2/issues/436). Create checklist for primary features.
+    * Issue [#464](https://github.com/bounswe/bounswe2024group2/issues/464). Document demo scenario for Persona 1.
+    
+* **Pull Requests:**
+  * PR [#531](https://github.com/bounswe/bounswe2024group2/pull/531). Added new markets and stock details pages with backend connection
+  * PR [#532](https://github.com/bounswe/bounswe2024group2/pull/532). Added porfolio feature with details and creation page.
+  * PR [#543](https://github.com/bounswe/bounswe2024group2/pull/543). Added graph to stock details page.
+  * PR [#547](https://github.com/bounswe/bounswe2024group2/pull/547). Added new RSS feeds to news page.
+  * PR [#548](https://github.com/bounswe/bounswe2024group2/pull/548). Added unit tests for portfolio, portfolio details, markets and stock details pages.
+
+* **Unit Tests:** Personally, I have written unit tests for Portfolio, Portfolio Details, Markets and Stock Details pages.
+
+- Portfolio Test:
+```javascript
+import React from 'react';
+import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import Portfolio from '../src/pages/Portfolio';
+import { useAuth } from '../src/pages/context/AuthContext';
+
+// Mock AuthContext
+jest.mock('../context/AuthContext', () => ({
+  useAuth: jest.fn(),
+}));
+
+// Mock navigation
+const mockNavigate = jest.fn();
+const mockNavigation = { navigate: mockNavigate };
+
+describe('Portfolio Component', () => {
+  beforeEach(() => {
+    jest.clearAllMocks();
+    useAuth.mockReturnValue({
+      userId: 'testUserId',
+      accessToken: 'testAccessToken',
+    });
+  });
+
+  test('renders loading indicator while fetching data', async () => {
+    const { getByTestId } = render(<Portfolio navigation={mockNavigation} />);
+    expect(getByTestId('loading-indicator')).toBeTruthy();
+  });
+
+  test('displays "No portfolios yet" when no data is available', async () => {
+    global.fetch = jest.fn(() =>
+      Promise.resolve({
+        ok: true,
+        json: () => Promise.resolve([]),
+      })
+    );
+
+    const { getByText } = render(<Portfolio navigation={mockNavigation} />);
+    await waitFor(() => expect(getByText('You have no portfolios yet.')).toBeTruthy());
+  });
+
+  test('renders portfolios correctly', async () => {
+    const mockPortfolios = [
+      { id: '1', name: 'Portfolio 1', stocks: [], totalProfitOrLoss: 100 },
+    ];
+    global.fetch = jest.fn(() =>
+      Promise.resolve({
+        ok: true,
+        json: () => Promise.resolve(mockPortfolios),
+      })
+    );
+
+    const { getByText } = render(<Portfolio navigation={mockNavigation} />);
+    await waitFor(() => expect(getByText('Portfolio 1')).toBeTruthy());
+  });
+
+  test('navigates to PortfolioDetails on card press', async () => {
+    const mockPortfolios = [
+      { id: '1', name: 'Portfolio 1', stocks: [], totalProfitOrLoss: 100 },
+    ];
+    global.fetch = jest.fn(() =>
+      Promise.resolve({
+        ok: true,
+        json: () => Promise.resolve(mockPortfolios),
+      })
+    );
+
+    const { getByText } = render(<Portfolio navigation={mockNavigation} />);
+    await waitFor(() => fireEvent.press(getByText('Portfolio 1')));
+    expect(mockNavigate).toHaveBeenCalledWith('PortfolioDetails', { portfolio: mockPortfolios[0] });
+  });
+});
+```
+
+- Portfolio Details Test
+```javascript
+import React from 'react';
+import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import PortfolioDetails from '../src/pages/PortfolioDetails';
+import { useAuth } from '../src/pages/context/AuthContext';
+
+// Mock AuthContext
+jest.mock('../context/AuthContext', () => ({
+  useAuth: jest.fn(),
+}));
+
+describe('PortfolioDetails Component', () => {
+  const mockPortfolio = {
+    id: '1',
+    name: 'My Portfolio',
+    description: 'This is a test portfolio',
+    created_at: '2023-01-01T00:00:00Z',
+    stocks: [
+      {
+        stock: 'stock1',
+        name: 'Stock 1',
+        symbol: 'STK1',
+        quantity: 10,
+        price_bought: 100,
+        currentPrice: 150,
+        currency: 'USD',
+      },
+    ],
+  };
+
+  beforeEach(() => {
+    jest.clearAllMocks();
+    useAuth.mockReturnValue({
+      accessToken: 'testAccessToken',
+    });
+  });
+
+  test('renders portfolio details', () => {
+    const { getByText } = render(<PortfolioDetails route={{ params: { portfolio: mockPortfolio } }} />);
+    expect(getByText('My Portfolio')).toBeTruthy();
+    expect(getByText('This is a test portfolio')).toBeTruthy();
+    expect(getByText('Created on: 1/1/2023')).toBeTruthy();
+  });
+
+  test('renders stock details correctly', () => {
+    const { getByText } = render(<PortfolioDetails route={{ params: { portfolio: mockPortfolio } }} />);
+    expect(getByText('Stock 1')).toBeTruthy();
+    expect(getByText('Quantity: 10, Bought at: 100.00 USD, Current: 150.00 USD')).toBeTruthy();
+  });
+
+  test('handles stock removal', async () => {
+    global.fetch = jest.fn(() =>
+      Promise.resolve({
+        ok: true,
+        json: () => Promise.resolve({}),
+      })
+    );
+
+    const { getByText, queryByText } = render(
+      <PortfolioDetails route={{ params: { portfolio: mockPortfolio } }} />
+    );
+
+    fireEvent.press(getByText('Remove'));
+    await waitFor(() => expect(queryByText('Stock 1')).toBeNull());
+  });
+
+  test('handles adding a new stock', async () => {
+    global.fetch = jest.fn(() =>
+      Promise.resolve({
+        ok: true,
+        json: () => Promise.resolve({
+          id: 'stock2',
+          name: 'Stock 2',
+          symbol: 'STK2',
+          price: 200,
+          currency: { code: 'USD' },
+        }),
+      })
+    );
+
+    const { getByPlaceholderText, getByText } = render(
+      <PortfolioDetails route={{ params: { portfolio: mockPortfolio } }} />
+    );
+
+    fireEvent.changeText(getByPlaceholderText('Search Stocks'), 'Stock 2');
+    fireEvent.press(getByText('Search'));
+
+    await waitFor(() => fireEvent.press(getByText('Stock 2 (STK2)')));
+
+    fireEvent.changeText(getByPlaceholderText('Price Bought (TRY)'), '200');
+    fireEvent.changeText(getByPlaceholderText('Quantity'), '5');
+    fireEvent.press(getByText('Add'));
+
+    await waitFor(() => expect(getByText('Stock 2')).toBeTruthy());
+  });
+});
+```
+
+- Markets Test
+```javascript
+import React from 'react';
+import { render, fireEvent, waitFor } from '@testing-library/react-native';
+import Markets from '../src/pages/Markets'; 
+
+// Mock navigation
+const mockNavigate = jest.fn();
+const mockNavigation = { navigate: mockNavigate };
+
+// Mock fetch globally
+global.fetch = jest.fn();
+
+describe('Markets Component', () => {
+  beforeEach(() => {
+    jest.clearAllMocks();
+  });
+
+  test('renders loading indicator initially', () => {
+    const { getByTestId } = render(<Markets navigation={mockNavigation} />);
+    expect(getByTestId('loading-indicator')).toBeTruthy();
+  });
+
+  test('displays stocks correctly after fetching', async () => {
+    const mockStocks = [
+      { id: 1, name: 'Stock A', symbol: 'A', price: 100, currency: { code: 'USD' } },
+      { id: 2, name: 'Stock B', symbol: 'B', price: 200, currency: { code: 'USD' } },
+    ];
+
+    global.fetch.mockResolvedValueOnce({
+      ok: true,
+      json: () => Promise.resolve(mockStocks),
+    });
+
+    const { getByText } = render(<Markets navigation={mockNavigation} />);
+
+    await waitFor(() => expect(getByText('Stock A')).toBeTruthy());
+    expect(getByText('100.00 USD')).toBeTruthy();
+    expect(getByText('Stock B')).toBeTruthy();
+    expect(getByText('200.00 USD')).toBeTruthy();
+  });
+
+  test('shows an error alert if fetching fails', async () => {
+    global.fetch.mockResolvedValueOnce({
+      ok: false,
+      status: 500,
+    });
+
+    const alertSpy = jest.spyOn(Alert, 'alert');
+    render(<Markets navigation={mockNavigation} />);
+
+    await waitFor(() =>
+      expect(alertSpy).toHaveBeenCalledWith('Error', 'Unable to fetch stocks. Please try again later.')
+    );
+  });
+
+  test('search functionality filters results correctly', async () => {
+    const mockSearchResults = [
+      { id: 3, name: 'Stock C', symbol: 'C', price: 300, currency: { code: 'USD' } },
+    ];
+
+    global.fetch
+      .mockResolvedValueOnce({
+        ok: true,
+        json: () => Promise.resolve([]), // Initial fetch
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: () => Promise.resolve(mockSearchResults), // Search fetch
+      });
+
+    const { getByPlaceholderText, getByText } = render(<Markets navigation={mockNavigation} />);
+
+    const searchInput = getByPlaceholderText('Search');
+    fireEvent.changeText(searchInput, 'Stock C');
+
+    await waitFor(() => expect(getByText('Stock C')).toBeTruthy());
+    expect(getByText('300.00 USD')).toBeTruthy();
+  });
+
+  test('triggers navigation to StockDetails when a stock is pressed', async () => {
+    const mockStocks = [{ id: 1, name: 'Stock A', symbol: 'A', price: 100, currency: { code: 'USD' } }];
+
+    global.fetch.mockResolvedValueOnce({
+      ok: true,
+      json: () => Promise.resolve(mockStocks),
+    });
+
+    const { getByText } = render(<Markets navigation={mockNavigation} />);
+
+    await waitFor(() => expect(getByText('Stock A')).toBeTruthy());
+    fireEvent.press(getByText('Stock A'));
+    expect(mockNavigate).toHaveBeenCalledWith('StockDetails', { id: 1 });
+  });
+
+  test('loads more stocks when reaching the end of the list', async () => {
+    const mockStocksPage1 = [
+      { id: 1, name: 'Stock A', symbol: 'A', price: 100, currency: { code: 'USD' } },
+    ];
+    const mockStocksPage2 = [
+      { id: 2, name: 'Stock B', symbol: 'B', price: 200, currency: { code: 'USD' } },
+    ];
+
+    global.fetch
+      .mockResolvedValueOnce({
+        ok: true,
+        json: () => Promise.resolve(mockStocksPage1), // First page
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: () => Promise.resolve(mockStocksPage2), // Second page
+      });
+
+    const { getByText, getByTestId } = render(<Markets navigation={mockNavigation} />);
+
+    await waitFor(() => expect(getByText('Stock A')).toBeTruthy());
+
+    fireEvent.scroll(getByTestId('flatlist'), {
+      nativeEvent: { contentOffset: { y: 500 }, contentSize: { height: 1000 }, layoutMeasurement: { height: 500 } },
+    });
+
+    await waitFor(() => expect(getByText('Stock B')).toBeTruthy());
+    expect(global.fetch).toHaveBeenCalledTimes(2);
+  });
+});
+```
+
+- Stock Details Test
+```javascript
+import React from 'react';
+import { render, waitFor } from '@testing-library/react-native';
+import StockDetails from '../src/pages/StockDetails';
+import { NavigationContainer } from '@react-navigation/native';
+
+global.fetch = jest.fn();
+
+const mockNavigation = {
+    navigate: jest.fn(),
+};
+
+const mockRoute = {
+    params: { id: 1 },
+};
+
+describe('StockDetails Component', () => {
+    beforeEach(() => {
+        jest.clearAllMocks();
+    });
+
+    test('renders correctly', () => {
+        const { getByText } = render(
+            <NavigationContainer>
+                <StockDetails route={mockRoute} navigation={mockNavigation} />
+            </NavigationContainer>
+        );
+
+        expect(getByText('Unable to load stock details.')).toBeTruthy(); // Default fallback when no data is available.
+    });
+
+    test('shows a loading indicator while fetching', async () => {
+        const { getByTestId } = render(
+            <NavigationContainer>
+                <StockDetails route={mockRoute} navigation={mockNavigation} />
+            </NavigationContainer>
+        );
+
+        expect(getByTestId('activity-indicator')).toBeTruthy();
+    });
+
+    test('fetches and displays stock details', async () => {
+        const mockStockDetails = {
+            name: 'Test Stock',
+            symbol: 'TS',
+            currency: { code: 'TRY' },
+            detail: {
+                currentPrice: 100,
+                marketCap: 500000,
+                fiftyTwoWeekHigh: 120,
+                fiftyTwoWeekLow: 80,
+                volume: 10000,
+                averageVolume: 8000,
+                open: 95,
+                dayLow: 90,
+                dayHigh: 105,
+                sector: 'Technology',
+                industry: 'Software',
+                longBusinessSummary: 'This is a test stock used for testing purposes.',
+            },
+        };
+
+        fetch.mockResolvedValueOnce({
+            ok: true,
+            json: async () => mockStockDetails,
+        });
+
+        const { getByText } = render(
+            <NavigationContainer>
+                <StockDetails route={mockRoute} navigation={mockNavigation} />
+            </NavigationContainer>
+        );
+
+        await waitFor(() => {
+            expect(getByText('Test Stock')).toBeTruthy();
+            expect(getByText('TS')).toBeTruthy();
+            expect(getByText('TRY 100')).toBeTruthy();
+            expect(getByText('Market Cap: TRY 500000')).toBeTruthy();
+            expect(getByText('52-Week High: TRY 120')).toBeTruthy();
+            expect(getByText('52-Week Low: TRY 80')).toBeTruthy();
+            expect(getByText('Technology')).toBeTruthy();
+            expect(getByText('Software')).toBeTruthy();
+            expect(getByText('This is a test stock used for testing purposes.')).toBeTruthy();
+        });
+    });
+
+    test('displays error message if fetch fails', async () => {
+        fetch.mockRejectedValueOnce(new Error('Fetch failed'));
+
+        const { getByText } = render(
+            <NavigationContainer>
+                <StockDetails route={mockRoute} navigation={mockNavigation} />
+            </NavigationContainer>
+        );
+
+        await waitFor(() => {
+            expect(getByText('Unable to fetch stock details. Please try again later.')).toBeTruthy();
+        });
+    });
+
+    test('hides optional fields like business summary if not available', async () => {
+        const mockStockDetails = {
+            name: 'Test Stock',
+            symbol: 'TS',
+            currency: { code: 'TRY' },
+            detail: {
+                currentPrice: 100,
+                marketCap: 500000,
+            },
+        };
+
+        fetch.mockResolvedValueOnce({
+            ok: true,
+            json: async () => mockStockDetails,
+        });
+
+        const { queryByText } = render(
+            <NavigationContainer>
+                <StockDetails route={mockRoute} navigation={mockNavigation} />
+            </NavigationContainer>
+        );
+
+        await waitFor(() => {
+            expect(queryByText('Business Summary')).toBeNull();
+        });
+    });
+
+    test('ensures correct API call', async () => {
+        const mockStockDetails = {
+            name: 'Test Stock',
+            symbol: 'TS',
+            currency: { code: 'TRY' },
+            detail: {
+                currentPrice: 100,
+                marketCap: 500000,
+            },
+        };
+
+        fetch.mockResolvedValueOnce({
+            ok: true,
+            json: async () => mockStockDetails,
+        });
+
+        render(
+            <NavigationContainer>
+                <StockDetails route={mockRoute} navigation={mockNavigation} />
+            </NavigationContainer>
+        );
+
+        await waitFor(() => {
+            expect(fetch).toHaveBeenCalledWith('http://159.223.28.163:30002/stocks/1/', {
+                method: 'GET',
+                headers: {
+                    accept: 'application/json',
+                    Authorization: 'Basic ZnVya2Fuc2Vua2FsOkxvc29sdmlkYWRvcy41NQ==',
+                    'X-CSRFToken': 'HN4gYGlxSnwtGKK91OG9c6WC6gr8091Pm5Kof3t0WoTHOe0Z2ToubTZUdlOkjR34',
+                },
+            });
+        });
+    });
+});
+```
+* **Additional Information:** I actively participated in all labs and team meetings, consistently contributing to my team and our project. Additionally, I made significant contributions to the preparation of the Milestone 3 report and deliverables by working on the status of requirements, user interface/user experience (for mobile), and the system manual (for mobile) parts.
 
 ### Mahmut Buğra Mert-Group2-frontend
 
