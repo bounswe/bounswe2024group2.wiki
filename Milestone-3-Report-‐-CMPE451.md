@@ -30,7 +30,7 @@
    * 3 [**Individual Documentation**](#3-Individual-Documentation)
      * [Cem Güngör](#Cem-Güngör)
      * [Rukiye Aslan](#Rukiye-Aslan)
-     * [Furkan Şenkal](#Furkan-Şenkal)
+     * [Furkan Şenkal](#Furkan-Şenkal-Group2-android)
      * [Mahmut Buğra Mert](#Mahmut-Buğra-Mert-Group2-frontend)
      * [Kamil Deniz Coşkuner](#Kamil-Deniz-Coşkuner)
      * [Halil İbrahim Kasapoğlu](#Halil-İbrahim-Kasapoğlu)
@@ -306,7 +306,7 @@ the software project.
 * **Additional Information:** Further relevant information about contributions (optional).
 
 
-### Furkan Şenkal - Group 2 - Android
+### Furkan Şenkal-Group2-android
 
 * **Responsibilities:**
 
